@@ -7,4 +7,5 @@ Visit the following resources to learn more:
 - [@opensource@How to approach System Design?](https://github.com/donnemartin/system-design-primer#how-to-approach-a-system-design-interview-question)
 - [@article@What are system design questions?](https://www.hiredintech.com/system-design)
 - [@article@My System Design Template](https://leetcode.com/discuss/career/229177/My-System-Design-Template)
+- [@article@Back-of-the-Envelope Estimation for a Short-Link Service](https://www.systemtutor.com/courses/system-design/docs/design-foundations/back-of-the-envelope-estimation)
 - [@video@Intro to Architecture and Systems Design Interviews](https://www.youtube.com/watch?v=ZgdS0EUmn70)

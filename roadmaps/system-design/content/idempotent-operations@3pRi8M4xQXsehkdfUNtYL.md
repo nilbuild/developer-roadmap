@@ -6,3 +6,4 @@ Visit the following resources to learn more:
 
 - [@article@What is an idempotent operation?](https://stackoverflow.com/questions/1077412/what-is-an-idempotent-operation)
 - [@article@Overview of Idempotent Operation](https://www.baeldung.com/cs/idempotent-operations)
+- [@article@Resilience and Safe Retries](https://www.systemtutor.com/courses/system-design/docs/reliable-services/resilience-and-safe-retries)
