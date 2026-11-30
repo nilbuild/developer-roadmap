@@ -7,4 +7,5 @@ Visit the following resources to learn more:
 - [@article@How Long Contexts Fail](https://www.dbreunig.com/2025/06/22/how-contexts-fail-and-how-to-fix-them.html)
 - [@article@Understanding LLM Failure Modes (And Why They Matter More Than the Model Itself)](https://medium.com/@RamPrakashD/understanding-llm-failure-modes-and-why-they-matter-more-than-the-model-itself-2104edccf3cd)
 - [@article@Coding Agents Don’t Need Bigger Context Windows — They Need a Context Compiler](https://towardsdatascience.com/coding-agents-dont-need-bigger-context-windows-they-need-a-context-compiler/)
+- [@article@Why More Data Makes AI Agents Less Reliable](https://thenewstack.io/ai-agent-data-reliability/)
 - [@video@RAG Failure Patterns, Explained](https://www.youtube.com/watch?v=1nI0hX9dvD4&t=32s)
