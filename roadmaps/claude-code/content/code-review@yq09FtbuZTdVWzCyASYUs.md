@@ -6,3 +6,5 @@ Visit the following resources to learn more:
 
 - [@official@Code Review](https://code.claude.com/docs/en/code-review)
 - [@official@Compare ways to get a review](https://code.claude.com/docs/en/code-review#compare-ways-to-get-a-review)
+- [@official@Claude Ship](https://code.claude.com/docs/en/claude-ship)
+- [@video@Claude Ship JUST Dropped - Is this the END for Programmers?](https://www.youtube.com/watch?v=ahd8i70p5Hw)
