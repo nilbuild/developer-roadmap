@@ -4,6 +4,6 @@ Ask the agent to explain how a project is organized, where a feature lives or ho
 
 Visit the following resources to learn more:
 
-- [@official@Understanding your codebase](https://cursor.com/learn/understanding-your-codebase)
-- [@official@Understanding Unfamiliar Code with Cursor](https://cursor.com/for/code-understanding)
-- [@article@How AI Cursor Coding Agent Actually Explore Your Codebase: An End-to-End Look at Context Gathering](https://medium.com/@hari8185008552/how-ai-cursor-coding-agent-actually-explore-your-codebase-an-end-to-end-look-at-context-gathering-98f36a33b36a)
+- [@official@Understanding your codebase](https://docs.grok.com/build/agents-window/learn/understanding-your-codebase)
+- [@official@Understanding unfamiliar code with Grok Build](https://docs.grok.com/build/agents-window/guides/code-understanding)
+- [@article@How AI Cursor Coding Agent Explore Your Codebase](https://medium.com/@hari8185008552/how-ai-cursor-coding-agent-actually-explore-your-codebase-an-end-to-end-look-at-context-gathering-98f36a33b36a)

@@ -4,5 +4,5 @@ Typing `@` opens a picker to add files, folders, terminal output, past chats, Gi
 
 Visit the following resources to learn more:
 
-- [@official@Context](https://cursor.com/help/customization/context)
-- [@official@CLI usage](https://cursor.com/docs/cli/using)
+- [@official@@ mentions and context](https://docs.grok.com/build/agents-window/help/customization/context)
+- [@official@CLI usage](https://docs.grok.com/build/modes-and-commands)

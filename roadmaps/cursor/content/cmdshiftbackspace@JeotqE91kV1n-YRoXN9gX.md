@@ -4,4 +4,4 @@
 
 Visit the following resources to learn more:
 
-- [@official@Keyboard shortcuts](https://cursor.com/docs/reference/keyboard-shortcuts)
+- [@official@Keyboard shortcuts](https://docs.grok.com/build/agents-window/reference/keyboard-shortcuts)

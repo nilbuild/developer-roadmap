@@ -4,4 +4,4 @@
 
 Visit the following resources to learn more:
 
-- [@official@Worktrees](https://cursor.com/docs/configuration/worktrees)
+- [@official@Worktrees](https://docs.grok.com/build/agents-window/configuration/worktrees)

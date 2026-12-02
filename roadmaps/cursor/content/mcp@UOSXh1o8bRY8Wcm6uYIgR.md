@@ -4,5 +4,5 @@
 
 Visit the following resources to learn more:
 
-- [@official@CLI slash commands](https://cursor.com/docs/cli/reference/slash-commands)
-- [@official@MCP](https://cursor.com/docs/mcp)
+- [@official@CLI slash commands](https://docs.grok.com/build/modes-and-commands#core-tui-commands)
+- [@official@Model context protocol (MCP)](https://docs.grok.com/build/agents-window/mcp)

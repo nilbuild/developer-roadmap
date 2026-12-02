@@ -4,6 +4,6 @@ Everyday workflows are the repeatable ways you work with the agent. You explore 
 
 Visit the following resources to learn more:
 
-- [@official@Agent overview](https://cursor.com/docs/agent/overview)
-- [@official@Prompting](https://cursor.com/docs/agent/prompting)
-- [@official@Plan Mode](https://cursor.com/docs/agent/plan-mode)
+- [@official@Agent overview](https://docs.grok.com/build/agents-window/agent/overview)
+- [@official@Prompting agents](https://docs.grok.com/build/agents-window/agent/prompting)
+- [@official@Plan Mode](https://docs.grok.com/build/agents-window/agent/plan-mode)

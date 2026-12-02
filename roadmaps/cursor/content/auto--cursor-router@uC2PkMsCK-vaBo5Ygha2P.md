@@ -4,5 +4,5 @@ Auto lets Cursor choose the model for you. Cost mode favors lower token spend, w
 
 Visit the following resources to learn more:
 
-- [@official@Cursor Router](https://cursor.com/docs/cursor-router)
-- [@official@Models and pricing](https://cursor.com/docs/models-and-pricing)
+- [@official@Grok Build Router](https://docs.grok.com/build/agents-window/cursor-router)
+- [@official@Models & pricing](https://docs.grok.com/build/agents-window/models-and-pricing)

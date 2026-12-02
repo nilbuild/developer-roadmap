@@ -4,7 +4,7 @@ Agent modes set how much the agent is allowed to do. Agent has full tool access,
 
 Visit the following resources to learn more:
 
-- [@official@Plan Mode](https://cursor.com/docs/agent/plan-mode)
-- [@official@Debug Mode](https://cursor.com/docs/agent/debug-mode)
-- [@official@Design Mode](https://cursor.com/docs/agent/design-mode)
+- [@official@Plan Mode](https://docs.grok.com/build/agents-window/agent/plan-mode)
+- [@official@Debug Mode](https://docs.grok.com/build/agents-window/agent/debug-mode)
+- [@official@Design Mode](https://docs.grok.com/build/agents-window/agent/design-mode)
 - [@article@Cursor Modes Explained: Agent, Ask, Plan, and Debug](https://www.cursorforpms.com/guides/cursor-modes-explained)

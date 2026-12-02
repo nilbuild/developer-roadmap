@@ -4,5 +4,5 @@
 
 Visit the following resources to learn more:
 
-- [@official@Plan Mode](https://cursor.com/docs/agent/plan-mode)
-- [@official@CLI usage](https://cursor.com/docs/cli/using)
+- [@official@Plan Mode](https://docs.grok.com/build/agents-window/agent/plan-mode)
+- [@official@CLI usage](https://docs.grok.com/build/modes-and-commands)
