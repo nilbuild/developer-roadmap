@@ -1,6 +1,6 @@
 # Rules
 
-Rules are persistent instructions placed at the start of the model context. Project rules live in `.cursor/rules` as `.mdc` files with frontmatter that controls when they apply: always, when matching files are in context, when the agent decides they are relevant, or only when you mention them. Keep each rule short and focused, under about 500 lines. The Grok Build CLI reads `.md` files in `.grok/rules/`, and for compatibility in `.cursor/rules`, but it does not read `.mdc` files.
+Rules are system-level instructions that Grok Build includes at the start of the model context, because models keep no memory between completions. Project rules live in `.cursor/rules` as `.mdc` files, and their frontmatter (`description`, `globs`, `alwaysApply`) sets when each one applies: always, when the agent decides it is relevant, when matching files are in context, or only when you mention it with `@`. User rules apply across all your projects and Team rules come from the dashboard on Team and Enterprise plans, and all of them merge in the order Team, Project, User, with earlier sources winning conflicts. Create a rule with `/create-rule` or from Customize, and keep each one under about 500 lines. The terminal app reads `.md` files in `.grok/rules/`, and in `.cursor/rules/` and `.claude/rules/` for compatibility, but it does not read `.mdc` files.
 
 Visit the following resources to learn more:
 

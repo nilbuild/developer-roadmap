@@ -5,4 +5,3 @@
 Visit the following resources to learn more:
 
 - [@official@CLI usage](https://docs.grok.com/build/modes-and-commands)
-- [@official@CLI parameters](https://cursor.com/docs/cli/reference/parameters)

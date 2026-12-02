@@ -5,4 +5,3 @@
 Visit the following resources to learn more:
 
 - [@official@Terminal UI overview](https://docs.grok.com/build/overview)
-- [@official@CLI parameters](https://cursor.com/docs/cli/reference/parameters)

@@ -5,4 +5,3 @@ The earlier `agent rule` command (alias `agent generate-rule`) created a Grok Bu
 Visit the following resources to learn more:
 
 - [@official@Rules](https://docs.grok.com/build/agents-window/rules)
-- [@official@CLI parameters](https://cursor.com/docs/cli/reference/parameters)
