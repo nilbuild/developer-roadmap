@@ -1,4 +1,4 @@
-# /mcp
+# /mcps
 
 `/mcps` (alias `/connectors`) opens the extensions panel on the MCP tab inside a session, where you can see your servers and their status. It uses the same configuration as `grok mcp`.
 

@@ -1,4 +1,4 @@
-# Cursor Router
+# Grok Build Router
 
 Auto lets Grok Build choose the model for you. Cost mode favors lower token spend, while Balance and Intelligence use Grok Build Router, which classifies each request by task type and difficulty and sends it to a suitable model. Grok Build Router is available on Teams and Enterprise plans, and individual plans use Cost mode.
 

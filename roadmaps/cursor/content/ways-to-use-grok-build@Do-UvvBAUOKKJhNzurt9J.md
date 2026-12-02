@@ -1,4 +1,4 @@
-# Ways to Use Cursor
+# Ways to use Grok Build
 
 Grok Build runs in several places, and they share the same agent, rules and MCP configuration. You can work in the desktop editor, in the Agents Window, from the terminal with Grok Build CLI, in the cloud with Cloud Agents, and from the web or your phone. Grok Build also connects to GitHub, Slack, Linear and Jira, and the Grok Build SDK lets you call the agent from your own code.
 

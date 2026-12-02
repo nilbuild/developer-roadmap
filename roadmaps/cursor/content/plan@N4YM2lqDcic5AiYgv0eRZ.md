@@ -1,8 +1,7 @@
 # /plan
 
-`/plan` switches the CLI to Plan mode, shows the current plan, or submits a prompt in Plan mode when you add text. The agent researches and proposes an approach before editing code. `Shift+Tab` also rotates between modes.
+`/plan [description]` enters Plan mode, and with a description it also starts a turn in Plan mode. The agent explores the codebase and drafts a plan, and only the plan file can be edited until you approve it. `/view-plan` reopens a saved plan, and in the preview `a` approves, `s` requests changes and `c` comments. `Shift+Tab` also cycles between modes.
 
 Visit the following resources to learn more:
 
-- [@official@CLI slash commands](https://docs.grok.com/build/modes-and-commands#core-tui-commands)
-- [@official@Plan Mode](https://docs.grok.com/build/agents-window/agent/plan-mode)
+- [@official@Terminal UI plan mode](https://docs.grok.com/build/features/plan-mode)
