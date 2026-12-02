@@ -1,6 +1,6 @@
 # /mcp
 
-`/mcp` manages MCP servers inside a session. `/mcp list` shows servers and their status, and `/mcp list-tools <server>` shows that server's tools. It uses the same configuration as `agent mcp`.
+`/mcps` (alias `/connectors`) opens the extensions panel on the MCP tab inside a session, where you can see your servers and their status. It uses the same configuration as `grok mcp`.
 
 Visit the following resources to learn more:
 

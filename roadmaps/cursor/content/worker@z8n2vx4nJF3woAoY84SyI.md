@@ -1,6 +1,6 @@
 # worker
 
-`agent worker` starts a private cloud worker that runs Cloud Agents on your own machine or infrastructure. This keeps code and execution in your environment. Options include labels, a pool mode for one agent at a time, and `--computer-use` to let agents control the desktop. `agent worker debug` runs preflight checks.
+`cursor-agent worker` (also `agent worker`) starts a private cloud worker that runs Cloud Agents on your own machine or infrastructure. This keeps code and execution in your environment. The docs say not to use `grok worker` for this. Subcommands include `start`, `debug` for preflight checks and `controller`, and options include labels and a pool mode for one agent at a time.
 
 Visit the following resources to learn more:
 
