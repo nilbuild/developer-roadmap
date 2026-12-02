@@ -4,7 +4,7 @@ Cloud Agents run in isolated cloud VMs with a full development environment, so t
 
 Visit the following resources to learn more:
 
-- [@official@Cloud Agents](https://cursor.com/docs/cloud-agent)
-- [@official@Cloud Agent setup](https://cursor.com/docs/cloud-agent/setup)
-- [@article@Cursor cloud agents and automations: what to automate first](https://www.spotdev.co.uk/blog/cursor-cloud-agents-and-automations)
+- [@official@Cloud Agents](https://docs.grok.com/build/agents-window/cloud-agent)
+- [@official@Cloud environment setup](https://docs.grok.com/build/agents-window/cloud-agent/setup)
+- [@article@Cursor cloud agents and automations](https://www.spotdev.co.uk/blog/cursor-cloud-agents-and-automations)
 - [@video@How To Use Cursor Agents For Beginners](https://www.youtube.com/watch?v=tm94DULupNc)

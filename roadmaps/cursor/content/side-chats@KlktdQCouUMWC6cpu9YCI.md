@@ -4,6 +4,6 @@ A side chat is a full agent conversation linked to your main chat. It gets the m
 
 Visit the following resources to learn more:
 
-- [@official@Side chats](https://cursor.com/help/ai-features/side-chats)
+- [@official@Side chats](https://docs.grok.com/build/agents-window/help/ai-features/side-chats)
 - [@official@Side Chats and Conversation Search](https://cursor.com/changelog/side-chat)
-- [@article@Cursor Side Chats: Branch a Question Without Derailing](https://www.learncursor.dev/learn/cursor-agents/side-chats)
+- [@article@Cursor Side Chats: Branch a Question](https://www.learncursor.dev/learn/cursor-agents/side-chats)

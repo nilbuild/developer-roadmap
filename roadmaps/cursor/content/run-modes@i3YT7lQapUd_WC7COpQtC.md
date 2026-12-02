@@ -4,6 +4,6 @@ Run modes control when the agent can run actions without asking you. Auto-review
 
 Visit the following resources to learn more:
 
-- [@official@Run modes](https://cursor.com/docs/agent/security/run-modes)
-- [@official@Agent security](https://cursor.com/docs/agent/security)
+- [@official@Run modes](https://docs.grok.com/build/agents-window/agent/security/run-modes)
+- [@official@Agent security](https://docs.grok.com/build/agents-window/agent/security)
 - [@article@Cursor Auto-review Run Mode Guide](https://www.learncursor.dev/guides/cursor-auto-review-run-mode)

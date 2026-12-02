@@ -4,7 +4,7 @@ Advanced features go beyond chat and code edits. The Browser tool lets the agent
 
 Visit the following resources to learn more:
 
-- [@official@Browser tool](https://cursor.com/docs/agent/tools/browser)
-- [@official@Canvas tool](https://cursor.com/docs/agent/tools/canvas)
-- [@official@Voice chat](https://cursor.com/docs/agent/voice-chat)
-- [@official@Agent overview](https://cursor.com/docs/agent/overview)
+- [@official@Browser](https://docs.grok.com/build/agents-window/agent/tools/browser)
+- [@official@Canvases](https://docs.grok.com/build/agents-window/agent/tools/canvas)
+- [@official@Voice chat](https://docs.grok.com/build/agents-window/agent/voice-chat)
+- [@official@Agent overview](https://docs.grok.com/build/agents-window/agent/overview)

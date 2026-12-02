@@ -4,4 +4,4 @@ Ask mode is for read-only questions. The agent searches and reads your code and 
 
 Visit the following resources to learn more:
 
-- [@official@Ask mode](https://cursor.com/help/ai-features/ask-mode)
+- [@official@Ask mode](https://docs.grok.com/build/agents-window/help/ai-features/ask-mode)

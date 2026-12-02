@@ -4,7 +4,7 @@ Permissions and safety settings control what the agent can do without asking you
 
 Visit the following resources to learn more:
 
-- [@official@Agent security](https://cursor.com/docs/agent/security)
-- [@official@Run modes](https://cursor.com/docs/agent/security/run-modes)
-- [@official@Privacy](https://cursor.com/help/security-and-privacy/privacy)
+- [@official@Agent security](https://docs.grok.com/build/agents-window/agent/security)
+- [@official@Run modes](https://docs.grok.com/build/agents-window/agent/security/run-modes)
+- [@official@Privacy and data](https://docs.grok.com/build/agents-window/help/security-and-privacy/privacy)
 - [@article@The Cursor control model, explained](https://agenticcontrolplane.com/controls/cursor)

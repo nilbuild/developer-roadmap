@@ -4,4 +4,4 @@ Forking copies the current conversation into a new session so you can try a diff
 
 Visit the following resources to learn more:
 
-- [@official@CLI slash commands](https://cursor.com/docs/cli/reference/slash-commands)
+- [@official@CLI slash commands](https://docs.grok.com/build/modes-and-commands#core-tui-commands)

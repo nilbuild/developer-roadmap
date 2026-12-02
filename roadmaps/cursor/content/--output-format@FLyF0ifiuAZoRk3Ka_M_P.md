@@ -4,5 +4,5 @@
 
 Visit the following resources to learn more:
 
-- [@official@Output format](https://cursor.com/docs/cli/reference/output-format)
+- [@official@Output format](https://docs.grok.com/build/cli/headless-scripting#output-formats)
 - [@official@CLI parameters](https://cursor.com/docs/cli/reference/parameters)

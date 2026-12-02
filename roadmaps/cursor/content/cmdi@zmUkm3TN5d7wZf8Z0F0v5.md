@@ -4,5 +4,5 @@
 
 Visit the following resources to learn more:
 
-- [@official@Quickstart](https://cursor.com/docs/get-started/quickstart)
-- [@official@Keyboard shortcuts](https://cursor.com/help/customization/keyboard-shortcuts)
+- [@official@Quickstart](https://docs.grok.com/build/agents-window/get-started/quickstart)
+- [@official@Keyboard shortcuts](https://docs.grok.com/build/agents-window/help/customization/keyboard-shortcuts)

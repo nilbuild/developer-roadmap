@@ -4,5 +4,5 @@ Cursor Web at cursor.com/agents lets you start and follow Cloud Agents from any 
 
 Visit the following resources to learn more:
 
-- [@official@Cloud Agents](https://cursor.com/docs/cloud-agent)
-- [@official@Mobile and web](https://cursor.com/docs/cloud-agent/mobile)
+- [@official@Cloud Agents](https://docs.grok.com/build/agents-window/cloud-agent)
+- [@official@Grok Build for iOS](https://docs.grok.com/build/agents-window/cloud-agent/mobile)

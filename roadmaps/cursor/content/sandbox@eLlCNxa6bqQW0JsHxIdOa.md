@@ -4,5 +4,5 @@
 
 Visit the following resources to learn more:
 
-- [@official@CLI slash commands](https://cursor.com/docs/cli/reference/slash-commands)
-- [@official@Run modes](https://cursor.com/docs/agent/security/run-modes)
+- [@official@CLI slash commands](https://docs.grok.com/build/modes-and-commands#core-tui-commands)
+- [@official@Run modes](https://docs.grok.com/build/agents-window/agent/security/run-modes)

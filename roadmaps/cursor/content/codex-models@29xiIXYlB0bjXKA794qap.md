@@ -4,5 +4,5 @@ Cursor Models are the models Cursor offers itself: Composer 2.5 and the Grok 4.7
 
 Visit the following resources to learn more:
 
-- [@official@Models & Pricing](https://cursor.com/docs/models-and-pricing)
-- [@official@Available models](https://cursor.com/help/models-and-usage/available-models)
+- [@official@Models & Pricing](https://docs.grok.com/build/agents-window/models-and-pricing)
+- [@official@Available models](https://docs.grok.com/build/agents-window/help/models-and-usage/available-models)
