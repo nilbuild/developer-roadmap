@@ -4,5 +4,5 @@ You can run Grok Build CLI inside a GitHub Actions workflow to review code, fix 
 
 Visit the following resources to learn more:
 
-- [@official@GitHub Actions](https://cursor.com/docs/cli/github-actions)
+- [@official@Headless & scripting](https://docs.grok.com/build/cli/headless-scripting#headless-mode)
 - [@article@Cursor CLI in GitHub Actions](https://shattered.io/cursor-cli-github-actions-headless-agent-2026/)

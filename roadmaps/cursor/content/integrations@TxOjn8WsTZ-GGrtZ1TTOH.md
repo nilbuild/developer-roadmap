@@ -7,4 +7,4 @@ Visit the following resources to learn more:
 - [@official@Model and Integration Management](https://docs.grok.com/build/agents-window/enterprise/model-and-integration-management)
 - [@official@GitHub](https://docs.grok.com/build/agents-window/integrations/github)
 - [@official@Slack](https://docs.grok.com/build/agents-window/integrations/slack)
-- [@official@IDE integrations](http://cursor.com/docs/cli/acp#ide-integrations)
+- [@official@Headless & scripting](https://docs.grok.com/build/cli/headless-scripting#acp)

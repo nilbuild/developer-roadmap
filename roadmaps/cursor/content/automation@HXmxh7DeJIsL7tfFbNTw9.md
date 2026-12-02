@@ -5,6 +5,6 @@ Automation runs Grok Build without you at the keyboard. Headless mode runs the a
 Visit the following resources to learn more:
 
 - [@official@Headless & scripting](https://docs.grok.com/build/cli/headless-scripting)
-- [@official@GitHub Actions](https://cursor.com/docs/cli/github-actions)
+- [@official@Headless & scripting](https://docs.grok.com/build/cli/headless-scripting#headless-mode)
 - [@official@Automations](https://docs.grok.com/build/agents-window/cloud-agent/automations)
 - [@official@Bugbot](https://docs.grok.com/build/agents-window/bugbot)
