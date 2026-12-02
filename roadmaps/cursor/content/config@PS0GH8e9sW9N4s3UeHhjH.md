@@ -4,4 +4,4 @@
 
 Visit the following resources to learn more:
 
-- [@official@Settings reference](https://docs.grok.com/build/settings/reference)
+- [@official@CLI configuration](https://cursor.com/docs/cli/reference/configuration)

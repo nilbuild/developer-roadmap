@@ -1,6 +1,6 @@
 # models
 
-`grok models` lists the models available to your account. Use a model ID from the list with `--model`.
+`agent models` lists the models available to your account. The `--list-models` flag does the same. Use a model ID from the list with `--model`.
 
 Visit the following resources to learn more:
 
