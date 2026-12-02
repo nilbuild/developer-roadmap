@@ -1,6 +1,6 @@
 # status
 
-`agent status` shows whether you are logged in and which account is active. `agent whoami` is an alias, and `--format json` gives machine-readable output. Run it first if the CLI behaves as if you are signed out.
+`grok whoami` shows whether you are logged in and which account is active. Run it first if the CLI behaves as if you are signed out. `grok inspect` shows which rules, skills, plugins, hooks and MCP servers the CLI discovered.
 
 Visit the following resources to learn more:
 

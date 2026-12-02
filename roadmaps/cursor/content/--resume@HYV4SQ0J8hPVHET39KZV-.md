@@ -1,6 +1,6 @@
 # --resume
 
-`--resume [chatId]` resumes a chat session. With a chat ID it loads that thread, and without one it opens a picker. `--continue` is an alias that picks up the previous session, and `agent ls` shows chat IDs.
+`--resume [id]` (or `-r`) resumes a chat session. With a session ID it loads that thread, and without one it resumes the most recent. `--continue` (or `-c`) picks up the previous session, and `grok sessions list` shows session IDs.
 
 Visit the following resources to learn more:
 

@@ -1,6 +1,6 @@
 # --version
 
-`--version` (or `-v`) prints the installed Grok Build CLI version. Run `agent --version` after installing to confirm that the install worked. The CLI updates itself by default, and `agent update` updates it manually.
+`grok version` prints the installed Grok Build CLI version. Run it after installing to confirm that the install worked. The CLI updates itself by default, and `grok update` updates it manually, with `--check` to see whether a new version is available.
 
 Visit the following resources to learn more:
 
