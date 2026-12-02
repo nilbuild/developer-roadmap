@@ -4,4 +4,4 @@
 
 Visit the following resources to learn more:
 
-- [@official@CLI authentication](https://cursor.com/docs/cli/reference/authentication)
+- [@official@Terminal UI overview](https://docs.grok.com/build/overview)
