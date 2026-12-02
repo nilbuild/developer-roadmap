@@ -4,4 +4,5 @@
 
 Visit the following resources to learn more:
 
-- [@official@Headless & scripting](https://docs.grok.com/build/cli/headless-scripting)
+- [@official@Headless CLI](https://cursor.com/docs/cli/headless)
+- [@official@CLI parameters](https://cursor.com/docs/cli/reference/parameters)

@@ -4,4 +4,4 @@
 
 Visit the following resources to learn more:
 
-- [@official@Modes and commands](https://docs.grok.com/build/modes-and-commands)
+- [@official@CLI shell mode](https://cursor.com/docs/cli/shell-mode)

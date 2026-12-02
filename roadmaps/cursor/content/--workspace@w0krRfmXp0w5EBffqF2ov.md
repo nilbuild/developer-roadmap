@@ -4,4 +4,4 @@
 
 Visit the following resources to learn more:
 
-- [@official@CLI reference](https://docs.grok.com/build/cli/reference)
+- [@official@CLI parameters](https://cursor.com/docs/cli/reference/parameters)

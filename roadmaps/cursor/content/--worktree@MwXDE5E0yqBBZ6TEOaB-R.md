@@ -4,4 +4,5 @@
 
 Visit the following resources to learn more:
 
-- [@official@Worktrees](https://docs.grok.com/build/agents-window/configuration/worktrees)
+- [@official@Worktrees](https://cursor.com/docs/configuration/worktrees)
+- [@official@CLI parameters](https://cursor.com/docs/cli/reference/parameters)
