@@ -1,7 +1,7 @@
 # /help
 
-`/help` shows the available slash commands, and `/help <command>` shows details for one. Commands change between versions, so this is the best way to see what your CLI supports.
+`/help` opens a browser of the available slash commands and keyboard shortcuts. Commands change between versions, so this is the best way to see what your CLI supports. `grok --help` and `grok <subcommand> --help` do the same for the shell.
 
 Visit the following resources to learn more:
 
-- [@official@CLI slash commands](https://docs.grok.com/build/modes-and-commands#core-tui-commands)
+- [@official@Modes and commands](https://docs.grok.com/build/modes-and-commands)

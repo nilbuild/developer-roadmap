@@ -1,7 +1,7 @@
 # /model
 
-`/model` opens a list of models so you can switch without restarting. Add text to filter the list, and press `Tab` to edit the selection. The change applies to the current session.
+`/model <name>` (alias `/m`) switches the active model without restarting. The change applies to the current session. `/effort` sets the reasoning effort for the current model, and `Ctrl+M` opens the model picker when the prompt is not focused.
 
 Visit the following resources to learn more:
 
-- [@official@CLI slash commands](https://docs.grok.com/build/modes-and-commands#core-tui-commands)
+- [@official@Modes and commands](https://docs.grok.com/build/modes-and-commands)
