@@ -5,5 +5,4 @@ The model picker in the agent panel lets you choose between Grok Build's own mod
 Visit the following resources to learn more:
 
 - [@official@Models & pricing](https://docs.grok.com/build/agents-window/models-and-pricing)
-- [@official@CLI parameters](https://cursor.com/docs/cli/reference/parameters)
 - [@article@Cursor model selection](https://medium.com/@chrisdunlop_37984/cursor-model-selection-there-is-a-guide-you-can-follow-that-actually-helps-fbfd35c42e61)

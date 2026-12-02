@@ -5,4 +5,3 @@
 Visit the following resources to learn more:
 
 - [@official@Model context protocol (MCP)](https://docs.grok.com/build/agents-window/mcp)
-- [@official@CLI parameters](https://cursor.com/docs/cli/reference/parameters)
