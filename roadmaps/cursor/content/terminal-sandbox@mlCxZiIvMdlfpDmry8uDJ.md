@@ -6,4 +6,3 @@ Visit the following resources to learn more:
 
 - [@official@Run modes](https://cursor.com/docs/agent/security/run-modes)
 - [@official@Terminal tool](https://cursor.com/docs/agent/tools/terminal)
-- [@article@Cursor Agent: The Terminal Tool](https://www.learncursor.dev/learn/cursor-agents/agent-terminal-tool)
