@@ -1,6 +1,6 @@
 # Choosing Models
 
-The model picker in the agent panel lets you choose between Grok Build's own models and models from providers such as Anthropic, Google and Meta. In the CLI, use `/model`, `--model` or `grok models` to see what is available. Pick a faster model for simple edits and a stronger one for hard reasoning.
+The model picker in the agent panel lets you choose between Grok Build's own models and models from providers such as Anthropic, Google and Meta. In the TUI, use `/model`, `--model` or `grok models` to see what is available. Pick a faster model for simple edits and a stronger one for hard reasoning.
 
 Visit the following resources to learn more:
 

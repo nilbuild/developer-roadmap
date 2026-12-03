@@ -5,8 +5,8 @@ Agent SDK (`@grok/agent-sdk`, formerly `@cursor/bdk`) lets you define, test, eva
 Visit the following resources to learn more:
 
 - [@official@Agent SDK](https://docs.grok.com/build/agents-window/agent-sdk)
-- [@official@Build your first PR reviewer agent](https://docs.grok.com/build/agents-window/agent-sdk/quickstart)
-- [@official@Agent SDK CLI reference](https://docs.grok.com/build/agents-window/agent-sdk/reference/cli)
+- [@official@Build a PR reviewer (Agent SDK)](https://docs.grok.com/build/agents-window/agent-sdk/quickstart)
+- [@official@CLI (Agent SDK)](https://docs.grok.com/build/agents-window/agent-sdk/reference/cli)
 - [@official@Grok Build TypeScript SDK](https://docs.grok.com/build/agents-window/sdk/typescript)
 - [@official@Grok Build Python SDK](https://docs.grok.com/build/agents-window/sdk/python)
 - [@article@What the Cursor SDK is for](https://www.spotdev.co.uk/blog/cursor-sdk-internal-agents)

@@ -1,6 +1,6 @@
 # AGENTS.md
 
-`AGENTS.md` is a plain markdown instruction file with no metadata. Grok Build reads it from the project root and from subdirectories, and nested files combine with their parents so the most specific instructions win. It is a simple choice when you want one file that other coding tools can read too. The Grok Build CLI also reads `CLAUDE.md` files.
+`AGENTS.md` is a plain markdown instruction file with no metadata. Grok Build reads it from the project root and from subdirectories, and nested files combine with their parents so the most specific instructions win. It is a simple choice when you want one file that other coding tools can read too. The Grok Build TUI also reads `CLAUDE.md` files.
 
 Visit the following resources to learn more:
 

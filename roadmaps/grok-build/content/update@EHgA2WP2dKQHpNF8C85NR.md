@@ -5,4 +5,4 @@
 Visit the following resources to learn more:
 
 - [@official@CLI reference](https://docs.grok.com/build/cli/reference)
-- [@official@What's new in Grok Build](https://docs.grok.com/build/whats-new)
+- [@official@The new Grok Build CLI](https://docs.grok.com/build/whats-new)

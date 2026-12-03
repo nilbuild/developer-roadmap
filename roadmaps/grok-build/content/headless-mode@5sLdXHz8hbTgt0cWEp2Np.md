@@ -5,5 +5,5 @@ Headless mode runs the agent without the interactive interface, using `grok -p "
 Visit the following resources to learn more:
 
 - [@official@Headless & scripting](https://docs.grok.com/build/cli/headless-scripting)
-- [@official@Output format](https://docs.grok.com/build/cli/headless-scripting#output-formats)
+- [@official@Output formats](https://docs.grok.com/build/cli/headless-scripting#output-formats)
 - [@article@Cursor CLI: Headless, Terminal-Native Coding](https://www.learncursor.dev/guides/cursor-cli)
