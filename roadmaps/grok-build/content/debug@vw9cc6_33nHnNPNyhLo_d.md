@@ -4,5 +4,5 @@
 
 Visit the following resources to learn more:
 
-- [@official@CLI slash commands](https://docs.grok.com/build/modes-and-commands#core-tui-commands)
+- [@official@Core TUI commands](https://docs.grok.com/build/modes-and-commands#core-tui-commands)
 - [@official@Debug Mode](https://docs.grok.com/build/agents-window/agent/debug-mode)

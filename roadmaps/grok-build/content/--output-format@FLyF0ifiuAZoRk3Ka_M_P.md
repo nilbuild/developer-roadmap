@@ -4,4 +4,4 @@
 
 Visit the following resources to learn more:
 
-- [@official@Output format](https://docs.grok.com/build/cli/headless-scripting#output-formats)
+- [@official@Output formats](https://docs.grok.com/build/cli/headless-scripting#output-formats)

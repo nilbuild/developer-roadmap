@@ -1,6 +1,6 @@
 # MCP
 
-MCP (Model Context Protocol) connects Grok Build to external tools and data sources such as issue trackers, databases and design tools. You configure servers in `.cursor/mcp.json` for a project or `~/.cursor/mcp.json` globally, using stdio, SSE or Streamable HTTP transports. The Grok Build CLI reads `[mcp_servers.<name>]` tables in `~/.grok/config.toml` instead. Grok Build asks for approval before running MCP tools, and remote servers can use OAuth.
+MCP (Model Context Protocol) connects Grok Build to external tools and data sources such as issue trackers, databases and design tools. You configure servers in `.cursor/mcp.json` for a project or `~/.cursor/mcp.json` globally, using stdio, SSE or Streamable HTTP transports. The Grok Build TUI reads `[mcp_servers.<name>]` tables in `~/.grok/config.toml` instead. Grok Build asks for approval before running MCP tools, and remote servers can use OAuth.
 
 Visit the following resources to learn more:
 

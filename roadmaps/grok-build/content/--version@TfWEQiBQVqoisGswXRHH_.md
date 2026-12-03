@@ -4,4 +4,4 @@
 
 Visit the following resources to learn more:
 
-- [@official@CLI installation](https://docs.grok.com/build/overview#install)
+- [@official@Install](https://docs.grok.com/build/overview#install)
