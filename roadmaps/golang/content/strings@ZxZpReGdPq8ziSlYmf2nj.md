@@ -1,9 +1,9 @@
 # Strings
 
-Immutable sequences of bytes representing UTF-8 encoded text. String operations create new strings rather than modifying existing ones. Iterate by bytes (indexing) or runes (for range). Convert between strings and byte slices. Understanding strings helps with text manipulation and performance.
+A Go string is an immutable sequence of bytes. It can hold arbitrary data, including UTF-8 text. Indexing a string gives you a single byte. A `for range` loop decodes UTF-8 and gives you each rune and its starting byte index. To work with the individual bytes in a mutable slice, convert the string to `[]byte`.
 
 Visit the following resources to learn more:
 
 - [@official@String](https://go.dev/blog/strings)
-- [@official@Go Speculation](https://go.dev/ref/spec)
+- [@official@Go Specification: String types](https://go.dev/ref/spec#String_types)
 - [@article@Golang Quick Reference: Strings. Introduction](https://medium.com/@golangda/golang-quick-reference-strings-0d68bb036c29)
