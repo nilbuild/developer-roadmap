@@ -19,7 +19,7 @@ In Next.js, routing is primarily handled through the `app` directory (introduced
 Visit the following resources to learn more:
 
 - [@official@Project structure and organization](https://nextjs.org/docs/app/getting-started/project-structure)
-- [@video@Next.js 15 Tutorial - Routing](https://www.youtube.com/watch?v=9602Yzvd7i)
+- [@video@Next.js 15 Tutorial - Routing](https://www.youtube.com/watch?v=9602Yzvd7ik)
 - [@video@Next.js 15 Tutorial - Nested Routes](https://www.youtube.com/watch?v=H7JjKjkC33c)
 - [@video@Next.js 15 Tutorial - Dynamic Routes](https://www.youtube.com/watch?v=k9g6aVLH3p4)
 - [@video@Next.js 15 Tutorial - Nested Dynamic Routes](https://www.youtube.com/watch?v=edrJf0GKfAI)

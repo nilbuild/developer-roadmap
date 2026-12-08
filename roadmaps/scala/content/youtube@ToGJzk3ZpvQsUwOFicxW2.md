@@ -4,7 +4,7 @@ YouTube can be a fantastic resource for learning Scala. On the platform, you can
 
 Visit the following resources to learn more:
 
-- [@video@Rock the JVM](https://www.youtube.com/@rockth)
+- [@video@Rock the JVM](https://www.youtube.com/@rockthejvm)
 - [@video@Software Mill - YouTube channel](https://www.youtube.com/@SoftwareMillCom)
 - [@video@Dev Inside You](https://www.youtube.com/@DevInsideYou)
 - [@video@Scala Days - YouTube channel](https://www.youtube.com/@ScalaDaysConferences)
