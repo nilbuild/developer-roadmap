@@ -1,6 +1,6 @@
 # /compact
 
-The `/compact` command is a context management tool designed to optimize your session's memory when the context window begins to fill up. Instead of completely wiping your history like `/clear`, `/compact` instructs Claude to generate a concise summary of the key decisions, code changes, and project state established so far. It then replaces the bulky, line-by-line conversation history with this summarized version, effectively "compressing" the tokens used while preserving the essential knowledge the AI needs to continue the task.
+`/compact` replaces the conversation history with a short summary of key decisions, code changes and project state, freeing context without losing progress. Unlike `/clear`, it keeps what Claude needs to continue. Claude Code also auto-compacts when a session reaches 400K tokens.
 
 Visit the following resources to learn more:
 

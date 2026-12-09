@@ -6,4 +6,5 @@ Visit the following resources to learn more:
 
 - [@course@Langchain Academy](https://academy.langchain.com/collections)
 - [@official@Langchain](https://www.langchain.com/)
+- [@article@LangChain Tutorial: From Prompts to RAG and AI Agents](https://realpython.com/langchain-tutorial/)
 - [@video@What is LangChain?](https://www.youtube.com/watch?v=1bUy-1hGZpI)
