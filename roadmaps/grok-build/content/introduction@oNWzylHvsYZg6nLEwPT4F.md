@@ -1,6 +1,6 @@
 # Introduction
 
-Grok Build is an AI code editor built around a coding agent. The agent searches a repository, reads files, edits code, runs terminal commands, and reports what it changed. It works in the desktop editor, the terminal, the cloud, and on a phone, and all these places share the same rules and MCP configuration.
+Grok Build, formerly Cursor, is an AI code editor built around a coding agent. The agent searches a repository, reads files, edits code, runs terminal commands, and reports what it changed. It works in the desktop editor, the terminal, the cloud, and on a phone, and all these places share the same rules and MCP configuration.
 
 Visit the following resources to learn more:
 
