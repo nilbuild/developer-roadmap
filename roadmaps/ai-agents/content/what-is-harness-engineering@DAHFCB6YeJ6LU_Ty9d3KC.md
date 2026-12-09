@@ -5,5 +5,6 @@ Harness engineering is the practice of designing everything that surrounds a mod
 Visit the following resources to learn more:
 
 - [@article@What Is Harness Engineering? A Hands-On Introduction](https://towardsdatascience.com/what-is-harness-engineering-a-hands-on-introduction/)
+- [@article@A Visual Guide to Agent Harnesses](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses)
 - [@video@The 3 Levels of Harness Engineering (Beginner to Pro)](https://www.youtube.com/watch?v=z1EaBe9oIME)
 - [@video@What is Harness Engineering?](https://www.youtube.com/watch?v=q9Vaoz0hd0U)
