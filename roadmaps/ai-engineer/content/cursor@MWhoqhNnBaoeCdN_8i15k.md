@@ -7,5 +7,4 @@ Visit the following resources to learn more:
 - [@official@Cursor is now Grok Build](https://grok.com/news/cursor-is-now-grok-build)
 - [@official@Quickstart](https://docs.grok.com/build/agents-window/get-started/quickstart)
 - [@official@Terminal UI overview](https://docs.grok.com/build/overview)
-- [@article@Claude Code vs Cursor: Which AI Coding Tool To Choose](https://roadmap.sh/claude-code/vs-cursor)
 - [@video@Cursor AI Tutorial for Beginners](https://www.youtube.com/watch?v=3289vhOUdKA)
