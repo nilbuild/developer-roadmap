@@ -5,5 +5,5 @@ The Browser tool lets the agent control a web view inside Grok Build. It can ope
 Visit the following resources to learn more:
 
 - [@official@Browser](https://docs.grok.com/build/agents-window/agent/tools/browser)
-- [@article@Run End-to-End Tests from Your Terminal with Kane CLI](https://www.testmuai.com/blog/cursor-browser-automation/)
+- [@article@Run End-to-End Tests from Terminal with Kane CLI](https://www.testmuai.com/blog/cursor-browser-automation/)
 - [@video@Cursor 2.0 Browser: SHOW to AI Agent What You Mean](https://www.youtube.com/watch?v=VK56Ww5KLww)

@@ -6,4 +6,4 @@ Visit the following resources to learn more:
 
 - [@roadmap@Visit the Dedicated Claude Code Roadmap](https://roadmap.sh/claude-code)
 - [@roadmap@Visit the Dedicated Codex Roadmap](https://roadmap.sh/codex)
-- [@article@Codex vs Cursor Review - Medium](https://medium.com/realworld-ai-use-cases/codex-vs-cursor-review-which-ai-coding-tool-actually-wins-648b7d8d7e7a)
+- [@article@Grok Build vs Codex vs Claude Code](https://myclaw.ai/blog/grok-build-vs-codex-vs-claude-code)

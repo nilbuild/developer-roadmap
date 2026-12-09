@@ -7,4 +7,4 @@ Visit the following resources to learn more:
 - [@official@Modes and commands](https://docs.grok.com/build/modes-and-commands)
 - [@official@@ mentions and context](https://docs.grok.com/build/agents-window/help/customization/context)
 - [@official@Side chats](https://docs.grok.com/build/agents-window/help/ai-features/side-chats)
-- [@article@Cursor Context Management: Rules, AGENTS.md, and MCP](https://datalakehousehub.com/blog/2026-03-context-management-cursor/)
+- [@article@Cursor Context Management: Rules, AGENTS.md, MCP](https://datalakehousehub.com/blog/2026-03-context-management-cursor/)

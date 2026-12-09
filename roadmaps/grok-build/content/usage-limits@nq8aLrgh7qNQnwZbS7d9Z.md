@@ -7,4 +7,4 @@ Visit the following resources to learn more:
 - [@official@Usage and limits](https://docs.grok.com/build/agents-window/help/models-and-usage/usage-limits)
 - [@official@Models & Pricing](https://docs.grok.com/build/agents-window/models-and-pricing)
 - [@article@Cursor Limits: Usage Caps Explained](https://www.verdent.ai/guides/cursor-usage-limits-explained)
-- [@video@I Tested Usage Limits for Claude, Codex, and Cursor](https://www.youtube.com/watch?v=3d2RRFL8ZFw)
+- [@video@I Tested Usage Limits for Claude, Codex, Cursor](https://www.youtube.com/watch?v=3d2RRFL8ZFw)

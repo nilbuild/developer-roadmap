@@ -6,4 +6,4 @@ Visit the following resources to learn more:
 
 - [@official@Agent overview](https://docs.grok.com/build/agents-window/agent/overview)
 - [@article@What Is an AI Agent Loop?](https://www.jetbrains.com/pages/ai-agents/architecture/ai-agent-loops/)
-- [@video@What Is Loop Engineering? Building Better AI Agents](https://www.youtube.com/watch?v=DQBqh6gcx7U)
+- [@video@What Is Loop Engineering?](https://www.youtube.com/watch?v=DQBqh6gcx7U)

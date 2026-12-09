@@ -6,5 +6,5 @@ Visit the following resources to learn more:
 
 - [@official@Agent overview](https://docs.grok.com/build/agents-window/agent/overview)
 - [@official@Modes and commands](https://docs.grok.com/build/modes-and-commands)
-- [@official@What are agent sessions? Claude Code, Codex, Cursor](https://flaviocopes.com/ai-glossary/sessions/)
+- [@official@What are agent sessions?](https://flaviocopes.com/ai-glossary/sessions/)
 - [@article@How to Carry Cursor Context Across Sessions](https://www.memorylake.ai/en/blogs/carry-cursor-context-across-sessions)

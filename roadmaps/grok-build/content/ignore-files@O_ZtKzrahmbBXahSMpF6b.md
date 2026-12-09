@@ -5,4 +5,4 @@ A `.cursorignore` file in the project root lists files and folders that Grok Bui
 Visit the following resources to learn more:
 
 - [@official@Ignore files](https://docs.grok.com/build/agents-window/help/customization/ignore-files)
-- [@article@Cursor Ignore File (.cursorignore): Syntax and Setup](https://fast.io/resources/cursor-ignore-file/)
+- [@article@Cursor Ignore File (.cursorignore) - Fast.io](https://fast.io/resources/cursor-ignore-file/)

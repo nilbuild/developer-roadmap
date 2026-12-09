@@ -7,5 +7,5 @@ Visit the following resources to learn more:
 - [@official@Subagents](https://docs.grok.com/build/agents-window/subagents)
 - [@official@Introducing subagents](https://cursor.com/changelog/2-4#subagents)
 - [@official@Agent messaging](https://docs.grok.com/build/features/agent-messaging)
-- [@article@Subagents in Claude Code, Cursor, Codex, and VS Code](https://www.morphllm.com/subagent)
+- [@article@Subagents in Claude Code, Cursor, Codex, VS Code](https://www.morphllm.com/subagent)
 - [@video@Cursor Subagents](https://www.youtube.com/watch?v=pFJW8D_oHtU)
