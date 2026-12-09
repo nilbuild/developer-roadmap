@@ -5,4 +5,4 @@ Workflows break a large task into steps and run them across many subagents in pa
 Visit the following resources to learn more:
 
 - [@official@Workflows](https://docs.grok.com/build/features/workflows)
-- [@article@xAI Grok Build Workflows Make Orchestration the Product](https://rohitai.com/blog/xai-grok-build-workflows-parallel-agents)
+- [@article@xAI Grok Build Workflows](https://rohitai.com/blog/xai-grok-build-workflows-parallel-agents)

@@ -7,4 +7,4 @@ Visit the following resources to learn more:
 - [@official@Tab completion](https://docs.grok.com/build/agents-window/help/ai-features/tab)
 - [@official@Tab completions](https://docs.grok.com/build/agents-window/help/troubleshooting/tab-issues)
 - [@article@Meet Cursor Tab and Never Look Back](https://neon.com/blog/tab-coding-cursor)
-- [@article@Cursor Tab: How Autocomplete Predicts Your Next Edit](https://www.learncursor.dev/learn/cursor-basics/cursor-tab)
+- [@article@Cursor Tab: How Autocomplete Predicts Edits](https://www.learncursor.dev/learn/cursor-basics/cursor-tab)

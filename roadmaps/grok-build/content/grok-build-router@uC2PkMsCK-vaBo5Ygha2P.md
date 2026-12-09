@@ -6,5 +6,5 @@ Visit the following resources to learn more:
 
 - [@official@Grok Build Router](https://docs.grok.com/build/agents-window/cursor-router)
 - [@official@Introducing Cursor Router](https://cursor.com/changelog/router)
-- [@article@Cursor Router: How Auto Picks a Model for Every Request](https://www.learncursor.dev/learn/cursor-for-teams/cursor-router)
+- [@article@Cursor Router: How Auto Picks a Model](https://www.learncursor.dev/learn/cursor-for-teams/cursor-router)
 - [@video@I Tested Cursor Router So You Don't Have To](https://www.youtube.com/watch?v=sRe6s2F2SU8)
