@@ -7,3 +7,4 @@ Visit the following resources to learn more:
 - [@opensource@CAP FAQ](https://github.com/henryr/cap-faq)
 - [@article@A plain english introduction to CAP theorem](http://ksat.me/a-plain-english-introduction-to-cap-theorem)
 - [@video@The CAP theorem](https://www.youtube.com/watch?v=k-Yaq8AHlFA)
+- [@article@Interactive CAP Theorem Partition Simulator](https://systemblocks.dev/learn/cap-theorem)
