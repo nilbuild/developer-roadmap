@@ -5,4 +5,4 @@ Hope is an agentic architect that transforms human prompts into composable, prod
 Visit the following resources to learn more:
 
 - [@official@Hope: Ships to Production](https://bit.cloud/products/hope-ai?c=ai-roadmap)
-- [@official@Get started with Hope](https://bit.cloud/docs?c=rsh-a)
+- [@official@Get started with Hope](https://bit.cloud/docsc=rsh-a?c=rsh-a)
