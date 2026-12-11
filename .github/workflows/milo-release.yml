@@ -1,0 +1,347 @@
+name: Release milo
+run-name: ${{ github.ref_type == 'tag' && format('Release {0}', github.ref_name) || format('Test build of milo {0} ({1})', inputs.ref, inputs.channel) }}
+
+on:
+  push:
+    tags: ['milo-v*']
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: Branch or commit of roadmapsh/milo to build. A manual run builds, signs and notarizes, and publishes nothing.
+        required: true
+        default: main
+      channel:
+        description: Which app to build
+        type: choice
+        options: [dev, production]
+        default: dev
+
+concurrency:
+  group: milo-release-${{ github.ref_name }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+env:
+  MILO_SOURCE: roadmapsh/milo
+  FEEDS_TAG: milo-updates
+
+jobs:
+  plan:
+    name: Version, source and notes
+    runs-on: ubuntu-latest
+    outputs:
+      version: ${{ steps.plan.outputs.version }}
+      channel: ${{ steps.plan.outputs.channel }}
+      source: ${{ steps.plan.outputs.source }}
+      publish: ${{ steps.plan.outputs.publish }}
+      notes: ${{ steps.plan.outputs.notes }}
+    steps:
+      - id: plan
+        env:
+          GH_TOKEN: ${{ github.token }}
+          INPUT_REF: ${{ inputs.ref }}
+          INPUT_CHANNEL: ${{ inputs.channel }}
+        run: |
+          NOTES="$RUNNER_TEMP/notes.md"
+          if [ "$GITHUB_REF_TYPE" = tag ]; then
+            VERSION="${GITHUB_REF_NAME#milo-v}"
+            REF=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/$GITHUB_REF_NAME")
+            if [ "$(jq -r .object.type <<< "$REF")" != tag ]; then
+              echo "::error::$GITHUB_REF_NAME has to be an annotated tag. Cut releases with make release or make release-dev in $MILO_SOURCE."
+              exit 1
+            fi
+            MESSAGE=$(gh api "repos/$GITHUB_REPOSITORY/git/tags/$(jq -r .object.sha <<< "$REF")" -q .message)
+            SOURCE=$(sed -n 's/^source: \([0-9a-f]\{40\}\)$/\1/p' <<< "$MESSAGE")
+            if [ -z "$SOURCE" ]; then
+              echo "::error::The tag message doesn't name a $MILO_SOURCE commit (source: <sha>)."
+              exit 1
+            fi
+            sed '/^source: [0-9a-f]\{40\}$/d' <<< "$MESSAGE" > "$NOTES"
+            PUBLISH=true
+            if [[ "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+              CHANNEL=production
+            elif [[ "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+-dev\.[0-9]+$ ]]; then
+              CHANNEL=dev
+            else
+              echo "::error::$VERSION is not a version like 0.2.0 or 0.2.1-dev.3"
+              exit 1
+            fi
+          else
+            VERSION="0.0.0-test.$GITHUB_RUN_NUMBER"
+            SOURCE="${INPUT_REF:-main}"
+            CHANNEL="${INPUT_CHANNEL:-dev}"
+            PUBLISH=false
+            echo "Test build of $SOURCE." > "$NOTES"
+          fi
+          echo "Building milo $VERSION ($CHANNEL) from $MILO_SOURCE@$SOURCE, publish: $PUBLISH"
+          {
+            echo "version=$VERSION"
+            echo "channel=$CHANNEL"
+            echo "source=$SOURCE"
+            echo "publish=$PUBLISH"
+            echo 'notes<<MILO_NOTES_EOF'
+            cat "$NOTES"
+            echo 'MILO_NOTES_EOF'
+          } >> "$GITHUB_OUTPUT"
+
+  macos:
+    name: milo for macOS (universal)
+    needs: plan
+    runs-on: macos-latest
+    timeout-minutes: 90
+    steps:
+      - name: Check out milo
+        env:
+          SOURCE_SSH_KEY: ${{ secrets.MILO_SOURCE_SSH_KEY }}
+          SOURCE: ${{ needs.plan.outputs.source }}
+        run: |
+          KEY="$RUNNER_TEMP/source_key"
+          printf '%s\n' "$SOURCE_SSH_KEY" > "$KEY"
+          chmod 600 "$KEY"
+          export GIT_SSH_COMMAND="ssh -i $KEY -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new -o LogLevel=ERROR"
+          git init -q .
+          git remote add origin "git@github.com:$MILO_SOURCE.git"
+          git fetch -q --depth 1 origin "$SOURCE"
+          git -c advice.detachedHead=false checkout -q FETCH_HEAD
+          git remote remove origin
+          rm -f "$KEY"
+
+      - uses: oven-sh/setup-bun@v2
+
+      - name: Tools
+        run: |
+          rustup target add aarch64-apple-darwin x86_64-apple-darwin
+          cd apps/desktop && bun install --frozen-lockfile
+
+      - name: Stamp the version
+        env:
+          VERSION: ${{ needs.plan.outputs.version }}
+          CHANNEL: ${{ needs.plan.outputs.channel }}
+        run: |
+          perl -0pi -e 's/(\[workspace\.package\][^\[]*?\nversion = ")[^"]*(")/${1}'"$VERSION"'${2}/' Cargo.toml
+          grep -q "^version = \"$VERSION\"" Cargo.toml
+          BASE='{}'
+          if [ "$CHANNEL" = dev ]; then
+            BASE=$(cat apps/desktop/src-tauri/tauri.dev.conf.json)
+          fi
+          jq -n --argjson base "$BASE" --arg version "$VERSION" '$base * {version: $version, bundle: {createUpdaterArtifacts: true}}' > "$RUNNER_TEMP/release.conf.json"
+          cat "$RUNNER_TEMP/release.conf.json"
+
+      - name: Signing certificate and notary key
+        env:
+          APPLE_CERTIFICATE: ${{ secrets.MILO_APPLE_CERTIFICATE }}
+          APPLE_CERTIFICATE_PASSWORD: ${{ secrets.MILO_APPLE_CERTIFICATE_PASSWORD }}
+          APPLE_API_PRIVATE_KEY: ${{ secrets.MILO_APPLE_API_PRIVATE_KEY }}
+        run: |
+          KEYCHAIN="$RUNNER_TEMP/release.keychain-db"
+          KEYCHAIN_PASSWORD="$(openssl rand -hex 16)"
+          echo "$APPLE_CERTIFICATE" | base64 --decode > "$RUNNER_TEMP/cert.p12"
+          security create-keychain -p "$KEYCHAIN_PASSWORD" "$KEYCHAIN"
+          security set-keychain-settings -lut 7200 "$KEYCHAIN"
+          security unlock-keychain -p "$KEYCHAIN_PASSWORD" "$KEYCHAIN"
+          security import "$RUNNER_TEMP/cert.p12" -P "$APPLE_CERTIFICATE_PASSWORD" -T /usr/bin/codesign -T /usr/bin/security -t cert -f pkcs12 -k "$KEYCHAIN"
+          security set-key-partition-list -S apple-tool:,apple: -k "$KEYCHAIN_PASSWORD" "$KEYCHAIN" > /dev/null
+          security list-keychains -d user -s "$KEYCHAIN" $(security list-keychains -d user | tr -d '"')
+          rm "$RUNNER_TEMP/cert.p12"
+          printf '%s\n' "$APPLE_API_PRIVATE_KEY" > "$RUNNER_TEMP/notary.p8"
+
+      - name: Build, sign and notarize
+        env:
+          APPLE_SIGNING_IDENTITY: ${{ secrets.MILO_APPLE_SIGNING_IDENTITY }}
+          APPLE_API_KEY: ${{ secrets.MILO_APPLE_API_KEY }}
+          APPLE_API_ISSUER: ${{ secrets.MILO_APPLE_API_ISSUER }}
+          TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.MILO_TAURI_SIGNING_PRIVATE_KEY }}
+          TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.MILO_TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
+        run: |
+          export APPLE_API_KEY_PATH="$RUNNER_TEMP/notary.p8"
+          cd apps/desktop
+          bun run tauri build --target universal-apple-darwin --bundles app,dmg --config "$RUNNER_TEMP/release.conf.json"
+
+      - name: Notarize the disk image
+        env:
+          APPLE_SIGNING_IDENTITY: ${{ secrets.MILO_APPLE_SIGNING_IDENTITY }}
+          APPLE_API_KEY: ${{ secrets.MILO_APPLE_API_KEY }}
+          APPLE_API_ISSUER: ${{ secrets.MILO_APPLE_API_ISSUER }}
+        run: |
+          BUNDLE=target/universal-apple-darwin/release/bundle
+          APP=$(ls -d "$BUNDLE"/macos/*.app)
+          DMG=$(ls "$BUNDLE"/dmg/*.dmg)
+          xcrun stapler validate "$APP"
+          spctl --assess --type execute --verbose=2 "$APP"
+          codesign --force --timestamp --sign "$APPLE_SIGNING_IDENTITY" "$DMG"
+          xcrun notarytool submit "$DMG" --key "$RUNNER_TEMP/notary.p8" --key-id "$APPLE_API_KEY" --issuer "$APPLE_API_ISSUER" --wait --timeout 30m
+          xcrun stapler staple "$DMG"
+          spctl --assess --type open --context context:primary-signature --verbose=2 "$DMG"
+          mkdir -p dist
+          cp "$DMG" dist/milo.dmg
+          cp "$BUNDLE"/macos/*.app.tar.gz dist/milo.app.tar.gz
+          cp "$BUNDLE"/macos/*.app.tar.gz.sig dist/milo.app.tar.gz.sig
+          ls -lh dist
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: milo-macos
+          path: dist/
+          retention-days: 7
+          if-no-files-found: error
+
+  linux:
+    name: milo for Linux (${{ matrix.arch }})
+    needs: plan
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 90
+    strategy:
+      matrix:
+        include:
+          - runner: ubuntu-22.04
+            arch: amd64
+          - runner: ubuntu-22.04-arm
+            arch: arm64
+    steps:
+      - name: Check out milo
+        env:
+          SOURCE_SSH_KEY: ${{ secrets.MILO_SOURCE_SSH_KEY }}
+          SOURCE: ${{ needs.plan.outputs.source }}
+        run: |
+          KEY="$RUNNER_TEMP/source_key"
+          printf '%s\n' "$SOURCE_SSH_KEY" > "$KEY"
+          chmod 600 "$KEY"
+          export GIT_SSH_COMMAND="ssh -i $KEY -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new -o LogLevel=ERROR"
+          git init -q .
+          git remote add origin "git@github.com:$MILO_SOURCE.git"
+          git fetch -q --depth 1 origin "$SOURCE"
+          git -c advice.detachedHead=false checkout -q FETCH_HEAD
+          git remote remove origin
+          rm -f "$KEY"
+
+      - uses: oven-sh/setup-bun@v2
+
+      - name: Tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libwebkit2gtk-4.1-dev build-essential file libxdo-dev libssl-dev libayatana-appindicator3-dev librsvg2-dev patchelf > /dev/null
+          cd apps/desktop && bun install --frozen-lockfile
+
+      - name: Stamp the version
+        env:
+          VERSION: ${{ needs.plan.outputs.version }}
+          CHANNEL: ${{ needs.plan.outputs.channel }}
+        run: |
+          perl -0pi -e 's/(\[workspace\.package\][^\[]*?\nversion = ")[^"]*(")/${1}'"$VERSION"'${2}/' Cargo.toml
+          grep -q "^version = \"$VERSION\"" Cargo.toml
+          BASE='{}'
+          if [ "$CHANNEL" = dev ]; then
+            BASE=$(cat apps/desktop/src-tauri/tauri.dev.conf.json)
+          fi
+          jq -n --argjson base "$BASE" --arg version "$VERSION" '$base * {version: $version, bundle: {createUpdaterArtifacts: true}}' > "$RUNNER_TEMP/release.conf.json"
+          cat "$RUNNER_TEMP/release.conf.json"
+
+      - name: Build
+        env:
+          TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.MILO_TAURI_SIGNING_PRIVATE_KEY }}
+          TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.MILO_TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
+          ARCH: ${{ matrix.arch }}
+        run: |
+          cd apps/desktop
+          bun run tauri build --bundles appimage,deb --config "$RUNNER_TEMP/release.conf.json"
+          cd ../..
+          BUNDLE=target/release/bundle
+          mkdir -p dist
+          cp "$BUNDLE"/appimage/*.AppImage "dist/milo_$ARCH.AppImage"
+          cp "$BUNDLE"/appimage/*.AppImage.sig "dist/milo_$ARCH.AppImage.sig"
+          cp "$BUNDLE"/deb/*.deb "dist/milo_$ARCH.deb"
+          if ls "$BUNDLE"/deb/*.deb.sig > /dev/null 2>&1; then
+            cp "$BUNDLE"/deb/*.deb.sig "dist/milo_$ARCH.deb.sig"
+          fi
+          ls -lh dist
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: milo-linux-${{ matrix.arch }}
+          path: dist/
+          retention-days: 7
+          if-no-files-found: error
+
+  publish:
+    name: Publish the release and update feed
+    needs: [plan, macos, linux]
+    if: needs.plan.outputs.publish == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: milo-*
+          path: dist
+          merge-multiple: true
+
+      - name: Write the notes and update feed
+        env:
+          VERSION: ${{ needs.plan.outputs.version }}
+          NOTES_TEXT: ${{ needs.plan.outputs.notes }}
+        run: |
+          printf '%s\n' "$NOTES_TEXT" > notes.md
+          BASE="https://github.com/$GITHUB_REPOSITORY/releases/download/$GITHUB_REF_NAME"
+          python3 - "$VERSION" "$BASE" dist notes.md feed.json <<'PY'
+          import datetime, json, os, sys
+          version, base, folder, notes, out = sys.argv[1:]
+          files = {
+              "darwin-aarch64": "milo.app.tar.gz",
+              "darwin-x86_64": "milo.app.tar.gz",
+              "linux-x86_64": "milo_amd64.AppImage",
+              "linux-aarch64": "milo_arm64.AppImage",
+              "linux-x86_64-deb": "milo_amd64.deb",
+              "linux-aarch64-deb": "milo_arm64.deb",
+          }
+          platforms = {}
+          for key, name in files.items():
+              sig = os.path.join(folder, name + ".sig")
+              if os.path.isfile(sig):
+                  platforms[key] = {"signature": open(sig).read().strip(), "url": f"{base}/{name}"}
+          for required in ("darwin-aarch64", "linux-x86_64", "linux-aarch64"):
+              if required not in platforms:
+                  sys.exit(f"No signed update for {required}")
+          json.dump({
+              "version": version,
+              "notes": open(notes).read().strip(),
+              "pub_date": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+              "platforms": platforms,
+          }, open(out, "w"), indent=2)
+          PY
+          cat feed.json
+          cat >> notes.md <<EOF
+
+          ### Install
+
+          - macOS (Apple Silicon and Intel): [milo.dmg]($BASE/milo.dmg)
+          - Linux: [AppImage x64]($BASE/milo_amd64.AppImage), [AppImage arm64]($BASE/milo_arm64.AppImage), [.deb x64]($BASE/milo_amd64.deb), [.deb arm64]($BASE/milo_arm64.deb)
+
+          milo updates itself once it's installed.
+          EOF
+
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ needs.plan.outputs.version }}
+          CHANNEL: ${{ needs.plan.outputs.channel }}
+        run: |
+          if [ "$CHANNEL" = production ]; then
+            FLAGS=(--latest)
+            FEED=stable.json
+            TITLE="milo $VERSION"
+          else
+            FLAGS=(--prerelease --latest=false)
+            FEED=dev.json
+            TITLE="milo $VERSION (dev)"
+          fi
+          gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --verify-tag --title "$TITLE" --notes-file notes.md "${FLAGS[@]}" dist/*
+          if ! gh release view "$FEEDS_TAG" --repo "$GITHUB_REPOSITORY" > /dev/null 2>&1; then
+            gh release create "$FEEDS_TAG" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --latest=false \
+              --title "milo update feeds" --notes "Installed milo apps read stable.json (production) and dev.json (dev) from here to find updates. Don't delete this release."
+          fi
+          cp feed.json "$FEED"
+          gh release upload "$FEEDS_TAG" "$FEED" --repo "$GITHUB_REPOSITORY" --clobber
+          echo "Released https://github.com/$GITHUB_REPOSITORY/releases/tag/$GITHUB_REF_NAME"
