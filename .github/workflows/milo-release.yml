@@ -4,6 +4,7 @@ run-name: ${{ github.ref_type == 'tag' && format('Release {0}', github.ref_name)
 on:
   push:
     tags: ['milo-v*']
+    branches: [milo-release]
   workflow_dispatch:
     inputs:
       ref:
@@ -70,7 +71,7 @@ jobs:
             fi
           else
             VERSION="0.0.0-test.$GITHUB_RUN_NUMBER"
-            SOURCE="${INPUT_REF:-main}"
+            SOURCE="${INPUT_REF:-polish-toasts-and-deletes}"
             CHANNEL="${INPUT_CHANNEL:-dev}"
             PUBLISH=false
             echo "Test build of $SOURCE." > "$NOTES"
