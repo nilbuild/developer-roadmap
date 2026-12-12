@@ -7,4 +7,4 @@ Visit the following resources to learn more:
 - [@official@Streamed Responses](https://laravel.com/docs/responses#streamed-responses)
 - [@article@Optimizing Large Data Delivery with Laravel Streaming Responses](https://laravel-news.com/streaming-responses)
 - [@article@Streaming Responses in Laravel: A Guide to Efficient Data Delivery](https://medium.com/@harrisrafto/streaming-responses-in-laravel-a-guide-to-efficient-data-delivery-bac37aa76c03)
-- [@video@Welcome the New Stream Hooks for React & Vue](https://www.youtube.com/watch?v=mSssWRUkmXAv)
+- [@video@Welcome the New Stream Hooks for React & Vue](https://www.youtube.com/watch?v=mSssWRUkmXA)
