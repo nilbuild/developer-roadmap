@@ -1,6 +1,6 @@
 # MCP Hosts
 
-An MCP host is the AI application the user works with, such as Claude Desktop, Claude Code, Cursor or an agent you build. The host runs the model, manages the conversation and creates MCP clients to connect to servers. It also decides which server tools and data reach the model and asks the user for approval when needed.
+MCP Hosts are computers or services that run the Model Context Protocol. They handle incoming calls, load the MCP manifest, check requests, and pass data between users, tools, and language models. Hosts may cache recent messages, track token usage, and add safety or billing checks before sending prompts to the model. They expose an API endpoint so apps can connect easily. You can run a host on your laptop for testing or deploy it on cloud platforms for scale. The host acts as the trusted bridge where agents, tools, and data meet.
 
 Visit the following resources to learn more:
 

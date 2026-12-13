@@ -4,5 +4,7 @@ Mastra is an open-source TypeScript framework for building agents and workflows.
 
 Visit the following resources to learn more:
 
-- [@official@Mastra Docs](https://mastra.ai/docs)
-- [@opensource@mastra-ai/mastra](https://github.com/mastra-ai/mastra)
+- [@official@LlamaIndex Documentation](https://docs.smith.langchain.com/)
+- [@opensource@run-llama/llama_index](https://github.com/run-llama/llama_index)
+- [@article@What is LlamaIndex? - IBM](https://www.ibm.com/think/topics/llamaindex)
+- [@article@LlamaIndex - Hugging Face](https://huggingface.co/llamaindex)

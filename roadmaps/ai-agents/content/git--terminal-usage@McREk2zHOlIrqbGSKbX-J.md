@@ -4,7 +4,6 @@ Agents often run shell commands, edit files and work inside git repositories, an
 
 Visit the following resources to learn more:
 
-- [@roadmap@Visit the Dedicated Git & GitHub Roadmap](https://roadmap.sh/git-github)
 - [@official@Git Basics](https://git-scm.com/doc)
 - [@official@Introduction to the Terminal](https://ubuntu.com/tutorials/command-line-for-beginners#1-overview)
 - [@video@Git and Terminal Basics Crash Course (YouTube)](https://www.youtube.com/watch?v=HVsySz-h9r4)

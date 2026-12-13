@@ -4,6 +4,6 @@ DeepEval is an open-source Python framework for testing LLM applications, simila
 
 Visit the following resources to learn more:
 
-- [@official@DeepEval](https://www.deepeval.com/)
+- [@official@DeepEval - The Open-Source LLM Evaluation Framework](https://www.deepeval.com/)
 - [@opensource@DeepEval GitHub Repository](https://github.com/confident-ai/deepeval)
 - [@video@DeepEval - LLM Evaluation Framework](https://www.youtube.com/watch?v=ZNs2dCXHlfo)

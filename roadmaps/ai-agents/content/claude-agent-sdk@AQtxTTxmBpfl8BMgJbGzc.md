@@ -4,5 +4,6 @@ The Claude Agent SDK is Anthropic's library for building agents, available for P
 
 Visit the following resources to learn more:
 
-- [@official@Agent SDK Overview](https://docs.claude.com/en/docs/agent-sdk/overview)
-- [@opensource@anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python)
+- [@official@OpenAI Documentation – Function Calling](https://platform.openai.com/docs/guides/function-calling)
+- [@official@OpenAI Cookbook – Using Functions with GPT Models](https://github.com/openai/openai-cookbook/blob/main/examples/How_to_call_functions_with_chat_models.ipynb)
+- [@official@OpenAI API Reference – Functions Section](https://platform.openai.com/docs/api-reference/chat/create#functions)

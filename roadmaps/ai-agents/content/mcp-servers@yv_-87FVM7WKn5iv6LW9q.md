@@ -1,6 +1,6 @@
 # MCP Servers
 
-An MCP server is a program that exposes tools, data and prompts to AI applications through MCP. Servers exist for services like GitHub, Slack, databases and file systems. A server can run locally on the user's machine or remotely as a web service.
+An MCP server exposes a set of tools, data, or capabilities to any compatible client using the Model Context Protocol. It might, for example, provide access to a file system, a database, or a third party API. Because servers follow a shared protocol, they can be reused across different AI applications without custom integration work.
 
 Visit the following resources to learn more:
 

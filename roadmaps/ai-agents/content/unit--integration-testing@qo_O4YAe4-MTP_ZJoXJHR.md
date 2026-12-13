@@ -4,5 +4,5 @@ Unit tests check individual parts of an agent with exact assertions, such as whe
 
 Visit the following resources to learn more:
 
-- [@article@Integration and Unit Testing in the Age of AI](https://www.aviator.co/blog/integration-testing-and-unit-testing-in-the-age-of-ai/)
-- [@video@Systematically Setup LLM Evals](https://www.youtube.com/watch?v=a3SMraZWNNs&t=114s)
+- [@article@Best AI Tools for Unit Testing: A Look at Top 14 AI Tools](https://thetrendchaser.com/best-ai-tools-for-unit-testing/)
+- [@article@AI for Unit Testing: Revolutionizing Developer Productivity](https://www.diffblue.com/resources/ai-for-unit-testing-revolutionizing-developer-productivity/)

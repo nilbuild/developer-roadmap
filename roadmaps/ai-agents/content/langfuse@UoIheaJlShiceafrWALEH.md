@@ -1,6 +1,6 @@
 # LangFuse
 
-Langfuse is an open-source platform for tracing, evaluating and managing prompts in LLM applications. You can self-host it or use the managed cloud version. It works with most frameworks and supports OpenTelemetry.
+Langfuse is an open source observability and analytics platform for LLM applications, providing tracing, evaluation, and prompt management features. It captures detailed traces of agent runs, including nested tool calls, and lets teams analyze performance and quality over time. It can be self hosted, which appeals to teams with strict data privacy requirements.
 
 Visit the following resources to learn more:
 

@@ -1,6 +1,6 @@
 # Forgetting / Aging Strategies
 
-Memory grows over time and old facts can become wrong or irrelevant. Forgetting strategies remove or down-rank memories based on age, how often they are used, or whether newer information replaces them. Users should also be able to see and delete what the agent remembers about them.
+Forgetting or aging strategies decide what stored information an agent should discard or deprioritize over time, since keeping everything indefinitely is neither practical nor useful. Common approaches include removing information after a set time, lowering its priority if it is not accessed, or replacing outdated details with newer ones. These strategies keep an agent's memory relevant and prevent it from being cluttered with stale or contradictory information.
 
 Visit the following resources to learn more:
 

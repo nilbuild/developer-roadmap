@@ -4,5 +4,5 @@ Google ADK (Agent Development Kit) is Google's open-source framework for buildin
 
 Visit the following resources to learn more:
 
-- [@official@Agent Development Kit (ADK) Docs](https://google.github.io/adk-docs/)
-- [@opensource@google/adk-python](https://github.com/google/adk-python)
+- [@official@Function Calling with the Gemini API](https://ai.google.dev/gemini-api/docs/function-calling)
+- [@article@Understanding Function Calling in Gemini](https://medium.com/google-cloud/understanding-function-calling-in-gemini-3097937f1905)
