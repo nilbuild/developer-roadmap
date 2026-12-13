@@ -4,5 +4,5 @@ In the reason step, the model reads the goal, the conversation and the latest to
 
 Visit the following resources to learn more:
 
-- [@official@ReAct: Synergizing Reasoning and Acting in Language Models](https://react-lm.github.io/)
-- [@article@ReAct Systems: Enhancing LLMs with Reasoning and Action](https://learnprompting.org/docs/agents/react)
+- [@article@Chain-of-Thought Prompting Elicits Reasoning in Large Language Models](https://arxiv.org/abs/2201.11903)
+- [@article@Chain-of-Thought Prompting - Prompt Engineering Guide](https://www.promptingguide.ai/techniques/cot)
