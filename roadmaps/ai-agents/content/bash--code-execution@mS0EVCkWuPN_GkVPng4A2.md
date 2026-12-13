@@ -4,7 +4,7 @@ Bash and code execution tools let an agent run shell commands or scripts, such a
 
 Visit the following resources to learn more:
 
-- [@article@What is a REPL?](https://docs.replit.com/getting-started/intro-replit)
-- [@article@Code Execution AI Agent](https://docs.praison.ai/features/codeagent)
+- [@official@Code Execution Tool - Claude](https://platform.claude.com/docs/en/agents-and-tools/tool-use/code-execution-tool)
+- [@article@Tool Calling vs. Code Execution for AI Agents](https://machinelearningmastery.com/tool-calling-vs-code-execution-for-ai-agents-choosing-the-right-action-primitive/)
 - [@article@Building an AI Agent's Code Execution Environment](https://murraycole.com/posts/ai-code-execution-environment)
-- [@article@Python Code Tool](https://python.langchain.com/docs/integrations/tools/python/)
+- [@article@Build an LLM Agent That Can Write and Run Code](https://towardsdatascience.com/build-an-llm-agent-that-can-write-and-run-code/)

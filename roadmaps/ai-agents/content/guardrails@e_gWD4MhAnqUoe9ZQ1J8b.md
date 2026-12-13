@@ -4,7 +4,7 @@ Guardrails are rules and checks that stop the agent from doing unsafe or unwante
 
 Visit the following resources to learn more:
 
-- [@article@What Are AI Guardrails? - IBM](https://www.ibm.com/think/topics/ai-guardrails)
 - [@article@AI Agent Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html)
-- [@video@Advanced Guardrails for AI Agents](https://www.youtube.com/watch?v=rMUycP_cp9g)
+- [@article@What Are AI Guardrails? - IBM](https://www.ibm.com/think/topics/ai-guardrails)
 - [@article@AI Agent Guardrails Explained](https://www.geordie.ai/resources/guardrails-explained/)
+- [@video@Advanced Guardrails for AI Agents](https://www.youtube.com/watch?v=rMUycP_cp9g)
