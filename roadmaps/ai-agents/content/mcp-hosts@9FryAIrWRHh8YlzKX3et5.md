@@ -4,7 +4,6 @@ An MCP host is the AI application the user works with, such as Claude Desktop, C
 
 Visit the following resources to learn more:
 
-- [@official@Vercel Serverless Hosting](https://vercel.com/docs)
-- [@opensource@punkeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)
 - [@article@The Ultimate Guide to MCP](https://guangzhengli.com/blog/en/model-context-protocol)
-- [@article@AWS MCP Servers for Code Assistants](https://aws.amazon.com/blogs/machine-learning/introducing-aws-mcp-servers-for-code-assistants-part-1/)
+- [@article@What is an MCP Host?](https://docs.glean.com/administration/platform/mcp/host-guides/what-is-a-host)
+- [@article@MCP Server Hosting for AI Agents: A Production Guide](https://blaxel.ai/blog/mcp-server-hosting-production-guide)

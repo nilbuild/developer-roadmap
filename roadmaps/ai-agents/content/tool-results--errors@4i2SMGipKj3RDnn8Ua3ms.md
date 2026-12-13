@@ -5,3 +5,5 @@ Everything a tool returns goes into the model's context, so results should be sh
 Visit the following resources to learn more:
 
 - [@article@Writing effective tools for agents — with agents](https://www.anthropic.com/research/writing-tools-for-agents)
+- [@article@LLM Tool Calling Error Handling: Retries and Fallbacks](https://blog.n8n.io/llm-tool-calling-error-handling/)
+- [@article@Error Handling in AI Tool Calls](https://www.autolearningagents.com/ai-tool-calling/error-handling.php)

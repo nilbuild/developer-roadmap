@@ -4,5 +4,6 @@ An MCP client is the component inside the host that keeps a connection to one MC
 
 Visit the following resources to learn more:
 
-- [@official@Model Context Protocol](https://modelcontextprotocol.io/introduction)
-- [@opensource@Model Context Protocol](https://github.com/modelcontextprotocol/modelcontextprotocol)
+- [@official@Understanding MCP Clients](https://modelcontextprotocol.io/docs/2026-07-28/learn/client-concepts)
+- [@article@MCP Client and Server Explained - Cloudflare](https://www.cloudflare.com/learning/ai/mcp-client-and-server/)
+- [@article@MCP Clients - Hugging Face](https://huggingface.co/learn/mcp-course/en/unit1/mcp-clients)

@@ -4,5 +4,7 @@ Web search tools let an agent find current information on the internet. The tool
 
 Visit the following resources to learn more:
 
-- [@article@8 Best AI Search Engines for 2025](https://usefulai.com/tools/ai-search-engines)
-- [@article@Web Search Agent - PraisonAI Documentation](https://docs.praison.ai/agents/websearch)
+- [@article@What is a Web Search Tool for AI Agents?](https://www.firecrawl.dev/glossary/web-search-apis/web-search-tool-ai-agents)
+- [@article@What Is a Web Search API?](https://www.firecrawl.dev/blog/web-search-api)
+- [@article@How AI Web Search Works](https://www.amplifypartners.com/blog-posts/how-ai-web-search-works)
+- [@video@Upgrade Your AI Using Web Search](https://www.youtube.com/watch?v=GMlSFIp1na0)

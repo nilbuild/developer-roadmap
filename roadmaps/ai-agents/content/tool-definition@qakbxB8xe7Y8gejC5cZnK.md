@@ -6,3 +6,4 @@ Visit the following resources to learn more:
 
 - [@article@What are Tools?](https://huggingface.co/learn/agents-course/en/unit1/tools)
 - [@article@Understanding the Agent Function in AI - Genezio](https://genezio.com/blog/ai-agents-101-understanding-their-role-and-functionality/)
+- [@article@Tool Calling Explained: How AI Agents Decide What to Do Next](https://towardsdatascience.com/tool-calling-explained-how-ai-agents-decide-what-to-do-next/)
