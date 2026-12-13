@@ -1,6 +1,6 @@
 # LangGraph
 
-LangGraph is a Python library designed to help developers create robust and stateful conversational AI applications, often referred to as AI Agents. It allows you to structure complex agent workflows by defining states (data held throughout the conversation) and edges (transitions between states based on agent decisions or external events), creating a graph-like representation of the agent's reasoning process. This makes it easier to manage the flow of conversations and build more reliable and explainable AI agents.
+LangGraph is a framework from LangChain for building agents and workflows as graphs of nodes and edges, available for Python and JavaScript. It keeps state between steps and supports loops, branches, human approval and checkpoints to resume runs. It is popular for complex, long-running agents that need fine control over the flow.
 
 Visit the following resources to learn more:
 
