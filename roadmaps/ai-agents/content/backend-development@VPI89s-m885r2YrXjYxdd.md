@@ -4,6 +4,4 @@ Most agents run as backend services, so you need to be comfortable writing serve
 
 Visit the following resources to learn more:
 
-- [@article@Introduction to the server-side](https://developer.mozilla.org/en-US/docs/Learn/Server-side/First_steps/Introduction)
-- [@article@What is a REST API? - Red Hat](https://www.redhat.com/en/topics/api/what-is-a-rest-api)
-- [@article@What is a Database? - Oracle](https://www.oracle.com/database/what-is-database/)
+- [@roadmap@Visit the Dedicated Backend Roadmap](https://roadmap.sh/backend)

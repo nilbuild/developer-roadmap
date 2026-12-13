@@ -7,4 +7,4 @@ Visit the following resources to learn more:
 - [@official@Structured Outputs - Anthropic](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
 - [@official@Structured Output - Google Gemini API](https://ai.google.dev/gemini-api/docs/structured-output)
 - [@article@Structured model outputs](https://developers.openai.com/api/docs/guides/structured-outputs?api-mode=responses)
-- [@article@Generating Structured Outputs from LLMs - Towards Data Science](https://towardsdatascience.com/generating-structured-outputs-from-llms/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration)
+- [@article@Generating Structured Outputs from LLMs](https://towardsdatascience.com/generating-structured-outputs-from-llms/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration)

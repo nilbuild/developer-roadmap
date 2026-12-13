@@ -4,5 +4,5 @@ Model routing sends each request or step to the most suitable model. Simple task
 
 Visit the following resources to learn more:
 
-- [@article@Beyond vibes: How to properly select the right LLM for the right task - AWS](https://aws.amazon.com/blogs/machine-learning/beyond-vibes-how-to-properly-select-the-right-llm-for-the-right-task/)
-- [@article@What is OpenRouter? A Guide with Practical Examples](https://www.codecademy.com/article/what-is-openrouter)
+- [@article@How to select the right LLM for the right task](https://aws.amazon.com/blogs/machine-learning/beyond-vibes-how-to-properly-select-the-right-llm-for-the-right-task/)
+- [@article@What is OpenRouter? A Guide with Examples](https://www.codecademy.com/article/what-is-openrouter)

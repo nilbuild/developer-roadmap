@@ -5,4 +5,3 @@ Parallelization runs several LLM calls at the same time and combines the results
 Visit the following resources to learn more:
 
 - [@article@Building effective agents - Anthropic](https://www.anthropic.com/engineering/building-effective-agents)
-- [@article@Self-Consistency - DAIR.AI](https://www.promptingguide.ai/techniques/consistency)

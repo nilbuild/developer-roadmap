@@ -5,4 +5,4 @@ File-based memory stores what the agent learns in plain files, such as markdown 
 Visit the following resources to learn more:
 
 - [@official@Manage Claude's memory - Claude Code](https://code.claude.com/docs/en/memory)
-- [@article@Context engineering: memory, compaction, and tool clearing](https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools)
+- [@article@Context engineering](https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools)

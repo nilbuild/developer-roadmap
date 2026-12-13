@@ -4,4 +4,4 @@ Tool output offloading keeps large tool results out of the context window. The h
 
 Visit the following resources to learn more:
 
-- [@article@Context engineering: memory, compaction, and tool clearing](https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools)
+- [@article@Context engineering](https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools)

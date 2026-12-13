@@ -6,4 +6,4 @@ Visit the following resources to learn more:
 
 - [@official@Prompt caching - Anthropic](https://platform.claude.com/docs/en/build-with-claude/prompt-caching)
 - [@article@What is Prompt Caching? - IBM](https://www.ibm.com/think/topics/prompt-caching)
-- [@video@What is Prompt Caching? Optimize LLM Latency with AI Transformers](https://www.youtube.com/watch?v=u57EnkQaUTY)
+- [@video@What is Prompt Caching? Optimize LLM Latency](https://www.youtube.com/watch?v=u57EnkQaUTY)
