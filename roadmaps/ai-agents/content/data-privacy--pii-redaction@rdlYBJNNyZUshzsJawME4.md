@@ -1,6 +1,6 @@
 # Data Privacy + PII Redaction
 
-AI agents often process text, images, and logs that include personal data like names, phone numbers, or addresses. Leaks can cause fraud, stalking, or other harm, so laws like GDPR and CCPA require strict protections. A key method is PII redaction: scanning inputs and outputs to find and mask any personal details before storage or sharing. Redaction uses pattern rules, machine learning, or both. Teams should also keep audit logs, enforce access controls, and test their redaction flows often to prevent leaks.
+Agents often handle personal data such as names, emails, addresses and payment details. PII redaction detects this data and removes or masks it before it is sent to a model, stored in logs or shown to others. You should also send only the data a task needs and follow rules like GDPR on how long data is kept.
 
 Visit the following resources to learn more:
 

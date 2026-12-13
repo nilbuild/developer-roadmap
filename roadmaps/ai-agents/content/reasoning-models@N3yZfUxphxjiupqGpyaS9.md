@@ -1,6 +1,6 @@
 # Reasoning Models
 
-Standard models generate a response directly from a prompt, while reasoning models are trained or prompted to work through intermediate steps before producing a final answer. This extra reasoning process tends to improve performance on complex tasks like math or multi-step planning, but it usually costs more tokens and takes longer to respond. Choosing between the two depends on whether the task needs deep step by step reasoning or a fast, direct answer.
+Reasoning models are LLMs trained to think step by step before they answer, producing hidden or visible reasoning tokens first. They do better on planning, math, code and multi-step problems, which makes them a common choice for agents. The extra thinking costs more tokens and time, and many APIs let you set how much effort the model spends.
 
 Visit the following resources to learn more:
 

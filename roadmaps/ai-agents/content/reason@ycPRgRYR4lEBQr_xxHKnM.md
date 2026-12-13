@@ -4,5 +4,5 @@ In the reason step, the model reads the goal, the conversation and the latest to
 
 Visit the following resources to learn more:
 
-- [@article@Chain-of-Thought Prompting Elicits Reasoning in Large Language Models](https://arxiv.org/abs/2201.11903)
-- [@article@Chain-of-Thought Prompting - Prompt Engineering Guide](https://www.promptingguide.ai/techniques/cot)
+- [@article@Chain-of-Thought Prompting Elicits Reasoning](https://arxiv.org/abs/2201.11903)
+- [@article@Chain-of-Thought Prompting](https://www.promptingguide.ai/techniques/cot)
