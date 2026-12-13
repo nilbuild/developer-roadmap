@@ -8,3 +8,4 @@ Visit the following resources to learn more:
 - [@official@Go Documentation](https://go.dev/doc/)
 - [@official@Get Started with Go](https://go.dev/doc/tutorial/getting-started)
 - [@article@Getting Started with Go and the Web](https://dev.to/markmunyaka/getting-started-with-go-and-the-web-hello-world-nal)
+- [@course@xtraszone Go Weekend Course (paid)](https://xtraszone.com)
