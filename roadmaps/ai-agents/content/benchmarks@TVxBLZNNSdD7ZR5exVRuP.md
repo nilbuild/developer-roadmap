@@ -1,0 +1,3 @@
+# Benchmarks
+
+Benchmarks are public, standard test suites used to compare models and harnesses on the same tasks. Well-known agent benchmarks include SWE-bench for fixing GitHub issues, Terminal-Bench for terminal tasks, GAIA for general assistant tasks and τ-bench for customer-service conversations. They show general capability but not how well an agent performs on your own tasks, so they complement your evals.

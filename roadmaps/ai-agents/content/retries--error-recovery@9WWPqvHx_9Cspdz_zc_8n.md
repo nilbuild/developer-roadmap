@@ -1,0 +1,3 @@
+# Retries & Error Recovery
+
+Agent runs often hit errors: an API times out, a rate limit is reached, a tool crashes or the model sends a malformed tool call. The harness retries temporary errors with growing wait times, sends clear tool errors back to the model so it can fix its call, and falls back to another model or provider when one fails. After repeated failures it stops and reports instead of retrying forever.

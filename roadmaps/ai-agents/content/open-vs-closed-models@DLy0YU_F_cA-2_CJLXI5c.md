@@ -1,0 +1,3 @@
+# Open vs Closed Models
+
+Closed models, such as those from Anthropic, OpenAI and Google, are used through a paid API and their weights are not public. Open-weight models, such as Llama, Qwen or Mistral, can be downloaded and run on your own hardware or a hosting provider. Closed models are usually stronger and easier to use, while open models give more control over cost, privacy and customization.

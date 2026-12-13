@@ -1,0 +1,3 @@
+# Skills
+
+Agent skills are folders of instructions, and sometimes scripts and reference files, that teach an agent how to do a specific task. Examples include a team's release-notes process, a code review checklist or how to fill in a form. Tools give an agent new actions, while skills give it the know-how to use them. Skills started at Anthropic and are now an open standard supported by many coding agents.

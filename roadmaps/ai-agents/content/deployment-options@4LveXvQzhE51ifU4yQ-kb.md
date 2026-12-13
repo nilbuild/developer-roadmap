@@ -1,0 +1,3 @@
+# Deployment Options
+
+Agents can be deployed in several ways depending on how long they run and what they need. Short tasks fit serverless functions or a normal API server, while long or background tasks need workers, queues and durable execution. Agents that run code also need sandboxed environments such as containers or managed sandbox services. Many providers also offer managed agent platforms that handle hosting, state and scaling.
