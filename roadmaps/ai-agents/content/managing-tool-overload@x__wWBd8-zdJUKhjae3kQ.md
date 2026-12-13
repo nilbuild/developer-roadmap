@@ -1,0 +1,3 @@
+# Managing Tool Overload
+
+Every connected tool adds its definition to the model's context, so connecting many MCP servers can fill the context window before any work starts. Too many similar tools also make the model pick the wrong one. Common fixes are tool search, which loads tool definitions only when needed, connecting only the servers a task needs, and letting the agent write code that calls tools instead of calling each one directly.
