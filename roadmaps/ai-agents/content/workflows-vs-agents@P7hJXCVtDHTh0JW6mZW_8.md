@@ -4,5 +4,6 @@ In a workflow, your code decides the steps and the model fills in each one. In a
 
 Visit the following resources to learn more:
 
-- [@official@A practical guide to building agents - OpenAI](https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf)
-- [@article@Building effective agents - Anthropic](https://www.anthropic.com/engineering/building-effective-agents)
+- [@article@Agents vs. Workflows](https://huggingface.co/blog/VirtualOasis/agents-vs-workflows-en)
+- [@article@A Developer's Guide to AI Workflows vs Agents](https://towardsdatascience.com/a-developers-guide-to-building-scalable-ai-workflows-vs-agents/)
+- [@article@AI Agents vs Workflows: When to Use Each](https://redis.io/blog/agents-vs-workflows/)

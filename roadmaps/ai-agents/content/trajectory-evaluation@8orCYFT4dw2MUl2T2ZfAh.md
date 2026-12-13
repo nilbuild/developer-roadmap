@@ -5,4 +5,4 @@ Trajectory evaluation grades the path the agent took: which tools it called, in 
 Visit the following resources to learn more:
 
 - [@article@Demystifying evals for AI agents - Anthropic](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents)
-- [@video@How to Evaluate Tool-Calling Agents](https://www.youtube.com/watch?v=JytjrbDaI44&list=PL86ARIu_ElO5F3LCwM-k3ZDhvnuigxqbw)
+- [@video@How to Evaluate Tool-Calling Agents](https://www.youtube.com/watch?v=JytjrbDaI44)

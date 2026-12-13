@@ -6,4 +6,4 @@ Visit the following resources to learn more:
 
 - [@article@Explaining Tokens - NVIDIA](https://blogs.nvidia.com/blog/ai-tokens-explained/)
 - [@article@What Are AI Tokens?](https://methodshop.com/what-are-ai-tokens/)
-- [@article@Pricing - OpenAI](https://openai.com/api/pricing/)
+- [@video@AI Foundations: Tokens & Pricing](https://www.youtube.com/watch?v=Gauk0F6UBFo&t=95s)

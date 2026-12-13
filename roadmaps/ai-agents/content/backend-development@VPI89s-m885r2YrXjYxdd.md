@@ -5,3 +5,6 @@ Most agents run as backend services, so you need to be comfortable writing serve
 Visit the following resources to learn more:
 
 - [@roadmap@Visit the Dedicated Backend Roadmap](https://roadmap.sh/backend)
+- [@article@What Is Backend? A Comprehensive Intro to Server-Side Development](https://alokai.com/blog/what-is-backend)
+- [@video@How The Backend Works](https://www.youtube.com/watch?v=4r6WdaY3SOA)
+- [@video@Backend Web Development: A Complete Overview](https://www.youtube.com/watch?v=XBu54nfzxAQ)

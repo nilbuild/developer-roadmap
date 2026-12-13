@@ -5,3 +5,6 @@ Prompt engineering is writing the instructions you send to a model so it does wh
 Visit the following resources to learn more:
 
 - [@roadmap@Visit the Dedicated Prompt Engineering Roadmap](https://roadmap.sh/prompt-engineering)
+- [@video@Context Engineering vs. Prompt Engineering](https://www.youtube.com/watch?v=vD0E3EUb8-8&t=248s)
+- [@video@Prompt Engineering Full Course](https://www.youtube.com/watch?v=2BpCk4d2Cc0)
+- [@video@Context Engineering Explained](https://www.youtube.com/watch?v=BBPQYtR7oUk&t=47s)

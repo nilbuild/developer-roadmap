@@ -7,4 +7,4 @@ Visit the following resources to learn more:
 - [@official@Manage Claude's memory - Claude Code](https://code.claude.com/docs/en/memory)
 - [@official@Custom instructions with AGENTS.md - Codex](https://learn.chatgpt.com/docs/agent-configuration/agents-md)
 - [@official@Rules - Cursor](https://cursor.com/docs/rules)
-- [@article@CLAUDE.md and AGENTS.md files: how to write and share them](https://www.cubic.dev/blog/claude-md-agents-md)
+- [@article@CLAUDE.md and AGENTS.md](https://www.cubic.dev/blog/claude-md-agents-md)

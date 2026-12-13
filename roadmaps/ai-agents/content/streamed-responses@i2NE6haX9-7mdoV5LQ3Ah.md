@@ -5,5 +5,5 @@ Streaming sends a model's output token by token as it is generated instead of wa
 Visit the following resources to learn more:
 
 - [@article@Streaming Responses in AI: Real-Time Outputs](https://dev.to/pranshu_kabra_fe98a73547a/streaming-responses-in-ai-how-ai-outputs-are-generated-in-real-time-18kb)
-- [@article@AI for Web Devs](https://austingil.com/ai-for-web-devs-streaming/)
 - [@article@Master the OpenAI API: Stream Responses](https://www.toolify.ai/gpts/master-the-openai-api-stream-responses-139447)
+- [@video@How Streaming AI Responses Work](https://www.youtube.com/watch?v=zvSt-iafXTQ)

@@ -4,5 +4,5 @@ In an evaluator-optimizer loop, one LLM call produces an answer and a second cal
 
 Visit the following resources to learn more:
 
-- [@article@Building effective agents - Anthropic](https://www.anthropic.com/engineering/building-effective-agents)
 - [@article@Reflection Agents - LangChain](https://blog.langchain.com/reflection-agents/)
+- [@article@Evaluator-Optimizer - Claude Cookbook](https://platform.claude.com/cookbook/patterns-agents-evaluator-optimizer)

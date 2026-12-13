@@ -4,4 +4,5 @@ Parallelization runs several LLM calls at the same time and combines the results
 
 Visit the following resources to learn more:
 
-- [@article@Building effective agents - Anthropic](https://www.anthropic.com/engineering/building-effective-agents)
+- [@article@Multi-agent Systems: When to Use Them](https://claude.com/resources/articles/building-multi-agent-systems-when-and-how-to-use-them)
+- [@article@What Are Parallel Agents?](https://lobsterone.ai/glossary/parallel-agents/)
