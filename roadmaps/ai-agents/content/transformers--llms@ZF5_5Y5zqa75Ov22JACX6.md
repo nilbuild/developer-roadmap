@@ -4,5 +4,6 @@ Large language models (LLMs) are neural networks trained on huge amounts of text
 
 Visit the following resources to learn more:
 
-- [@article@Exploring Open Source AI Models](https://llmmodels.org/blog/exploring-open-source-ai-models-llms-and-transformer-architectures/)
+- [@roadmap@Visit the Dedicated AI Engineer Roadmap](https://roadmap.sh/ai-engineer)
 - [@article@How Transformer LLMs Work](https://www.deeplearning.ai/short-courses/how-transformer-llms-work/)
+- [@video@Deep Dive into LLMs like ChatGPT](https://www.youtube.com/watch?v=7xTGNNLPyMI)

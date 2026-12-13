@@ -6,3 +6,4 @@ Visit the following resources to learn more:
 
 - [@article@What Is AI Observability? A Guide for Developers](https://roadmap.sh/ai-engineer/ai-observability)
 - [@article@What is LLM observability?](https://www.ibm.com/think/topics/llm-observability)
+- [@video@Why AI Agents Need RAG + Observability](https://www.youtube.com/watch?v=hvnPWgfmvyI)

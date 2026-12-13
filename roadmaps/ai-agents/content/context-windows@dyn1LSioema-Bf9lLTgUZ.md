@@ -5,5 +5,5 @@ The context window is the maximum number of tokens a model can read in one call,
 Visit the following resources to learn more:
 
 - [@article@What is a Context Window in AI?](https://www.ibm.com/think/topics/context-window)
-- [@article@Scaling Language Models with RAG](https://arxiv.org/abs/2005.11401)
 - [@article@Long Context in Language Models - Anthropic](https://www.anthropic.com/news/claude-3-family)
+- [@video@What is a Context Window? Unlocking LLM Secrets](https://www.youtube.com/watch?v=-QVoIxEpFkM)

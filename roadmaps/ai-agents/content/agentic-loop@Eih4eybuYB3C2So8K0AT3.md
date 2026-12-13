@@ -5,4 +5,6 @@ The agentic loop is the cycle that every agent runs: the model reasons about the
 Visit the following resources to learn more:
 
 - [@article@What is an Agent Loop?](https://huggingface.co/learn/agents-course/en/unit1/agent-steps-and-structure)
-- [@article@Let's Build your Own Agentic Loop](https://www.reddit.com/r/AI_Agents/comments/1js1xjz/lets_build_our_own_agentic_loop_running_in_our/)
+- [@article@AI Agents Explained: What Is a ReAct Loop?](https://towardsdatascience.com/ai-agents-explained-what-is-a-react-loop-and-how-does-it-work/)
+- [@article@Agent Loops](https://stevekinney.com/writing/agent-loops)
+- [@video@4 Types of AI Agent Loops](https://www.youtube.com/watch?v=4LINhsEZEDI)

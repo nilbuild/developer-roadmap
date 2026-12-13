@@ -4,5 +4,6 @@ Reasoning models are LLMs trained to think step by step before they answer, prod
 
 Visit the following resources to learn more:
 
-- [@official@Reasoning Models - OpenAI](https://platform.openai.com/docs/guides/reasoning)
-- [@official@Extended Thinking - Claude Docs](https://docs.claude.com/en/docs/build-with-claude/extended-thinking)
+- [@article@What is reasoning in AI?](https://www.ibm.com/think/topics/ai-reasoning)
+- [@article@What Are Reasoning Models?](https://geodd.io/blog/reasoning-models)
+- [@video@What Are Large Reasoning Models (LRMs)?](https://www.youtube.com/watch?v=enLbj0igyx4)
