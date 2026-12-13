@@ -4,4 +4,5 @@ Microsoft Agent Framework is Microsoft's open-source framework for building agen
 
 Visit the following resources to learn more:
 
-- [@official@Anthropic Tool Use](https://docs.anthropic.com/en/docs/build-with-claude/tool-use/overview)
+- [@official@Microsoft Agent Framework Overview](https://learn.microsoft.com/en-us/agent-framework/overview/agent-framework-overview)
+- [@opensource@microsoft/agent-framework](https://github.com/microsoft/agent-framework)

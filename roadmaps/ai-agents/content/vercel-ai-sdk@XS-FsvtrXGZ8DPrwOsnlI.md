@@ -4,6 +4,5 @@ The Vercel AI SDK is a TypeScript library for building AI applications and agent
 
 Visit the following resources to learn more:
 
-- [@official@Haystack](https://haystack.deepset.ai/)
-- [@official@Haystack Overview](https://docs.haystack.deepset.ai/docs/intro)
-- [@opensource@deepset-ai/haystack](https://github.com/deepset-ai/haystack)
+- [@official@AI SDK Docs](https://ai-sdk.dev/docs/introduction)
+- [@opensource@vercel/ai](https://github.com/vercel/ai)

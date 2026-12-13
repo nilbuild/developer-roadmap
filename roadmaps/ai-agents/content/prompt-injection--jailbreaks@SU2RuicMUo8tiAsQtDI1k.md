@@ -4,6 +4,8 @@ Prompt injection, also called a jailbreak, is a trick that makes an AI system br
 
 Visit the following resources to learn more:
 
+- [@roadmap@Visit the Dedicated AI Red Teaming Roadmap](https://roadmap.sh/ai-red-teaming)
 - [@article@Prompt Injection vs. Jailbreaking: What's the Difference?](https://learnprompting.org/blog/injection_jailbreaking)
 - [@article@Prompt Injection vs Prompt Jailbreak](https://codoid.com/ai/prompt-injection-vs-prompt-jailbreak-a-detailed-comparison/)
 - [@article@How Prompt Attacks Exploit GenAI and How to Fight Back](https://unit42.paloaltonetworks.com/new-frontier-of-genai-threats-a-comprehensive-guide-to-prompt-attacks/)
+- [@article@A Guide to AI Red Teaming - HiddenLayer](https://hiddenlayer.com/innovation-hub/a-guide-to-ai-red-teaming/)
