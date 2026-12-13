@@ -4,4 +4,4 @@ MCP servers can carry risks because the agent trusts what they return. Tool pois
 
 Visit the following resources to learn more:
 
-- [@course@AI Security Labs: OWASP LLM, Agentic and MCP Top 10](https://ransomleak.com/catalogue/ai-security/)
+- [@course@AI Security Labs](https://ransomleak.com/catalogue/ai-security/)

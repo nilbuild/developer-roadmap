@@ -5,5 +5,5 @@ In the orchestrator and workers pattern, a lead agent breaks a task into parts, 
 Visit the following resources to learn more:
 
 - [@article@Building effective agents - Anthropic](https://www.anthropic.com/engineering/building-effective-agents)
-- [@article@Orchestrate subagents at scale with dynamic workflows - Claude Code](https://code.claude.com/docs/en/workflows)
+- [@article@Orchestrate subagents with dynamic workflows](https://code.claude.com/docs/en/workflows)
 - [@article@Agentic AI 103: Building Multi-Agent Teams](https://towardsdatascience.com/agentic-ai-103-building-multi-agent-teams/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration)

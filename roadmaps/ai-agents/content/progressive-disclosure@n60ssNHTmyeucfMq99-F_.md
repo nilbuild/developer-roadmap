@@ -4,4 +4,4 @@ Progressive disclosure means the agent loads skill content only when it needs it
 
 Visit the following resources to learn more:
 
-- [@article@JIT Context: Why the Best Agents Load Late and Load Little](https://www.truefoundry.com/blog/jit-context-just-in-time-context-agents)
+- [@article@JIT Context: Why Agents Load Late and Little](https://www.truefoundry.com/blog/jit-context-just-in-time-context-agents)

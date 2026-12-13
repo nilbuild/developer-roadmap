@@ -5,5 +5,3 @@ Prompt engineering is writing the instructions you send to a model so it does wh
 Visit the following resources to learn more:
 
 - [@roadmap@Visit the Dedicated Prompt Engineering Roadmap](https://roadmap.sh/prompt-engineering)
-- [@article@What is Prompt Engineering? - AWS](https://aws.amazon.com/what-is/prompt-engineering/)
-- [@course@ChatGPT Prompt Engineering for Developers](https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/)

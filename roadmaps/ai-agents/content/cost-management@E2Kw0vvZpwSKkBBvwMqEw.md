@@ -4,5 +4,5 @@ Cost management means tracking and reducing what agents spend on model calls and
 
 Visit the following resources to learn more:
 
-- [@article@LLM Cost Optimization: 5 Levers That Cut API Spend 70-85% - Morph](https://www.morphllm.com/llm-cost-optimization)
+- [@article@LLM Cost Optimization: 5 Levers That Cut API Spend](https://www.morphllm.com/llm-cost-optimization)
 - [@video@What Makes Large Language Models Expensive?](https://www.youtube.com/watch?v=7gMg98Hf3uM)

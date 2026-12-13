@@ -4,5 +4,5 @@ Agent tasks can take seconds or minutes, so how the wait feels matters. Streamin
 
 Visit the following resources to learn more:
 
-- [@article@The LLM Inference Trilemma: Throughput, Latency, Cost - DigitalOcean](https://www.digitalocean.com/blog/llm-inference-tradeoffs)
-- [@article@AI for Web Devs: Faster Responses with HTTP Streaming](https://austingil.com/ai-for-web-devs-streaming/)
+- [@article@The LLM Inference Trilemma - DigitalOcean](https://www.digitalocean.com/blog/llm-inference-tradeoffs)
+- [@article@AI for Web Devs](https://austingil.com/ai-for-web-devs-streaming/)

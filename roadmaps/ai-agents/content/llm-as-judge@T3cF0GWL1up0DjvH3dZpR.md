@@ -4,6 +4,6 @@ LLM-as-judge uses a language model to grade another model's output against crite
 
 Visit the following resources to learn more:
 
-- [@article@LLM as a Judge: What It Is, How It Works, and Best Practices](https://roadmap.sh/ai-engineer/llm-as-a-judge)
-- [@article@LLM-as-a-judge vs. human evaluation: Why together is better - SuperAnnotate](https://www.superannotate.com/blog/llm-as-a-judge-vs-human-evaluation)
+- [@article@LLM as a Judge: How It Works and Best Practices](https://roadmap.sh/ai-engineer/llm-as-a-judge)
+- [@article@LLM-as-a-judge vs. human evaluation](https://www.superannotate.com/blog/llm-as-a-judge-vs-human-evaluation)
 - [@video@LLM as a Judge: Scaling AI Evaluation Strategies](https://www.youtube.com/watch?v=trfUBIDeI1Y)
