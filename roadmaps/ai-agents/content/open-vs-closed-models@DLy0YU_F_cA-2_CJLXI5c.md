@@ -5,3 +5,5 @@ Closed models, such as those from Anthropic, OpenAI and Google, are used through
 Visit the following resources to learn more:
 
 - [@article@Open-Source LLMs vs Closed LLMs](https://hatchworks.com/blog/gen-ai/open-source-vs-closed-llms-guide/)
+- [@article@Open Source vs Closed Source LLMs: Which to Choose (2026)](https://aicomparison.ai/open-source-vs-closed-source-llms/)
+- [@video@Open Source vs Closed AI: LLMs, Agents & the AI Stack Explained](https://www.youtube.com/watch?v=_QfxGZGITGw)
