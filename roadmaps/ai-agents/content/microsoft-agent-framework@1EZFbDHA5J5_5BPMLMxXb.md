@@ -6,3 +6,4 @@ Visit the following resources to learn more:
 
 - [@official@Microsoft Agent Framework Overview](https://learn.microsoft.com/en-us/agent-framework/overview/agent-framework-overview)
 - [@opensource@microsoft/agent-framework](https://github.com/microsoft/agent-framework)
+- [@video@Microsoft Agent Framework Tutorial](https://www.youtube.com/watch?v=EAeUiipzCTE)

@@ -4,5 +4,6 @@ Trajectory evaluation grades the path the agent took: which tools it called, in 
 
 Visit the following resources to learn more:
 
-- [@article@Demystifying evals for AI agents - Anthropic](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents)
-- [@video@How to Evaluate Tool-Calling Agents](https://www.youtube.com/watch?v=JytjrbDaI44)
+- [@article@Trajectory-Based Evaluation - DeepEval](https://deepeval.com/docs/evaluation-trajectory-based-llm-evals)
+- [@article@A Practical Guide to Evaluating Multi-turn Agent Trajectories](https://medium.com/google-cloud/a-practical-guide-to-evaluating-multi-turn-agent-trajectories-bc21042dbac8)
+- [@article@What is Trajectory Evaluation?](https://decagon.ai/glossary/what-is-trajectory-evaluation)

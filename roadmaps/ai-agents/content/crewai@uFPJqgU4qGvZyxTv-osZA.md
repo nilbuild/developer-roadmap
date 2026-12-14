@@ -4,7 +4,6 @@ CrewAI is a Python framework for building multi-agent systems where each agent h
 
 Visit the following resources to learn more:
 
-- [@official@CrewAI](https://crewai.com/)
 - [@official@CrewAI Documentation](https://docs.crewai.com/)
 - [@article@Getting Started with CrewAI](https://medium.com/@cammilo/getting-started-with-crewai-building-ai-agents-that-work-together-9c1f47f185ca)
 - [@video@Crew AI Full Tutorial For Beginners](https://www.youtube.com/watch?v=q6QLGS306d0)

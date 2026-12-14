@@ -4,4 +4,7 @@ MCP servers can carry risks because the agent trusts what they return. Tool pois
 
 Visit the following resources to learn more:
 
-- [@course@AI Security Labs](https://ransomleak.com/catalogue/ai-security/)
+- [@official@MCP Security Best Practices](https://modelcontextprotocol.io/docs/draft/tutorials/security/security_best_practices)
+- [@article@Agentic MCP Security Best Practices - CSA](https://labs.cloudsecurityalliance.org/agentic/agentic-mcp-security-best-practices-v1/)
+- [@article@MCP Security Measures](https://medium.com/data-and-beyond/model-context-protocol-mcp-security-measures-410d957ab42c)
+- [@video@MCP Security Fundamentals Course](https://www.youtube.com/watch?v=gYXLRMycVMk)

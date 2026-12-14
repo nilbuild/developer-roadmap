@@ -4,4 +4,7 @@ Tool output offloading keeps large tool results out of the context window. The h
 
 Visit the following resources to learn more:
 
-- [@article@Context engineering](https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools)
+- [@article@Context Management for Deep Agents](https://www.langchain.com/blog/context-management-for-deepagents)
+- [@article@Context Offloading: 3 Patterns for AI Agents](https://usewire.io/blog/context-offloading-patterns-for-ai-agents/)
+- [@article@Offload Big Tool Outputs, Keep a Handle in Context](https://viralruparel.com/blog/tool-output-offloading-filesystem-agent-context)
+- [@video@Context Engineering for AI Agents: 4 Failure Modes to Avoid](https://www.youtube.com/watch?v=BwXremQ-i6I)

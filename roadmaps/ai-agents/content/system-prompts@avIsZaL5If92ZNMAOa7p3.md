@@ -4,6 +4,7 @@ The system prompt sets the agent's role, goals, rules and style, and the harness
 
 Visit the following resources to learn more:
 
-- [@official@Prompting Best Practices - Anthropic](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)
+- [@article@What Is a System Prompt? Examples from ChatGPT, Claude and Gemini](https://benchlm.ai/blog/posts/what-is-a-system-prompt)
 - [@article@User prompts vs. system prompts - Regie.ai](https://www.regie.ai/blog/user-prompts-vs-system-prompts)
+- [@article@System Prompts Explained: How to Write Them](https://medium.com/@adityaa9971/system-prompts-explained-what-they-are-how-they-work-and-how-to-write-them-properly-d91e3f611046)
 - [@video@System Prompt Fundamentals](https://www.youtube.com/watch?v=RMR0Y8esSmE)

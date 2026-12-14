@@ -6,3 +6,5 @@ Visit the following resources to learn more:
 
 - [@official@ReAct: Synergizing Reasoning and Acting in LMs](https://react-lm.github.io/)
 - [@article@ReAct Systems](https://learnprompting.org/docs/agents/react)
+- [@article@What is a ReAct Agent? - IBM](https://www.ibm.com/think/topics/react-agent)
+- [@video@ReAct AI Agents, Clearly Explained](https://www.youtube.com/watch?v=vFdIrZyKEwQ)

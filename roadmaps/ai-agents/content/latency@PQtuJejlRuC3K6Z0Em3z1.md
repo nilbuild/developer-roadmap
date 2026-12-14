@@ -4,5 +4,5 @@ Agent tasks can take seconds or minutes, so how the wait feels matters. Streamin
 
 Visit the following resources to learn more:
 
-- [@article@The LLM Inference Trilemma - DigitalOcean](https://www.digitalocean.com/blog/llm-inference-tradeoffs)
-- [@article@AI for Web Devs](https://austingil.com/ai-for-web-devs-streaming/)
+- [@article@Latency Budgets: How Inference Speed Shapes Agent Design](https://www.mindstudio.ai/blog/latency-budget-agent-patterns)
+- [@article@AI Agent Latency 101: How Do I Speed Up My AI Agent?](https://www.langchain.com/blog/how-do-i-speed-up-my-agent)

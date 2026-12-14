@@ -8,4 +8,3 @@ Visit the following resources to learn more:
 - [@article@Prompt Injection vs. Jailbreaking](https://learnprompting.org/blog/injection_jailbreaking)
 - [@article@Prompt Injection vs Prompt Jailbreak](https://codoid.com/ai/prompt-injection-vs-prompt-jailbreak-a-detailed-comparison/)
 - [@article@How Prompt Attacks Exploit GenAI](https://unit42.paloaltonetworks.com/new-frontier-of-genai-threats-a-comprehensive-guide-to-prompt-attacks/)
-- [@article@A Guide to AI Red Teaming - HiddenLayer](https://hiddenlayer.com/innovation-hub/a-guide-to-ai-red-teaming/)

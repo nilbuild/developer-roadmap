@@ -4,7 +4,7 @@ Agent memory is how an agent keeps information beyond a single model call. Model
 
 Visit the following resources to learn more:
 
-- [@article@Agentic Memory for LLM Agents](https://arxiv.org/abs/2502.12110)
-- [@article@Storing and Retrieving Knowledge for Agents](https://www.pinecone.io/learn/langchain-retrieval-augmentation/)
+- [@article@What Is AI Agent Memory? - IBM](https://www.ibm.com/think/topics/ai-agent-memory)
+- [@article@A Practical Guide to Memory for Autonomous LLM Agents](https://towardsdatascience.com/a-practical-guide-to-memory-for-autonomous-llm-agents/)
 - [@article@Your AI agent's "memory problem"](https://thenewstack.io/ai-agent-memory-boundaries/)
-- [@video@Building Brain-Like Memory for AI Agents](https://www.youtube.com/watch?v=VKPngyO0iKg)
+- [@video@The Four Types of Memory Every AI Agent Needs](https://www.youtube.com/watch?v=BacJ6sEhqMo)

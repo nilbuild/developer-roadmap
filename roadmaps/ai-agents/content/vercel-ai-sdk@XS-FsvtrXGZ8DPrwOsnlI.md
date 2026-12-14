@@ -6,3 +6,4 @@ Visit the following resources to learn more:
 
 - [@official@AI SDK Docs](https://ai-sdk.dev/docs/introduction)
 - [@opensource@vercel/ai](https://github.com/vercel/ai)
+- [@video@A Complete Guide to Vercel's AI SDK](https://www.youtube.com/watch?v=mojZpktAiYQ)

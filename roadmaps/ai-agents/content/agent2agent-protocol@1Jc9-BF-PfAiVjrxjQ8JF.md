@@ -4,4 +4,6 @@ A2A (Agent2Agent) is an open protocol that lets agents built by different teams 
 
 Visit the following resources to learn more:
 
+- [@official@A2A Protocol Documentation](https://a2a-protocol.org/latest/)
+- [@article@Getting Started with the Agent2Agent (A2A) Protocol](https://codelabs.developers.google.com/intro-a2a-purchasing-concierge)
 - [@video@A2A vs MCP: AI Agent Communication Explained](https://www.youtube.com/watch?v=BMDFPOyezH4)

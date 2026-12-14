@@ -4,7 +4,7 @@ A local MCP server runs on the user's own machine, usually started by the host a
 
 Visit the following resources to learn more:
 
-- [@article@Build a Simple Local MCP Server](https://blog.stackademic.com/build-simple-local-mcp-server-5434d19572a4)
+- [@article@How to Build an MCP Server from Scratch](https://composio.dev/content/mcp-server-step-by-step-guide-to-building-from-scrtch)
 - [@article@Build and Host Your Own MCP Servers](https://collabnix.com/how-to-build-and-host-your-own-mcp-servers-in-easy-steps/)
-- [@article@Expose localhost to Internet](https://ngrok.com/docs)
-- [@video@Run a Local Server on Your Machine](https://www.youtube.com/watch?v=ldGl6L4Vktk)
+- [@article@MCP Tutorial: Build Your First MCP Server in 6 Steps](https://towardsdatascience.com/model-context-protocol-mcp-tutorial-build-your-first-mcp-server-in-6-steps/)
+- [@video@How to Build Your First Local MCP Server in Claude Code](https://www.youtube.com/watch?v=yKI0ZlDo47U)

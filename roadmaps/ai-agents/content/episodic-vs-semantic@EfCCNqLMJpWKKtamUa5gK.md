@@ -4,6 +4,7 @@ Episodic memory stores specific past events, such as what happened in an earlier
 
 Visit the following resources to learn more:
 
-- [@article@What Is AI Agent Memory? - IBM](https://www.ibm.com/think/topics/ai-agent-memory)
 - [@article@Episodic Memory vs. Semantic Memory](https://www.magneticmemorymethod.com/episodic-vs-semantic-memory/)
-- [@article@Memory Systems in LangChain](https://python.langchain.com/docs/how_to/chatbots_memory/)
+- [@article@Episodic Memory in AI Agents - Mem0](https://mem0.ai/library/agent-memory/episodic-memory)
+- [@article@Semantic Memory for AI Agents - Mem0](https://mem0.ai/library/agent-memory/semantic-memory)
+- [@article@How to Build Memory into AI Agents](https://www.langchain.com/blog/how-to-give-your-agent-memory)

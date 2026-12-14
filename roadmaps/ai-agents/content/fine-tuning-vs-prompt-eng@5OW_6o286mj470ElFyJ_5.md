@@ -4,7 +4,7 @@ Prompt engineering changes a model's behavior by changing the instructions and e
 
 Visit the following resources to learn more:
 
-- [@roadmap@Visit the Dedicated Prompt Engineering Roadmap](https://roadmap.sh/prompt-engineering)
+- [@roadmap@Visit the Dedicated Prompt & Context Engineering Roadmap](https://roadmap.sh/prompt-engineering)
 - [@article@Prompt Engineering vs Prompt Tuning Explained](https://medium.com/@aabhi02/prompt-engineering-vs-prompt-tuning-a-detailed-explanation-19ea8ce62ac4)
 - [@article@Prompt Engineering vs. Fine-Tuning](https://nexla.com/ai-infrastructure/prompt-engineering-vs-fine-tuning/)
 - [@video@RAG vs Fine-Tuning vs Prompt Engineering](https://youtu.be/zYGDpG-pTho)
