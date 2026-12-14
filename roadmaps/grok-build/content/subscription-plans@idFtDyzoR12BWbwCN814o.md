@@ -5,5 +5,6 @@ Grok Build has individual plans for one person, plus Teams and Enterprise plans 
 Visit the following resources to learn more:
 
 - [@official@Pricing and plans](https://docs.grok.com/build/agents-window/help/account-and-billing/pricing)
+- [@official@Teams vs Enterprise](https://docs.grok.com/build/agents-window/enterprise/teams-vs-enterprise)
 - [@official@Models & Pricing](https://docs.grok.com/build/agents-window/models-and-pricing)
 - [@article@Cursor Pricing: Every Plan - coworker.ai](https://coworker.ai/blog/cursor-pricing)
