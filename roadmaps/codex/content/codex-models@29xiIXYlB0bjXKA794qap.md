@@ -5,6 +5,5 @@ Codex works with the GPT-6 model family, and each model suits a different kind o
 Visit the following resources to learn more:
 
 - [@official@GPT-6.3 Astra](https://learn.chatgpt.com/docs/whats-new/gpt-63-astra)
-- [@official@GPT-6.2](https://learn.chatgpt.com/docs/whats-new/gpt-62-astra-sol)
 - [@official@Models](https://learn.chatgpt.com/docs/models)
 - [@official@Model selection](https://learn.chatgpt.com/docs/model-selection)
