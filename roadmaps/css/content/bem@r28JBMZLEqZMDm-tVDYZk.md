@@ -4,6 +4,6 @@ BEM (Block, Element, Modifier) is a CSS naming convention that helps developers 
 
 Visit the following resources to learn more:
 
-- [@official@BEM](https://getbem.com/)
+- [@official@BEM](https://en.bem.info/methodology/)
 - [@article@BEM 101](https://css-tricks.com/bem-101/)
 - [@video@Why I use the BEM naming convention for my CSS](https://www.youtube.com/watch?v=SLjHSVwXYq4)

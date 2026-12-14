@@ -6,4 +6,3 @@ Visit the following resources to learn more:
 
 - [@article@Scala Recursion Functions](https://www.tutorialspoint.com/scala/recursion_functions.htm)
 - [@article@Simple Scala recursion examples (recursive programming) | alvinalexander.com](https://alvinalexander.com/scala/scala-recursion-examples-recursive-programming/)
-- [@article@Scala Tutorial | Tail Recursion](https://www.scala-exercises.org/scala_tutorial/tail_recursion)
