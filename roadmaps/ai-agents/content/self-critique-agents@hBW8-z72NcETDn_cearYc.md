@@ -6,3 +6,5 @@ Visit the following resources to learn more:
 
 - [@article@Reflection Agents](https://blog.langchain.com/reflection-agents/)
 - [@article@How Do Agents Learn from Their Own Mistakes?](https://huggingface.co/blog/Kseniase/reflection)
+- [@article@What Is the Self-QA Loop?](https://www.mindstudio.ai/blog/what-is-self-qa-loop-ai-agents)
+- [@article@Reflection, Self-Critique and Self-Consistency Agents](https://docs.promptise.com/blog/self-critique-agent/)

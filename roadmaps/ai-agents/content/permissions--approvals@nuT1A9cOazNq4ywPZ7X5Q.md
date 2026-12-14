@@ -4,5 +4,6 @@ Permissions decide which actions an agent can take on its own and which need a h
 
 Visit the following resources to learn more:
 
-- [@article@LLM06:2025 Excessive Agency - OWASP](https://genai.owasp.org/llmrisk/llm062025-excessive-agency/)
-- [@article@Human in the Loop - Cloudflare Agents](https://developers.cloudflare.com/agents/concepts/human-in-the-loop/)
+- [@article@AI Agent Security: Permissions and Approvals](https://levystreet.com/engineering/agent-permissions-and-approvals/)
+- [@article@Human-in-the-Loop Approval for AI Agents](https://fabric.so/learn/human-in-the-loop-approval-for-ai-agents)
+- [@article@AI Agent Permissions: Scope, Govern and Enforce Access](https://reinsec.io/blog/ai-agent-permissions/)

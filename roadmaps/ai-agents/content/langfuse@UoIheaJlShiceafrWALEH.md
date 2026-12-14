@@ -4,7 +4,7 @@ Langfuse is an open-source platform for tracing, evaluating and managing prompts
 
 Visit the following resources to learn more:
 
-- [@official@LangFuse](https://langfuse.com/)
 - [@official@LangFuse Documentation](https://langfuse.com/docs)
 - [@opensource@langfuse/langfuse](https://github.com/langfuse/langfuse)
 - [@article@Langfuse: Open Source LLM Engineering Platform](https://www.ycombinator.com/companies/langfuse)
+- [@video@Get Started with Langfuse](https://www.youtube.com/watch?v=epnPfe5am3I&t=22s)

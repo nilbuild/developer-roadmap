@@ -6,3 +6,5 @@ Visit the following resources to learn more:
 
 - [@article@Orchestrate subagents with dynamic workflows](https://code.claude.com/docs/en/workflows)
 - [@article@Agentic AI 103: Building Multi-Agent Teams](https://towardsdatascience.com/agentic-ai-103-building-multi-agent-teams/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration)
+- [@article@Orchestrator-Worker: The Most Robust Multi-Agent Pattern](https://blckalpaca.at/en/knowledge-base/ai-agents/multi-agent-systems-fundamentals/orchestrator-worker-pattern)
+- [@video@What Are Orchestrator Agents?](https://www.youtube.com/watch?v=X3XJeTApVMM&t=124s)

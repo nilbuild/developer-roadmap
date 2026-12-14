@@ -4,5 +4,6 @@ File-based memory stores what the agent learns in plain files, such as markdown 
 
 Visit the following resources to learn more:
 
-- [@official@Manage Claude's memory - Claude Code](https://code.claude.com/docs/en/memory)
-- [@article@Context engineering](https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools)
+- [@article@Wiki Memory: File-Based Memory for AI Agents](https://www.langchain.com/blog/wiki-memory)
+- [@article@Building Persistent AI Agent Memory: A 4-Layer File-Based Architecture](https://dev.to/oblivionlabz/building-persistent-ai-agent-memory-a-4-layer-file-based-architecture-5996)
+- [@article@Your AI Agent's Memory Is Just a File? That's the Problem](https://mem0.ai/library/agent-memory/your-ai-agents-memory-is-just-a-file-thats-the-problem)

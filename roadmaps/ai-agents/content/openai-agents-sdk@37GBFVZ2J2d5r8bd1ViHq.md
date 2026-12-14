@@ -4,5 +4,7 @@ The OpenAI Agents SDK is OpenAI's library for building agents in Python and Type
 
 Visit the following resources to learn more:
 
-- [@official@OpenAI Agents SDK](https://openai.github.io/openai-agents-python/)
+- [@roadmap@Visit the Dedicated Codex Roadmap](https://roadmap.sh/codex)
+- [@official@Agents SDK - OpenAI](https://developers.openai.com/api/docs/guides/agents)
 - [@opensource@openai/openai-agents-python](https://github.com/openai/openai-agents-python)
+- [@video@OpenAI Agents SDK Crash Course](https://www.youtube.com/watch?v=D8ZcOC0lOZs)

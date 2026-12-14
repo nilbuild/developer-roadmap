@@ -4,7 +4,7 @@ Long-term memory stores information across sessions, such as user preferences, p
 
 Visit the following resources to learn more:
 
-- [@article@Memory Management in AI Agents](https://python.langchain.com/docs/how_to/chatbots_memory/)
+- [@article@Long-Term Memory for AI Agents - Mastra](https://mastra.ai/articles/long-term-memory-ai-agents)
 - [@article@Storing and Retrieving Knowledge for Agents](https://www.pinecone.io/learn/langchain-retrieval-augmentation/)
 - [@article@Short-Term vs Long-Term Memory in AI Agents](https://adasci.org/short-term-vs-long-term-memory-in-ai-agents/)
-- [@video@Building Brain-Like Memory for AI Agents](https://www.youtube.com/watch?v=VKPngyO0iKg)
+- [@video@AI Agent Long-Term Memory with Memory Bank](https://www.youtube.com/watch?v=KZPo15M2DbM)
