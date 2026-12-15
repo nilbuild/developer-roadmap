@@ -4,8 +4,8 @@ MCP (Model Context Protocol) is an open standard for connecting AI applications 
 
 Visit the following resources to learn more:
 
+- [@course@Hugging Face MCP Course](https://huggingface.co/learn/mcp-course/en/unit0/introduction)
 - [@official@Model Context Protocol](https://modelcontextprotocol.io/introduction)
 - [@article@The Ultimate Guide to MCP](https://guangzhengli.com/blog/en/model-context-protocol)
 - [@article@How I Finally Understood MCP and Got It Working](https://towardsdatascience.com/how-i-finally-understood-mcp-and-got-it-working-irl-2/)
-- [@course@Hugging Face MCP Course](https://huggingface.co/learn/mcp-course/en/unit0/introduction)
 - [@video@Intro to MCP Servers with Python](https://www.youtube.com/watch?v=DosHnyq78xY)
