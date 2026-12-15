@@ -4,6 +4,6 @@ AI agents are programs where a language model decides which steps to take, calls
 
 Visit the following resources to learn more:
 
-- [@article@What Are AI Agents? - IBM](https://www.ibm.com/think/topics/ai-agents)
 - [@course@Understanding Agentic AI](https://agentacademy.ai/courses/understanding-agentic-ai/)
+- [@article@What Are AI Agents? - IBM](https://www.ibm.com/think/topics/ai-agents)
 - [@video@AI Agents Full Course](https://www.youtube.com/watch?v=EsTrWCV0Ph4)

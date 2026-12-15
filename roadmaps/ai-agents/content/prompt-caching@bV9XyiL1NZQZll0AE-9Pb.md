@@ -4,6 +4,6 @@ Prompt caching lets a model provider reuse the processed form of a prompt prefix
 
 Visit the following resources to learn more:
 
-- [@article@What is Prompt Caching? - IBM](https://www.ibm.com/think/topics/prompt-caching)
 - [@official@Prompt caching - Anthropic](https://platform.claude.com/docs/en/build-with-claude/prompt-caching)
+- [@article@What is Prompt Caching? - IBM](https://www.ibm.com/think/topics/prompt-caching)
 - [@video@What is Prompt Caching? Optimize LLM Latency](https://www.youtube.com/watch?v=u57EnkQaUTY)
