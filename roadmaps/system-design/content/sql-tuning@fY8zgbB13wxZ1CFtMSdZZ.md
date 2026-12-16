@@ -1,5 +1,5 @@
 # SQL Tuning
- 
+
 SQL tuning is the process of optimizing database queries and schema design to improve performance. It includes techniques like adding appropriate indexes, rewriting slow queries, avoiding unnecessary joins, and analyzing query execution plans to find bottlenecks. Well-tuned queries reduce load on the database and improve response times for the whole application.
 
 Visit the following resources to learn more:
