@@ -1,5 +1,5 @@
 # How to approach System Design?
- 
+
 Approaching a system design problem starts with clarifying requirements: what the system needs to do, how many users it serves, and what scale it must handle. From there, the design moves through estimating capacity, sketching a high-level architecture, and drilling into individual components like databases, caches, and load balancers. Trade-offs get revisited throughout, since no design fits every constraint at once.
 
 Visit the following resources to learn more:

@@ -1,5 +1,5 @@
 # Event Sourcing
- 
+
 Event sourcing stores every change to an application's state as a sequence of immutable events, rather than storing just the current state. The current state can always be reconstructed by replaying the events in order, and the full history of changes is preserved. This provides a complete audit trail and makes it easier to debug how a system reached its current state.
 
 Visit the following resources to learn more:

@@ -1,5 +1,5 @@
 # LB vs Reverse Proxy
- 
+
 A load balancer and a reverse proxy both sit in front of backend servers, but they serve different primary purposes. A load balancer's main job is distributing traffic across multiple servers, while a reverse proxy's main job is forwarding requests to a backend and adding features like caching, compression, or SSL termination. In practice, many tools combine both roles.
 
 Visit the following resources to learn more:

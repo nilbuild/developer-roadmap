@@ -1,5 +1,5 @@
 # UDP
- 
+
 UDP, or User Datagram Protocol, is a connectionless protocol that sends data without guaranteeing delivery, order, or error checking. This makes it faster and lighter than TCP, at the cost of reliability. It suits use cases where speed matters more than perfect delivery, such as video streaming or online gaming.
 
 Visit the following resources to learn more:
