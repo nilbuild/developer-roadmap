@@ -1,8 +1,10 @@
 # REST API Knowledge
 
-REST APIs serve as a standardized way for different software systems to communicate with each other over the internet using HTTP requests. They allow an application to send data or request specific actions from a web server by using common methods like GET, POST, PUT, and DELETE. Understanding these protocols is essential for enabling an agent to interact with external tools, fetch real-time information, and perform tasks across various web-based services.
+Model providers and most tools an agent calls are exposed as REST APIs. You need to understand HTTP methods, headers, status codes, authentication with API keys or tokens, JSON request and response bodies, and rate limits. Many agent tools are thin wrappers around an API call.
 
 Visit the following resources to learn more:
 
+- [@roadmap@Visit the Dedicated API Design Roadmap](https://roadmap.sh/api-design)
 - [@article@What is RESTful API? - RESTful API Explained - AWS](https://aws.amazon.com/what-is/restful-api/)
 - [@article@What Is a REST API? Examples, Uses & Challenges](https://blog.postman.com/rest-api-examples/)
+- [@video@REST API Crash Course with Python](https://www.youtube.com/watch?v=qbLc5a9jdXo)

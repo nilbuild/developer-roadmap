@@ -1,5 +1,5 @@
 # REST
- 
+
 REST, or Representational State Transfer, is an architectural style for designing APIs around resources, identified by URLs, that clients interact with using standard HTTP methods. It emphasizes statelessness, meaning each request contains all the information needed to process it. REST is one of the most common approaches for building web APIs.
 
 Visit the following resources to learn more:

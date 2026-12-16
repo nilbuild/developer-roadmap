@@ -1,10 +1,10 @@
 # Local Desktop
 
-A Local Desktop deployment means running the MCP server directly on your own computer instead of a remote cloud or server. You install the MCP software, needed runtimes, and model files onto your desktop or laptop. The server then listens on a local address like `127.0.0.1:8000`, accessible only from the same machine unless you open ports manually. This setup is great for fast tests, personal demos, or private experiments since you keep full control and avoid cloud costs. However, it's limited by your hardware's speed and memory, and others cannot access it without tunneling tools like ngrok or local port forwarding.
+A local MCP server runs on the user's own machine, usually started by the host and connected through stdio. It can reach local files, apps and developer tools, and it does not need a network or authentication setup. Most coding-agent servers run this way.
 
 Visit the following resources to learn more:
 
-- [@article@Build a Simple Local MCP Server](https://blog.stackademic.com/build-simple-local-mcp-server-5434d19572a4)
-- [@article@How to Build and Host Your Own MCP Servers in Easy Steps](https://collabnix.com/how-to-build-and-host-your-own-mcp-servers-in-easy-steps/)
-- [@article@Expose localhost to Internet](https://ngrok.com/docs)
-- [@video@Run a Local Server on Your Machine](https://www.youtube.com/watch?v=ldGl6L4Vktk)
+- [@article@How to Build an MCP Server from Scratch](https://composio.dev/content/mcp-server-step-by-step-guide-to-building-from-scrtch)
+- [@article@Build and Host Your Own MCP Servers](https://collabnix.com/how-to-build-and-host-your-own-mcp-servers-in-easy-steps/)
+- [@article@MCP Tutorial: Build Your First MCP Server in 6 Steps](https://towardsdatascience.com/model-context-protocol-mcp-tutorial-build-your-first-mcp-server-in-6-steps/)
+- [@video@How to Build Your First Local MCP Server in Claude Code](https://www.youtube.com/watch?v=yKI0ZlDo47U)

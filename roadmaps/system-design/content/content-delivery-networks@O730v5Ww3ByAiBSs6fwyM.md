@@ -1,5 +1,5 @@
 # Content Delivery Networks
- 
+
 A Content Delivery Network, or CDN, is a network of geographically distributed servers that cache and serve content closer to users. By serving static assets like images, videos, and scripts from a nearby edge server, a CDN reduces latency and offloads traffic from the origin server. CDNs generally work as either pull or push based systems.
 
 Visit the following resources to learn more:

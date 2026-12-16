@@ -1,5 +1,5 @@
 # Performance vs Scalability
- 
+
 Performance and scalability describe different problems in a system. A performance problem shows up when a system is slow for a single user, while a scalability problem shows up when the system is fast for one user but slows down under heavy load. A system can be fast but not scalable, or scalable but not particularly fast for any individual request.
 
 Visit the following resources to learn more:

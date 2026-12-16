@@ -1,0 +1,3 @@
+# about
+
+The grok about command prints a summary of your Grok Build installation: the version you are running, the account you are signed in with, and details about your system. The output is plain text by default, and it can also be returned as JSON for scripts. It is useful for checking which version you have after an update, and for copying your environment details into a bug report or support request.

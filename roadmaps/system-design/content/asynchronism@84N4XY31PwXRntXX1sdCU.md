@@ -1,5 +1,5 @@
 # Asynchronism
- 
+
 Asynchronism refers to designing a system so that operations do not have to complete in a strict sequence before moving on. Instead of waiting for a slow task to finish, the system can queue it up and continue handling other work. This approach improves responsiveness and throughput, especially for tasks that are slow or unpredictable in duration.
 
 Visit the following resources to learn more:

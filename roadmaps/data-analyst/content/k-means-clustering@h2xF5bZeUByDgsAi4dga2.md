@@ -6,3 +6,4 @@ Visit the following resources to learn more:
 
 - [@article@K-Means Clustering](https://en.wikipedia.org/wiki/K-means_clustering)
 - [@article@K-Means](https://scikit-learn.org/stable/modules/generated/sklearn.cluster.KMeans.html)
+- [@article@K-Means Clustering in Python: A Practical Guide](https://realpython.com/k-means-clustering-python/)

@@ -1,10 +1,10 @@
 # Metrics to Track
 
-To judge how well an AI agent works, you need clear numbers. Track accuracy, precision, recall, and F1 score to measure correctness. For ranking tasks, use metrics like mean average precision or ROC-AUC. If users interact with the agent, monitor response time, latency, and failure rates. Safety metrics count toxic or biased outputs, while robustness tests check how the agent handles messy or tricky inputs. Resource metrics—memory, CPU, and energy—show if it can scale. Pick the metrics that match your goal, compare against a baseline, and track trends across versions.
+Common agent metrics include task success rate, cost and tokens per task, latency, number of steps and tool calls, tool error rate, and how often a human had to step in. Tracking them over time shows whether a prompt, model or harness change made the agent better or worse.
 
 Visit the following resources to learn more:
 
-- [@article@Robustness Testing for AI](https://mitibmwatsonailab.mit.edu/category/robustness/)
-- [@article@Complete Guide to Machine Learning Evaluation Metrics](https://medium.com/analytics-vidhya/complete-guide-to-machine-learning-evaluation-metrics-615c2864d916)
+- [@article@What Is AI Observability? A Guide for Developers](https://roadmap.sh/ai-engineer/ai-observability)
 - [@article@Measuring Model Performance](https://developers.google.com/machine-learning/crash-course/classification/accuracy)
-- [@article@A Practical Framework for (Gen)AI Value Measurement](https://medium.com/google-cloud/a-practical-framework-for-gen-ai-value-measurement-5fccf3b66c43)
+- [@article@7 Metrics You Should Track for AI Agent Observability](https://www.getmaxim.ai/articles/7-metrics-you-should-track-for-ai-agent-observability/)
+- [@article@What Are AI Observability Metrics?](https://www.paloaltonetworks.com/cyberpedia/ai-observability-metrics)

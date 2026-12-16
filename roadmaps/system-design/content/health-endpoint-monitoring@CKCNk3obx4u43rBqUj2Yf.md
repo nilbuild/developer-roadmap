@@ -1,5 +1,5 @@
 # Health Endpoint Monitoring
- 
+
 Health endpoint monitoring exposes a dedicated endpoint on a service that reports whether it is functioning correctly, often checking its own dependencies as part of the response. External systems, like load balancers or orchestration platforms, poll this endpoint to decide whether to route traffic to that instance. This gives an automated way to detect and react to unhealthy instances.
 
 Visit the following resources to learn more:

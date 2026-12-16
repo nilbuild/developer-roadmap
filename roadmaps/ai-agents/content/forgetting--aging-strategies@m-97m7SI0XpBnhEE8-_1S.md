@@ -1,7 +1,10 @@
 # Forgetting / Aging Strategies
 
-Forgetting or aging strategies decide what stored information an agent should discard or deprioritize over time, since keeping everything indefinitely is neither practical nor useful. Common approaches include removing information after a set time, lowering its priority if it is not accessed, or replacing outdated details with newer ones. These strategies keep an agent's memory relevant and prevent it from being cluttered with stale or contradictory information.
+Memory grows over time and old facts can become wrong or irrelevant. Forgetting strategies remove or down-rank memories based on age, how often they are used, or whether newer information replaces them. Users should also be able to see and delete what the agent remembers about them.
 
 Visit the following resources to learn more:
 
+- [@article@Memory Eviction and Forgetting in AI Agents - Mem0](https://mem0.ai/library/agent-memory/memory-eviction-and-forgetting-in-ai-agents)
+- [@article@Context Engineering for AI Agents: How to Stop Your AI from Forgetting](https://www.pipellm.ai/blog/context-engineering-for-ai-agents)
 - [@article@Memory Management](https://python.langchain.com/docs/how_to/chatbots_memory/)
+- [@video@Why Your AI Agent Keeps Forgetting](https://www.youtube.com/watch?v=RvJ6UpR2oj8)

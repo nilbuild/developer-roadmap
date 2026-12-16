@@ -1,5 +1,5 @@
 # Domain Name System
- 
+
 The Domain Name System, or DNS, translates human-readable domain names into the IP addresses computers use to route traffic. When a browser requests a website, it queries a DNS resolver that looks up the corresponding IP address before the connection can be made. DNS also supports features like load distribution and failover through techniques such as round-robin and health-checked records.
 
 Visit the following resources to learn more:

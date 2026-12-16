@@ -6,4 +6,5 @@ Visit the following resources to learn more:
 
 - [@article@Working With Legacy Systems: A Forward Deployed Engineer’s Survival Guide](https://www.guvi.in/blog/working-with-legacy-systems-fde-guide/)
 - [@article@Legacy system modernisation: challenges and common approaches](https://www.future-processing.com/blog/legacy-system-modernisation/)
+- [@article@Legacy Modernization with LLMs](https://tomassetti.me/legacy-modernization-llms-large-translation-consistency)
 - [@video@What Is Legacy Code? How AI Is Modernizing Legacy Systems](https://www.youtube.com/watch?v=CKC47S92wA4)

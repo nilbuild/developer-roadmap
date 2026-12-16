@@ -1,8 +1,10 @@
 # Web Search
 
-Web search lets an AI agent pull fresh facts, news, and examples from the internet while it is working. The agent turns a user request into search words, sends them to a search engine, and reads the list of results. It then follows the most promising links, grabs the page text, and picks out the parts that answer the task. This helps the agent handle topics that were not in its training data, update old knowledge, or double-check details. Web search covers almost any subject and is much faster than manual research, but the agent must watch for ads, bias, or wrong pages and cross-check sources to stay accurate.
+Web search tools let an agent find current information on the internet. The tool sends a query to a search API and returns titles, links and snippets, and a separate fetch tool can read the full page. Many model providers also offer web search as a built-in tool.
 
 Visit the following resources to learn more:
 
-- [@article@8 Best AI Search Engines for 2025](https://usefulai.com/tools/ai-search-engines)
-- [@article@Web Search Agent - PraisonAI Documentation](https://docs.praison.ai/agents/websearch)
+- [@article@What is a Web Search Tool for AI Agents?](https://www.firecrawl.dev/glossary/web-search-apis/web-search-tool-ai-agents)
+- [@article@What Is a Web Search API?](https://www.firecrawl.dev/blog/web-search-api)
+- [@article@How AI Web Search Works](https://www.amplifypartners.com/blog-posts/how-ai-web-search-works)
+- [@video@Upgrade Your AI Using Web Search](https://www.youtube.com/watch?v=GMlSFIp1na0)

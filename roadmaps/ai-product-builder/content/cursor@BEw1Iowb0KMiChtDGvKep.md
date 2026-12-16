@@ -1,10 +1,11 @@
-# Cursor
+# Grok Build
 
-Cursor lets you select any part of the codebase and ask questions or request changes directly in the editor. It is the most practical tool for navigating AI-generated code you did not write yourself. Use it to understand what a file does, rename a pattern across the codebase, or make a targeted edit without having to read every line around it.
+Grok Build, formerly Cursor, is an AI coding agent that reads your repository, edits code, runs terminal commands and reports what it changed. You can use it in the desktop app, in the terminal with the Grok Build TUI, in the cloud and from your phone, and all of them share the same agent, rules and MCP setup. It works with Grok models and with third-party models from Anthropic, Google and others, and it is part of SpaceX since the August 2026 acquisition.
 
 Visit the following resources to learn more:
 
-- [@course@Cursor Learn](https://cursor.com/learn)
-- [@official@Cursor Docs](https://cursor.com/docs)
+- [@official@Cursor is now Grok Build](https://grok.com/news/cursor-is-now-grok-build)
+- [@official@Quickstart](https://docs.grok.com/build/agents-window/get-started/quickstart)
+- [@official@Terminal UI overview](https://docs.grok.com/build/overview)
 - [@video@Cursor AI Tutorial for Beginners](https://www.youtube.com/watch?v=3289vhOUdKA)
 - [@video@Cursor Tutorial for Beginners (AI Code Editor)](https://www.youtube.com/watch?v=ocMOZpuAMw4)

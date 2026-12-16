@@ -5,4 +5,4 @@ Storage in Flutter refers to the various methods and solutions used to persist d
 Visit the following resources to learn more:
 
 - [@official@Cloud Storage in Flutter](https://firebase.flutter.dev/docs/storage/overview/)
-- [@video@Storage - Flutter Tutorial](https://www.youtube.com/watch?v=UpKrhZ0Hppks)
+- [@video@Storage - Flutter Tutorial](https://www.youtube.com/watch?v=UpKrhZ0Hppk)

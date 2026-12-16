@@ -5,4 +5,5 @@ Computer hardware components are the physical parts that make up a computer syst
 Visit the following resources to learn more:
 
 - [@article@What is computer hardware?](https://www.ibm.com/think/topics/hardware)
+- [@course@Build a PC from Parts: Free Interactive Lab](https://www.examwizardz.app/pbq-practice/comptia-a-plus-core-1/build-a-pc-from-parts)
 - [@video@Computer Components for Dummies](https://www.youtube.com/watch?v=cZs6kh0WFRY)

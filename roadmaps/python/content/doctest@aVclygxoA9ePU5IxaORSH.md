@@ -1,6 +1,6 @@
 # Doctest
 
-Python’s standard library comes equipped with a test framework module called doctest. The doctest module programmatically searches Python code for pieces of text within comments that look like interactive Python sessions. Then, the module executes those sessions to confirm that the code referenced by a doctest runs as expected.
+Python's standard library includes the `doctest` module for testing examples written like interactive Python sessions. When you call `doctest.testmod()`, it looks in docstrings for examples beginning with the `>>>` prompt. It runs each example and compares its output with the expected output in the docstring.
 
 Visit the following resources to learn more:
 

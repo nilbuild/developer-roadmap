@@ -1,10 +1,9 @@
 # MCP Servers
 
-An MCP server exposes a set of tools, data, or capabilities to any compatible client using the Model Context Protocol. It might, for example, provide access to a file system, a database, or a third party API. Because servers follow a shared protocol, they can be reused across different AI applications without custom integration work.
+An MCP server is a program that exposes tools, data and prompts to AI applications through MCP. Servers exist for services like GitHub, Slack, databases and file systems. A server can run locally on the user's machine or remotely as a web service.
 
 Visit the following resources to learn more:
 
-- [@opensource@punkeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)
-- [@article@Introducing the Azure MCP Server](https://devblogs.microsoft.com/azure-sdk/introducing-the-azure-mcp-server/)
-- [@article@The Ultimate Guide to MCP](https://guangzhengli.com/blog/en/model-context-protocol)
-- [@article@AWS MCP Servers for Code Assistants](https://aws.amazon.com/blogs/machine-learning/introducing-aws-mcp-servers-for-code-assistants-part-1/)
+- [@official@Understanding MCP Servers](https://modelcontextprotocol.io/docs/2026-07-28/learn/server-concepts)
+- [@article@MCP Servers Can Now Ship Skills, Run Tasks and More](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more)
+- [@video@Intro to MCP Servers with Python](https://www.youtube.com/watch?v=DosHnyq78xY)
