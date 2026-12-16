@@ -5,4 +5,3 @@ The Geode pattern involves deploying a collection of backend services into a set
 Visit the following resources to learn more:
 
 - [@article@Geode pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/geodes)
-- [@article@Geode Formation, Types & Appearance | What is a Geode?](https://study.com/academy/lesson/geode-formation-types-appearance.html)
