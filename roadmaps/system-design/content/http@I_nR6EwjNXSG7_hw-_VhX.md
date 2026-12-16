@@ -6,4 +6,3 @@ Visit the following resources to learn more:
 
 - [@article@Everything you need to know about HTTP](https://cs.fyi/guide/http-in-depth)
 - [@article@What Is HTTP?](https://www.nginx.com/resources/glossary/http/)
-- [@article@HTTP protocol vs TCP protocol - Quora](https://www.quora.com/What-is-the-difference-between-HTTP-protocol-and-TCP-protocol)
