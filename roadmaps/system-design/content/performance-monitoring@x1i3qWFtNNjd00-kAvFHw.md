@@ -5,3 +5,4 @@ Performance monitoring tracks metrics like response time, throughput, and resour
 Visit the following resources to learn more:
 
 - [@article@Performance Monitoring](https://learn.microsoft.com/en-us/azure/architecture/best-practices/monitoring#performance-monitoring)
+- [@article@Monitoring Distributed Systems](https://sre.google/sre-book/monitoring-distributed-systems/)

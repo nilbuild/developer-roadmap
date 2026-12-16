@@ -5,3 +5,4 @@ A schedule driven background job runs at fixed times or intervals, regardless of
 Visit the following resources to learn more:
 
 - [@article@Schedule Driven - Background Jobs](https://learn.microsoft.com/en-us/azure/architecture/best-practices/background-jobs#schedule-driven-triggers)
+- [@article@Cron: Time-Based Job Scheduler](https://en.wikipedia.org/wiki/Cron)

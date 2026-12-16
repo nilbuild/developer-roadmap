@@ -5,3 +5,4 @@ Monolithic Persistence refers to the use of a single, monolithic database to sto
 Visit the following resources to learn more:
 
 - [@article@Monolithic Persistence antipattern](https://learn.microsoft.com/en-us/azure/architecture/antipatterns/monolithic-persistence/)
+- [@article@Polyglot Persistence](https://www.martinfowler.com/bliki/PolyglotPersistence.html)

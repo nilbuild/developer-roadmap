@@ -5,3 +5,5 @@ Security monitoring tracks events related to the security of a system, such as f
 Visit the following resources to learn more:
 
 - [@article@Security Monitoring](https://learn.microsoft.com/en-us/azure/architecture/best-practices/monitoring#security-monitoring)
+- [@article@What Is SIEM?](https://cloud.google.com/discover/what-is-siem)
+- [@video@What is SIEM?](https://www.youtube.com/watch?v=1SVlUJ1lk5I)

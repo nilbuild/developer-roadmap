@@ -5,3 +5,4 @@ Gateway aggregation combines multiple backend requests into a single request fro
 Visit the following resources to learn more:
 
 - [@article@Gateway Aggregation pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/gateway-aggregation)
+- [@article@API Composition Pattern](https://docs.aws.amazon.com/prescriptive-guidance/latest/modernization-data-persistence/api-composition.html)

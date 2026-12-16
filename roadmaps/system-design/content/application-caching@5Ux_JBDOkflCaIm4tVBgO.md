@@ -5,3 +5,5 @@ Application caching stores computed results or frequently used data directly wit
 Visit the following resources to learn more:
 
 - [@opensource@Intro to Application Caching](https://github.com/donnemartin/system-design-primer#application-caching)
+- [@article@Caching Strategies (Lazy Loading, Write-Through)](https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/Strategies.html)
+- [@video@Caching Strategies for System Design](https://www.youtube.com/watch?v=Cm7gem9mBeg)

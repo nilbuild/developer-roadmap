@@ -5,3 +5,4 @@ Security provides confidentiality, integrity, and availability assurances agains
 Visit the following resources to learn more:
 
 - [@article@Security patterns](https://learn.microsoft.com/en-us/azure/architecture/framework/security/security-patterns)
+- [@article@Principles of Security](https://devguide.owasp.org/en/02-foundations/03-security-principles/)

@@ -5,3 +5,5 @@ Messaging patterns describe ways for components in a distributed system to commu
 Visit the following resources to learn more:
 
 - [@article@Messaging Cloud Patterns](https://learn.microsoft.com/en-us/azure/architecture/patterns/category/messaging)
+- [@article@Understanding Message Queues](https://blog.bytebytego.com/p/understanding-message-queues)
+- [@video@Message Queues: Queue vs Stream vs Event Bus](https://www.youtube.com/watch?v=GQzXLhB7f2Q)

@@ -5,3 +5,4 @@ Gateway routing uses a single entry point to route incoming requests to differen
 Visit the following resources to learn more:
 
 - [@article@Gateway Routing pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/gateway-routing)
+- [@article@API Gateway Patterns](https://system-design.muthu.co/posts/api-design/api-gateway-patterns/index.html)

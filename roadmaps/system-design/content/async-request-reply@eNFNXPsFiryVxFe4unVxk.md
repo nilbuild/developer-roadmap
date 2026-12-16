@@ -5,3 +5,5 @@ The async request-reply pattern decouples a client's request from the actual pro
 Visit the following resources to learn more:
 
 - [@article@Asynchronous Request-Reply pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/async-request-reply)
+- [@article@Async Workflows with a REST API](https://aws.amazon.com/blogs/architecture/managing-asynchronous-workflows-with-a-rest-api/)
+- [@video@Polling for Long-Running Tasks](https://www.youtube.com/watch?v=DBU36FbPojI)

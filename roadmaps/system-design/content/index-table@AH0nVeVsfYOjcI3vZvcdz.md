@@ -5,3 +5,4 @@ Create indexes over the fields in data stores that are frequently referenced by 
 Visit the following resources to learn more:
 
 - [@article@Index Table pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/index-table)
+- [@article@Secondary Indexes in DynamoDB](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/SecondaryIndexes.html)

@@ -5,3 +5,5 @@ Consistency patterns describe how a distributed system keeps multiple copies of 
 Visit the following resources to learn more:
 
 - [@article@Consistency Patterns in Distributed Systems](https://cs.fyi/guide/consistency-patterns-week-strong-eventual/)
+- [@article@Data Consistency Models](https://system-design.muthu.co/posts/data-management/data-consistency-models/index.html)
+- [@video@Consistency Models in Distributed Systems](https://www.youtube.com/watch?v=Fm8iUFM2iWU)

@@ -5,3 +5,4 @@ Visualization and alerts turn raw monitoring data into dashboards and notificati
 Visit the following resources to learn more:
 
 - [@article@Visualize Data and Raise Alerts](https://learn.microsoft.com/en-us/azure/architecture/best-practices/monitoring#visualizing-data-and-raising-alerts)
+- [@article@Alert System Design](https://system-design.muthu.co/posts/infrastructure/alert-system-design/index.html)

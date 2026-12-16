@@ -5,3 +5,4 @@ Health monitoring tracks whether individual components of a system are running a
 Visit the following resources to learn more:
 
 - [@article@Health Monitoring of a System](https://learn.microsoft.com/en-us/azure/architecture/best-practices/monitoring#health-monitoring)
+- [@article@Health Monitoring Systems](https://system-design.muthu.co/posts/high-availability/health-monitoring-systems/index.html)

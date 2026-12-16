@@ -5,3 +5,5 @@ Client caching stores data directly on the user's device, such as in a browser c
 Visit the following resources to learn more:
 
 - [@article@HTTP Caching](https://developer.mozilla.org/en-US/docs/Web/HTTP/Caching)
+- [@article@Prevent Unnecessary Requests with the HTTP Cache](https://web.dev/articles/http-cache)
+- [@video@Everything You Need to Know About HTTP Caching](https://www.youtube.com/watch?v=HiBDZgTNpXY)

@@ -5,3 +5,4 @@ A document store saves data as documents, typically in formats like JSON or BSON
 Visit the following resources to learn more:
 
 - [@article@Document-oriented database](https://en.wikipedia.org/wiki/Document-oriented_database)
+- [@article@Document Store Design Patterns](https://system-design.muthu.co/posts/data-management/document-store-design-patterns/index.html)

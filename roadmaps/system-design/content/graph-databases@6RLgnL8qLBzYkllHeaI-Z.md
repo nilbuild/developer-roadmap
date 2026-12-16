@@ -5,4 +5,5 @@ A graph database stores data as nodes and edges, representing entities and the r
 Visit the following resources to learn more:
 
 - [@article@Graph database](https://en.wikipedia.org/wiki/Graph_database)
+- [@article@Graph Database Design](https://system-design.muthu.co/posts/data-management/graph-database-design/index.html)
 - [@video@Introduction to NoSQL](https://www.youtube.com/watch?v=qI_g07C_Q5I)

@@ -1,8 +1,9 @@
 # Availability in Numbers
  
-Availability is often expressed as a percentage of uptime over a year, commonly referred to by the number of nines, such as 99.9% or 99.99%. Each additional nine represents significantly less allowed downtime per year, and pushing availability higher gets progressively harder and more expensive. This metric is used in service level agreements to set expectations with users.
+Availability in numbers is the share of time a system is up, usually measured over a year and described by nines, such as 99.9% or 99.99%. Each extra nine allows much less downtime, but costs more to reach. Service level agreements use these numbers to set expectations with users.
 
 Visit the following resources to learn more:
 
 - [@article@Availability in System Design](https://www.enjoyalgorithms.com/blog/availability-system-design-concept/)
-- [@article@Uptime calculator: How much downtime corresponds to 99.9 % uptime](https://uptime.is/)
+- [@article@Uptime calculator: Downtime for 99.9 % uptime](https://uptime.is/)
+- [@article@Service Level Agreements](https://system-design.muthu.co/posts/high-availability/service-level-agreements/index.html)

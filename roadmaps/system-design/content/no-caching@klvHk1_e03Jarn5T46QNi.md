@@ -5,3 +5,4 @@ The no caching antipattern refers to an application that repeatedly performs exp
 Visit the following resources to learn more:
 
 - [@article@No Caching antipattern](https://learn.microsoft.com/en-us/azure/architecture/antipatterns/no-caching/)
+- [@article@Caching Best Practices](https://aws.amazon.com/caching/best-practices/)

@@ -5,3 +5,5 @@ The sidecar pattern deploys supporting components, like logging, monitoring, or 
 Visit the following resources to learn more:
 
 - [@article@Sidecar pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/sidecar)
+- [@article@Sidecar Pattern](https://system-design.muthu.co/posts/modern-architecture-patterns/sidecar-pattern/index.html)
+- [@video@The Sidecar Pattern in Microservices](https://www.youtube.com/watch?v=zcJWvhzkPsw)

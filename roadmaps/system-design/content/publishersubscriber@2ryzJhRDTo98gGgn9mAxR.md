@@ -5,3 +5,4 @@ The publisher/subscriber pattern lets a component, the publisher, broadcast mess
 Visit the following resources to learn more:
 
 - [@article@Publisher-Subscriber pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/publisher-subscriber)
+- [@article@Pub/Sub Systems](https://system-design.muthu.co/posts/real-time-systems/pubsub-systems/index.html)

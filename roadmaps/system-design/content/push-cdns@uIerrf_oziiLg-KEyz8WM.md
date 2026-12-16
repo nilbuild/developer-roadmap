@@ -5,3 +5,5 @@ A push CDN requires the origin server to actively upload content to the CDN ahea
 Visit the following resources to learn more:
 
 - [@opensource@Introduction to CDNs](https://github.com/donnemartin/system-design-primer#content-delivery-network)
+- [@article@CDNs Explained: Push vs Pull](https://dev.to/rijultp/cdns-explained-push-vs-pull-and-how-they-speed-up-your-website-4i4f)
+- [@video@CDN Architecture: Push vs Pull and Cache Headers](https://www.youtube.com/watch?v=aqomToKg-WQ)

@@ -5,3 +5,4 @@ Generate prepopulated views over the data in one or more data stores when the da
 Visit the following resources to learn more:
 
 - [@article@Materialized View pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/materialized-view)
+- [@article@What Is a Materialized View?](https://aws.amazon.com/what-is/materialized-view/)

@@ -5,3 +5,4 @@ Incrementally migrate a legacy system by gradually replacing specific pieces of 
 Visit the following resources to learn more:
 
 - [@article@What is Strangler fig?](https://learn.microsoft.com/en-us/azure/architecture/patterns/strangler-fig)
+- [@article@Strangler Fig Pattern](https://system-design.muthu.co/posts/modern-architecture-patterns/strangler-fig-pattern/index.html)

@@ -1,6 +1,6 @@
 # Scheduling Agent Supervisor
 
-Coordinate a set of distributed actions as a single operation. If any of the actions fail, try to handle the failures transparently, or else undo the work that was performed, so the entire operation succeeds or fails as a whole. This can add resiliency to a distributed system, by enabling it to recover and retry actions that fail due to transient exceptions, long-lasting faults, and process failures.
+Scheduling Agent Supervisor is a pattern that coordinates a set of distributed actions as one operation. A scheduler runs the steps, an agent performs them, and a supervisor watches for failures. If a step fails, the system retries it or undoes the work, so the whole operation succeeds or fails together.
 
 Visit the following resources to learn more:
 

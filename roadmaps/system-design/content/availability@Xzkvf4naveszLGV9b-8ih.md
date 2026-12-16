@@ -5,3 +5,5 @@ Availability is measured as a percentage of uptime, and defines the proportion o
 Visit the following resources to learn more:
 
 - [@article@Availability Patterns](https://learn.microsoft.com/en-us/azure/architecture/framework/resiliency/reliability-patterns#availability)
+- [@article@Build Highly Available Systems](https://docs.cloud.google.com/architecture/framework/reliability/build-highly-available-systems)
+- [@video@Fail-over and High-Availability Explained](https://www.youtube.com/watch?v=Zgy1miPsTNs)

@@ -1,6 +1,6 @@
 # Sharding
  
-Sharding splits a database horizontally, distributing rows of the same table across multiple database servers based on a shard key, such as user ID. Each shard holds a subset of the total data, which allows the system to scale beyond what a single server could handle. Choosing a good shard key is critical, since a poor choice can lead to uneven load across shards.
+Sharding splits a database horizontally, so rows of one table are spread across several servers. A shard key, such as user ID, decides which server stores each row. Each shard holds only part of the data, so the system can grow past the limits of one machine.
 
 Visit the following resources to learn more:
 

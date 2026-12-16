@@ -5,3 +5,5 @@ Cache-aside, also called lazy loading, is a caching strategy where the applicati
 Visit the following resources to learn more:
 
 - [@article@From cache to in-memory data grid](https://www.slideshare.net/tmatyashovsky/from-cache-to-in-memory-data-grid-introduction-to-hazelcast)
+- [@article@Caching Strategies: Lazy Loading, Write-Through](https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/Strategies.html)
+- [@video@Caching Strategies Explained](https://www.youtube.com/watch?v=Cm7gem9mBeg)

@@ -5,3 +5,5 @@ The backends for frontend pattern creates separate backend services tailored to 
 Visit the following resources to learn more:
 
 - [@article@Backends for Frontends pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/backends-for-frontends)
+- [@article@Backend for Frontend](https://system-design.muthu.co/posts/modern-architecture-patterns/backend-for-frontend/index.html)
+- [@video@Backends For Frontends (BFF) Pattern](https://www.youtube.com/watch?v=wgD9t3R3x-w)

@@ -5,3 +5,5 @@ An anti-corruption layer sits between two systems with different data models or 
 Visit the following resources to learn more:
 
 - [@article@Anti-corruption Layer pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/anti-corruption-layer)
+- [@article@Anti-Corruption Layer](https://system-design.muthu.co/posts/modern-architecture-patterns/anti-corruption-layer/index.html)
+- [@video@What is an Anti-Corruption Layer?](https://www.youtube.com/watch?v=2xnpHo0eXNQ)

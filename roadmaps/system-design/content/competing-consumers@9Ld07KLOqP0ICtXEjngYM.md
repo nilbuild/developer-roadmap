@@ -5,3 +5,4 @@ Enable multiple concurrent consumers to process messages received on the same me
 Visit the following resources to learn more:
 
 - [@article@Competing Consumers pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/competing-consumers)
+- [@article@Competing Consumers](https://www.enterpriseintegrationpatterns.com/patterns/messaging/CompetingConsumers.html)

@@ -5,3 +5,4 @@ Load balancing algorithms determine how a load balancer picks which server handl
 Visit the following resources to learn more:
 
 - [@article@Types of Load Balancing Algorithms](https://www.cloudflare.com/learning/performance/types-of-load-balancing-algorithms/)
+- [@article@Load Balancing Algorithms](https://system-design.muthu.co/posts/scalability/load-balancing-algorithms/index.html)

@@ -5,3 +5,4 @@ The noisy neighbor problem occurs when one tenant or workload on a shared resour
 Visit the following resources to learn more:
 
 - [@article@Noisy Neighbor antipattern](https://learn.microsoft.com/en-us/azure/architecture/antipatterns/noisy-neighbor/noisy-neighbor)
+- [@article@Noisy Neighbor (AWS SaaS Lens)](https://docs.aws.amazon.com/wellarchitected/latest/saas-lens/noisy-neighbor.html)

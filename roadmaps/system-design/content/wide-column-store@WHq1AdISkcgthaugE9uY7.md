@@ -4,4 +4,5 @@ A wide column store organizes data into rows and columns, but unlike a relationa
 
 Visit the following resources to learn more:
 
+- [@article@Wide-Column Store](https://en.wikipedia.org/wiki/Wide-column_store)
 - [@article@Bigtable architecture](https://www.read.seas.harvard.edu/~kohler/class/cs239-w08/chang06bigtable.pdf)

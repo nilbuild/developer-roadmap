@@ -5,3 +5,4 @@ Move configuration information out of the application deployment package to a ce
 Visit the following resources to learn more:
 
 - [@article@External Configuration Store pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/external-configuration-store)
+- [@article@Configuration Management](https://system-design.muthu.co/posts/infrastructure/configuration-management/index.html)
