@@ -5,3 +5,5 @@ Choreography is an approach to coordinating a distributed workflow where each se
 Visit the following resources to learn more:
 
 - [@article@Choreography pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/choreography)
+- [@article@Choosing Your Coordination Approach](https://docs.aws.amazon.com/prescriptive-guidance/latest/modernization-integrating-microservices/choosing-approach.html)
+- [@video@Orchestration vs Choreography in Microservices](https://www.youtube.com/watch?v=nWPk7rellM0)

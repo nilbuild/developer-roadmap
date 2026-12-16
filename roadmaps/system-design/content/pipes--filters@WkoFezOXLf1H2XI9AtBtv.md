@@ -1,7 +1,8 @@
 # Pipes and Filters
 
-Decompose a task that performs complex processing into a series of separate elements that can be reused. This can improve performance, scalability, and reusability by allowing task elements that perform the processing to be deployed and scaled independently.
+Pipes & Filters is a design pattern that splits a complex processing task into a chain of small, independent steps called filters. Data flows from one filter to the next through pipes. Each filter can be reused, deployed, and scaled on its own.
 
 Visit the following resources to learn more:
 
 - [@article@Pipe and Filter Architectural Style](https://learn.microsoft.com/en-us/azure/architecture/patterns/pipes-and-filters)
+- [@article@Pipes and Filters (EIP)](https://www.enterpriseintegrationpatterns.com/patterns/messaging/PipesAndFilters.html)

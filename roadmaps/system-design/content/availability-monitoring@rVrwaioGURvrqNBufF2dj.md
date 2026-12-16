@@ -5,3 +5,5 @@ Availability monitoring tracks whether a system or service is reachable and resp
 Visit the following resources to learn more:
 
 - [@article@Availability Monitoring](https://learn.microsoft.com/en-us/azure/architecture/best-practices/monitoring#availability-monitoring)
+- [@article@Uptime Checks Overview](https://docs.cloud.google.com/monitoring/uptime-checks/introduction)
+- [@video@Uptime and Availability Explained](https://www.youtube.com/watch?v=40YrKGCw4s8)

@@ -5,3 +5,5 @@ In the write-behind, or write-back, caching strategy, data is written to the cac
 Visit the following resources to learn more:
 
 - [@article@Scalability, availability, stability, patterns](http://www.slideshare.net/jboner/scalability-availability-stability-patterns/)
+- [@article@Caching Strategies Explained](https://algomaster.io/learn/system-design/caching-strategies)
+- [@video@Cache-Aside, Write-Through, Write-Behind](https://www.youtube.com/watch?v=V1oGVbxD8mk)

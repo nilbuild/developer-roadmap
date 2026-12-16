@@ -6,3 +6,4 @@ Visit the following resources to learn more:
 
 - [@opensource@Intro to Service Discovery](https://github.com/donnemartin/system-design-primer#Service-Discovery)
 - [@article@What is Service-oriented architecture?](https://en.wikipedia.org/wiki/Service-oriented_architecture)
+- [@article@Service Discovery](https://system-design.muthu.co/posts/infrastructure/service-discovery/index.html)

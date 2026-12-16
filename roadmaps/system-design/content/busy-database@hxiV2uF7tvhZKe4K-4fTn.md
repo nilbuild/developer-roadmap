@@ -5,3 +5,4 @@ The busy database antipattern occurs when too much processing logic, such as com
 Visit the following resources to learn more:
 
 - [@article@Busy Database antipattern](https://learn.microsoft.com/en-us/azure/architecture/antipatterns/busy-database/)
+- [@article@When to Use Server-Side Logic](https://www.enterprisedb.com/blog/when-use-server-side-logic)

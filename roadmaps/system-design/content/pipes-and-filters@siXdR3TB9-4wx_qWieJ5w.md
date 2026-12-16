@@ -1,6 +1,6 @@
 # Pipes and Filters
 
-Decompose a task that performs complex processing into a series of separate elements that can be reused. This can improve performance, scalability, and reusability by allowing task elements that perform the processing to be deployed and scaled independently.
+Pipes and Filters is a design pattern that breaks a complex processing task into a series of small, separate steps called filters. Pipes pass data from one filter to the next. Each filter can be reused, deployed, and scaled independently.
 
 Visit the following resources to learn more:
 

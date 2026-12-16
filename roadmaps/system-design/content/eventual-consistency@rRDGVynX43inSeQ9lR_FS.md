@@ -5,3 +5,5 @@ Eventual consistency guarantees that, given enough time without new writes, all 
 Visit the following resources to learn more:
 
 - [@article@Consistency Patterns in Distributed Systems](https://cs.fyi/guide/consistency-patterns-week-strong-eventual/)
+- [@article@Eventual Consistency](https://system-design.muthu.co/posts/distributed-systems/eventual-consistency/index.html)
+- [@video@What is Eventual Consistency?](https://www.youtube.com/watch?v=rpqsSkTIdAw)

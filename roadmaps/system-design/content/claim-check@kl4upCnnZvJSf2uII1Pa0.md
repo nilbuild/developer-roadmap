@@ -5,3 +5,5 @@ Split a large message into a claim check and a payload. Send the claim check to 
 Visit the following resources to learn more:
 
 - [@article@Claim Check - Cloud Design patterns](https://learn.microsoft.com/en-us/azure/architecture/patterns/claim-check)
+- [@article@Claim Check](https://www.enterpriseintegrationpatterns.com/patterns/messaging/StoreInLibrary.html)
+- [@video@Claim Check Pattern](https://www.youtube.com/watch?v=w5d79vg_Mzw)

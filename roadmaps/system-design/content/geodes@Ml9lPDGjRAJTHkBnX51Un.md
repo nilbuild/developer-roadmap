@@ -1,8 +1,7 @@
 # Geodes
 
-The Geode pattern involves deploying a collection of backend services into a set of geographical nodes, each of which can service any request for any client in any region. This pattern allows serving requests in an active-active style, improving latency and increasing availability by distributing request processing around the globe.
+Geodes is a cloud design pattern where a backend service is deployed to many geographic regions, and any region can handle any client request. All regions run active-active, so no single region is the primary. Users reach a nearby node, which lowers latency and keeps the service available if one region fails.
 
 Visit the following resources to learn more:
 
 - [@article@Geode pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/geodes)
-- [@article@Geode Formation, Types & Appearance | What is a Geode?](https://study.com/academy/lesson/geode-formation-types-appearance.html)

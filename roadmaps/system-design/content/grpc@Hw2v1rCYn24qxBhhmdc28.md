@@ -5,3 +5,5 @@ gRPC is a modern RPC framework developed by Google that uses HTTP/2 for transpor
 Visit the following resources to learn more:
 
 - [@article@What Is gRPC?](https://www.wallarm.com/what/the-concept-of-grpc)
+- [@article@gRPC Implementation](https://system-design.muthu.co/posts/api-design/grpc-implementation/index.html)
+- [@video@gRPC Crash Course](https://www.youtube.com/watch?v=Yw4rkaTc0f8)

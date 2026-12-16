@@ -6,3 +6,4 @@ Visit the following resources to learn more:
 
 - [@article@Bulkhead pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/bulkhead)
 - [@article@Get started with Bulkhead](https://dzone.com/articles/resilient-microservices-pattern-bulkhead-pattern)
+- [@article@Bulkhead Pattern](https://system-design.muthu.co/posts/modern-architecture-patterns/bulkhead-pattern/index.html)

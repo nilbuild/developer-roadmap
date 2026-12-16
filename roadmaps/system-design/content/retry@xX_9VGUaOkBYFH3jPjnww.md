@@ -5,3 +5,4 @@ The retry pattern automatically re-attempts a failed operation, under the assump
 Visit the following resources to learn more:
 
 - [@article@Retry pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/retry)
+- [@article@Exponential Backoff and Jitter](https://aws.amazon.com/blogs/architecture/exponential-backoff-and-jitter/)

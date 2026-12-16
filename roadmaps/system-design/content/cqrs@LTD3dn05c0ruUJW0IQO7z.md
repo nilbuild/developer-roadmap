@@ -1,7 +1,9 @@
 # CQRS
 
-CQRS stands for Command and Query Responsibility Segregation, a pattern that separates read and update operations for a data store. Implementing CQRS in your application can maximize its performance, scalability, and security. The flexibility created by migrating to CQRS allows a system to better evolve over time and prevents update commands from causing merge conflicts at the domain level.
+CQRS stands for Command and Query Responsibility Segregation. It is a pattern that separates read operations from update operations in a data store. This lets each side be designed and scaled on its own, and it helps avoid merge conflicts from update commands.
 
 Visit the following resources to learn more:
 
 - [@article@CQRS pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/cqrs)
+- [@article@CQRS Pattern](https://system-design.muthu.co/posts/modern-architecture-patterns/cqrs-pattern/index.html)
+- [@video@What is CQRS?](https://www.youtube.com/watch?v=q07BGZBDo7g)

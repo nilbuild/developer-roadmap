@@ -5,3 +5,4 @@ Cloud design patterns are reusable solutions to common problems encountered when
 Visit the following resources to learn more:
 
 - [@article@Cloud Design Patterns](https://learn.microsoft.com/en-us/azure/architecture/patterns/)
+- [@article@Cloud Design Patterns (AWS Guidance)](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/introduction.html)

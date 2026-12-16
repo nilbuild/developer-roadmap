@@ -5,3 +5,5 @@ The application layer is where the core business logic of a system runs, separat
 Visit the following resources to learn more:
 
 - [@article@Intro to architecting systems for scale](http://lethain.com/introduction-to-architecting-systems-for-scale/#platform_layer)
+- [@article@Load Balancing Reference Architecture](https://developers.cloudflare.com/reference-architecture/architectures/load-balancing/)
+- [@video@Layer 4 vs Layer 7 Proxying Explained](https://www.youtube.com/watch?v=ylkAc9wmKhc)

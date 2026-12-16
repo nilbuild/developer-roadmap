@@ -5,6 +5,6 @@ In a distributed system, availability and consistency often pull in opposite dir
 Visit the following resources to learn more:
 
 - [@opensource@CAP FAQ](https://github.com/henryr/cap-faq)
+- [@article@A plain english introduction to CAP Theorem](https://www.ibm.com/think/topics/cap-theorem)
 - [@article@CAP Theorem Revisited](https://robertgreiner.com/cap-theorem-revisited/)
-- [@article@A plain english introduction to CAP Theorem](http://ksat.me/a-plain-english-introduction-to-cap-theorem)
 - [@video@CAP Theorem](https://www.youtube.com/watch?v=_RbsFXWRZ10&t=1s)

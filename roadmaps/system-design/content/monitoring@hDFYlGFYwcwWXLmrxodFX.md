@@ -5,3 +5,5 @@ Monitoring is the practice of collecting and analyzing data about a system's beh
 Visit the following resources to learn more:
 
 - [@article@Monitoring and Diagnostics Guidance](https://learn.microsoft.com/en-us/azure/architecture/best-practices/monitoring)
+- [@article@Monitoring System Design](https://system-design.muthu.co/posts/infrastructure/monitoring-system-design/index.html)
+- [@video@Observability Crash Course: Logs, Metrics, Traces](https://www.youtube.com/watch?v=umm-MyCl3Q4)

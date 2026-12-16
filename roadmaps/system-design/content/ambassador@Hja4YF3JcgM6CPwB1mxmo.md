@@ -5,3 +5,5 @@ The ambassador pattern places a helper service in front of a client to handle ne
 Visit the following resources to learn more:
 
 - [@article@Ambassador pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/ambassador)
+- [@article@Ambassador Pattern](https://system-design.muthu.co/posts/modern-architecture-patterns/ambassador-pattern/index.html)
+- [@video@The Sidecar and Ambassador Patterns](https://www.youtube.com/watch?v=6-pQKhIYbEU)

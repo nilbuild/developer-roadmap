@@ -5,3 +5,4 @@ Synchronous I/O blocks the calling thread until an input or output operation, li
 Visit the following resources to learn more:
 
 - [@article@What is Synchronous I/O antipattern?](https://learn.microsoft.com/en-us/azure/architecture/antipatterns/synchronous-io/)
+- [@article@Blocking vs Non-Blocking](https://nodejs.org/learn/asynchronous-work/overview-of-blocking-vs-non-blocking)

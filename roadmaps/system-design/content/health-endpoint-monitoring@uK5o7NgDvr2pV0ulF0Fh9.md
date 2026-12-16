@@ -1,6 +1,6 @@
 # Health Endpoint Monitoring
 
-Implement functional checks in an application that external tools can access through exposed endpoints at regular intervals. This can help to verify that applications and services are performing correctly.
+Health Endpoint Monitoring is a pattern where an application exposes endpoints that run functional checks on its own state and dependencies. External tools call these endpoints at regular intervals. The results show whether the application and its services work correctly.
 
 Visit the following resources to learn more:
 

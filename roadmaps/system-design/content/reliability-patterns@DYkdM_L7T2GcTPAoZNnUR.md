@@ -5,3 +5,4 @@ These patterns provide a way to design and implement systems that can withstand 
 Visit the following resources to learn more:
 
 - [@article@Reliability Patterns](https://learn.microsoft.com/en-us/azure/architecture/framework/resiliency/reliability-patterns)
+- [@article@AWS Well-Architected: Reliability Pillar](https://docs.aws.amazon.com/wellarchitected/latest/framework/reliability.html)

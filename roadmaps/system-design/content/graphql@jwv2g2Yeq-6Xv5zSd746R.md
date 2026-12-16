@@ -7,3 +7,4 @@ Visit the following resources to learn more:
 - [@roadmap@Visit the Dedicated GraphQL Roadmap](https://roadmap.sh/graphql)
 - [@article@GraphQL Server](https://www.howtographql.com/basics/3-big-picture/)
 - [@article@What is GraphQL?](https://www.redhat.com/en/topics/api/what-is-graphql)
+- [@article@GraphQL Architecture](https://system-design.muthu.co/posts/api-design/graphql-architecture/index.html)

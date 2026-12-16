@@ -5,3 +5,4 @@ Background jobs execute asynchronously in a separate process, or even in a separ
 Visit the following resources to learn more:
 
 - [@article@Returning Results - Background Jobs](https://learn.microsoft.com/en-us/azure/architecture/best-practices/background-jobs#returning-results)
+- [@article@Async Operations in REST APIs](https://zuplo.com/learning-center/asynchronous-operations-in-rest-apis-managing-long-running-tasks/)

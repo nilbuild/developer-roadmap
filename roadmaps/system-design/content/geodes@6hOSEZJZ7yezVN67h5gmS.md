@@ -1,6 +1,6 @@
 # Geodes
 
-The Geode pattern involves deploying a collection of backend services into a set of geographical nodes, each of which can service any request for any client in any region. This pattern allows serving requests in an active-active style, improving latency and increasing availability by distributing request processing around the globe.
+Geodes is a pattern where backend services are deployed to several geographic nodes, and each node can handle any request from any client in any region. The nodes run in active-active mode. This lowers latency and improves availability, because requests are processed close to the user.
 
 Visit the following resources to learn more:
 

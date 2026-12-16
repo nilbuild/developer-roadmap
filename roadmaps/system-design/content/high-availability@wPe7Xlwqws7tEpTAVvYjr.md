@@ -5,3 +5,5 @@ Azure infrastructure is composed of geographies, regions, and Availability Zones
 Visit the following resources to learn more:
 
 - [@article@High availability Patterns](https://learn.microsoft.com/en-us/azure/architecture/framework/resiliency/reliability-patterns#high-availability)
+- [@article@High Availability Architecture](https://redis.io/blog/high-availability-architecture/)
+- [@video@Fail-over and High-Availability Explained](https://www.youtube.com/watch?v=Zgy1miPsTNs)
