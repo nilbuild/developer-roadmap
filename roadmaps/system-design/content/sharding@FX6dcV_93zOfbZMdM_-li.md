@@ -8,3 +8,4 @@ Visit the following resources to learn more:
 - [@article@Shard (database architecture)](https://en.wikipedia.org/wiki/Shard_%28database_architecture%29)
 - [@article@Database Partitioning](https://system-design.muthu.co/posts/data-management/database-partitioning/index.html)
 - [@article@Database Sharding Strategies](https://system-design.muthu.co/posts/data-management/database-sharding-strategies/index.html)
+- [@article@Partitioning (Interactive Lesson)](https://learnsystem.design/learn/databases-and-replication/partitioning/)

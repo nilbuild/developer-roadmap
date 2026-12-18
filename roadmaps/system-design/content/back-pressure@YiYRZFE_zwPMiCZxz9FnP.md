@@ -6,3 +6,4 @@ Visit the following resources to learn more:
 
 - [@article@Backpressure Is a Feature, Not a Bug](https://hackernoon.com/backpressure-isnt-a-bug-its-a-feature-for-building-resilient-systems)
 - [@video@Backpressure Explained Simply](https://www.youtube.com/watch?v=a9cNgR-HIkI)
+- [@article@Load Shedding and Backpressure (Interactive)](https://learnsystem.design/learn/rate-limiting-and-backpressure/load-shedding/)

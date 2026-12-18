@@ -8,3 +8,4 @@ Visit the following resources to learn more:
 - [@article@RabbitMQ in Message Queues](https://www.rabbitmq.com/)
 - [@article@Overview of Amazon SQS](https://aws.amazon.com/sqs/)
 - [@article@Apache Kafka](https://kafka.apache.org/)
+- [@article@Queues as Buffers (Interactive Lesson)](https://learnsystem.design/learn/queues-and-streams/queues-as-buffers/)
