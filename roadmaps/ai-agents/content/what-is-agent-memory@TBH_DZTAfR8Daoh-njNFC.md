@@ -1,10 +1,10 @@
 # What is Agent Memory?
 
-Agent memory is the part of an AI agent that keeps track of what has already happened. It stores past user messages, facts the agent has learned, and its own previous steps. This helps the agent remember goals, user likes and dislikes, and important details across turns or sessions. Memory can be short-term, lasting only for one conversation, or long-term, lasting across many. With a good memory the agent avoids repeating questions, stays consistent, and plans better actions. Without it, the agent would forget everything each time and feel unfocused.
+Agent memory is how an agent keeps information beyond a single model call. Models are stateless, so everything the agent remembers must be stored by the harness and put back into the context. Short-term memory covers the current task, and long-term memory keeps facts, preferences and past experiences across sessions.
 
 Visit the following resources to learn more:
 
-- [@article@Agentic Memory for LLM Agents](https://arxiv.org/abs/2502.12110)
-- [@article@Memory Management in AI Agents](https://python.langchain.com/docs/how_to/chatbots_memory/)
-- [@article@Storing and Retrieving Knowledge for Agents](https://www.pinecone.io/learn/langchain-retrieval-augmentation/)
-- [@video@Building Brain-Like Memory for AI Agents](https://www.youtube.com/watch?v=VKPngyO0iKg)
+- [@article@What Is AI Agent Memory? - IBM](https://www.ibm.com/think/topics/ai-agent-memory)
+- [@article@A Practical Guide to Memory for Autonomous LLM Agents](https://towardsdatascience.com/a-practical-guide-to-memory-for-autonomous-llm-agents/)
+- [@article@Your AI agent's "memory problem"](https://thenewstack.io/ai-agent-memory-boundaries/)
+- [@video@The Four Types of Memory Every AI Agent Needs](https://www.youtube.com/watch?v=BacJ6sEhqMo)

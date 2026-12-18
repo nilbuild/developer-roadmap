@@ -1,8 +1,9 @@
 # Stop Sequences
 
-Stop sequences are specific strings that signal the LLM to stop generating text when encountered, providing precise control over output length and format. Common examples include newlines, periods, or custom markers like "###" or "END". This parameter is particularly useful for structured outputs, preventing models from generating beyond intended boundaries. Stop sequences are essential for ReAct prompting and other scenarios where you need clean, precisely bounded responses. They offer more control than max tokens by stopping at logical breakpoints rather than arbitrary token limits.
+Stop sequences are strings that make the model stop generating as soon as it produces them, such as a closing tag or a line of dashes. They give clean boundaries to the output and prevent extra text. They are useful for structured formats and for few-shot patterns where the model might otherwise keep going.
 
 Visit the following resources to learn more:
 
 - [@official@Handling Stop Reasons - Anthropic](https://platform.claude.com/docs/en/build-with-claude/handling-stop-reasons)
 - [@article@Stop Sequence - LLM Parameter Guide - Vellum](https://www.vellum.ai/llm-parameters/stop-sequence)
+- [@article@Better Prompt Guide: Mastering Stop Sequences in AI](https://betterprompt.com.au/prompt/stop-sequences)

@@ -6,3 +6,4 @@ Visit the following resources to learn more:
 
 - [@roadmap@Visit Dedicated SQL Roadmap](https://roadmap.sh/sql)
 - [@article@SQL Tutorial - Essential SQL For The Beginners](https://www.sqltutorial.org/)
+- [@article@10 GitHub Repositories to Master SQL for Data Science](https://www.kdnuggets.com/10-github-repositories-to-master-sql-for-data-science)

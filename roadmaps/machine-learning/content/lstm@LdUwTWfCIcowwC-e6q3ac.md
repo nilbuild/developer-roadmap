@@ -6,4 +6,4 @@ Visit the following resources to learn more:
 
 - [@article@A Gentle Introduction to Long Short-Term Memory Networks by the Experts](https://machinelearningmastery.com/gentle-introduction-long-short-term-memory-networks-experts/)
 - [@video@Long Short-Term Memory (LSTM), Clearly Explained](https://www.youtube.com/watch?v=YCzL96nL7j0)
-- [@video@Simple Explanation of LSTM](https://www.youtube.com/watch?v=LfnrRPFhku)
+- [@video@Simple Explanation of LSTM](https://www.youtube.com/watch?v=LfnrRPFhkuY)

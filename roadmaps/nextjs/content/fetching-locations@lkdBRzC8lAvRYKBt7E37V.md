@@ -7,4 +7,4 @@ These include pre-rendering with Server-side Rendering or Static Generation, and
 Visit the following resources to learn more:
 
 - [@official@Fetching Data](https://nextjs.org/docs/app/getting-started/fetching-data)
-- [@video@Next.js 15 Tutorial - Data Fetching](https://www.youtube.com/watch?v=DRsU93Lde2)
+- [@video@Next.js 15 Tutorial - Data Fetching](https://www.youtube.com/watch?v=DRsU93Lde2k)

@@ -6,4 +6,4 @@ Visit the following resources to learn more:
 
 - [@official@Apache Spark™ - Unified Engine for large-scale data analytics](https://spark.apache.org/?ref=producthunt)
 - [@official@MongoDB Connector for Spark](https://www.mongodb.com/docs/spark-connector/current/)
-- [@article@MongoDB Configuration with Spark](https://medium.com/@ahmiihassan354/mongodb-configuration-with-spark-38e3d464d6ffhttps://www.prisma.io/dataguide/mongodb/mongodb-sorting)
+- [@article@MongoDB Configuration with Spark](https://medium.com/@ahmiihassan354/mongodb-configuration-with-spark-38e3d464d6ff)

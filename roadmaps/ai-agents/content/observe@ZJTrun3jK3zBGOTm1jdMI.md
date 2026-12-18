@@ -1,0 +1,3 @@
+# Observe
+
+In the observe step, the result of the action is added to the model's context: search results, command output, an error or a screenshot. The model reads this on the next turn to judge whether the action worked and what to do next. Clear, short results make this step much more reliable.

@@ -5,4 +5,3 @@ Linear algebra is the branch of mathematics dealing with vectors, matrices, and 
 Visit the following resources to learn more:
 
 - [@article@Linear Algebra](https://en.wikipedia.org/wiki/Linear_algebra)
-- [@video@Linear Algebra Full Course by Kimberly Brehm](https://youtube.com/playlist?list=PLl-gb0E4MII03hiCrZa7YqxUMEeEPmZqK&si=_r0WDwh94NKJbs_R)

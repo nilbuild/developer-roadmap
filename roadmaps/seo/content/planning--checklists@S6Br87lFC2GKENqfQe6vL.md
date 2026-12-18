@@ -1,8 +1,8 @@
 # Planning & Checklists
 
-This is the preparation phase of a site migration, involving documenting the current site's structure, deciding what will change, and building a checklist to make sure nothing gets missed during the transition.
+Planning and checklists make up the preparation phase of a site migration. This phase documents the current site structure, lists what will change, such as URLs, design, or platform, and sets the goals for the move. A checklist is built from this information so that each task, like redirect mapping, content review, and tracking setup, is done in the right order and nothing is missed.
 
 Visit the following resources to learn more:
 
-- [@article@The Complete Website Migration Checklist \[SEO-Friendly\]](https://www.semrush.com/blog/website-migration-checklist/)
-- [@article@A 6-step guide to building a website migration plan](https://webflow.com/blog/website-migration)
+- [@article@Website Migration Checklist - Semrush](https://www.semrush.com/blog/website-migration-checklist/)
+- [@article@Building a Website Migration Plan - Webflow](https://webflow.com/blog/website-migration)

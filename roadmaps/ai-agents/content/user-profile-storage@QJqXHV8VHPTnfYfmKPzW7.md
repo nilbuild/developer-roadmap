@@ -1,8 +1,9 @@
 # User Profile Storage
 
-User profile storage is the part of an AI agent’s memory that holds stable facts about each user, such as name, age group, language, past choices, and long-term goals. The agent saves this data in a file or small database so it can load it each time the same user returns. By keeping the profile separate from short-term conversation logs, the agent can remember preferences without mixing them with temporary chat history. The profile is updated only when the user states a new lasting preference or when old information changes, which helps prevent drift or bloat.
+User profile storage keeps structured facts about each user, such as their name, role, preferences and settings, often in a regular database. The agent loads the profile at the start of a session to personalize its answers. Storing it as structured data makes it easy to read, update and delete.
 
 Visit the following resources to learn more:
 
-- [@article@Storage Technology Explained: AI and Data Storage](https://www.computerweekly.com/feature/Storage-technology-explained-AI-and-the-data-storage-it-needs)
-- [@article@The Architect's Guide to Storage for AI - The New Stack](https://thenewstack.io/the-architects-guide-to-storage-for-ai/)
+- [@article@User Profiles for LLM Personalization](https://supermemory.ai/guides/user-profiles-llm-personalization/)
+- [@article@The Architect's Guide to Storage for AI](https://thenewstack.io/the-architects-guide-to-storage-for-ai/)
+- [@article@Building AI User Profiles: Facts, Context and Corrections](https://supermemory.ai/blog/building-user-profiles-ai-agents/)

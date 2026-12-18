@@ -1,7 +1,10 @@
 # Database Queries
 
-Database queries let an AI agent fetch, add, change, or remove data stored in a database. The agent sends a request written in a query language, most often SQL. The database engine then looks through its tables and returns only the rows and columns that match the rules in the request. With this tool, the agent can answer questions that need up-to-date numbers, user records, or other stored facts. It can also write new entries or adjust old ones to keep the data current. Because queries work in real time and follow clear rules, they give the agent a reliable way to handle large sets of structured information.
+Database tools let an agent read from or write to a database, often by writing SQL or calling a query API. They are used for analytics, looking up customer data or updating records. Use read-only credentials where possible, and limit which tables the agent can reach.
 
 Visit the following resources to learn more:
 
 - [@article@Building Your Own Database Agent](https://www.deeplearning.ai/short-courses/building-your-own-database-agent/)
+- [@article@How Do You Search in a Database with LLMs?](https://www.meilisearch.com/blog/how-do-you-search-in-a-database-with-llm)
+- [@article@MCP for All of Your Databases](https://medium.com/data-science-collective/mcp-for-all-of-your-databases-giving-ai-tools-access-to-your-data-6907c0a2ff25)
+- [@article@MCP for Databases: Toolbox, Servers & Guards](https://infinisynapse.com/en/blog/mcp-for-databases)

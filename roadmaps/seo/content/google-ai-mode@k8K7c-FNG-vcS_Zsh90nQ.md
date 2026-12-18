@@ -1,3 +1,11 @@
-# Answer Engines
+# Google AI Mode
 
-Answer engines are search tools built to give a direct answer to a question rather than a list of links to click through. Perplexity is a well known example, retrieving information from the web and presenting a synthesized answer with citations. Being included as a cited source in an answer engine depends on how easily a system can retrieve and trust your content.
+Google AI Mode is a search experience that generates a conversational, AI-written response to a query, going further than a standard AI Overview by allowing follow-up questions within the same session. It draws on retrieved web content, meaning visibility here depends on many of the same technical and content factors as ranking in standard search results.
+
+Visit the following resources to learn more:
+
+- [@official@AI Mode in Google Search - Google](https://support.google.com/websearch/answer/16011537)
+- [@official@AI Features and Your Website](https://developers.google.com/search/docs/appearance/ai-features)
+- [@article@What Is Google AI Mode? - Semrush](https://www.semrush.com/blog/google-ai-mode/)
+- [@article@Google AI Mode: All You Need to Know](https://ahrefs.com/blog/google-ai-mode/)
+- [@video@How to Rank in Google's AI Mode](https://www.youtube.com/watch?v=qxPjkOIyrJs)

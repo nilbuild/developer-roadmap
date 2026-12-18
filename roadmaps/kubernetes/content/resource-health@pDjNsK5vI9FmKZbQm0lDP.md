@@ -4,5 +4,6 @@ Resource health monitoring in Kubernetes involves monitoring the health and avai
 
 Visit the following resources to learn more:
 
+- [@opensource@SnowOps Labs - Practice finding and fixing unhealthy pods and nodes on a local Kubernetes cluster](https://github.com/snowops-oss/snowopslabs)
 - [@video@Dashboards with Grafana and Prometheus](https://www.youtube.com/watch?v=fzny5uUaAeY)
 - [@video@How to Monitor a Kubernetes Cluster with Prometheus & Grafana](https://www.youtube.com/watch?v=YDtuwlNTzRc)
