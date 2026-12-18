@@ -6,5 +6,5 @@ Visit the following resources to learn more:
 
 - [@article@Throttling pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/throttling)
 - [@article@Rate Limiting](https://system-design.muthu.co/posts/api-design/rate-limiting/index.html)
-- [@video@What is Rate Limiting / API Throttling?](https://www.youtube.com/watch?v=9CIjoWPwAhU)
 - [@article@Rate Limiting Algorithms (Interactive Lesson)](https://learnsystem.design/learn/rate-limiting-and-backpressure/rate-limiting-algorithms/)
+- [@video@What is Rate Limiting / API Throttling?](https://www.youtube.com/watch?v=9CIjoWPwAhU)

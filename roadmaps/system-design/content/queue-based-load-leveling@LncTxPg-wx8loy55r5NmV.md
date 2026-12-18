@@ -5,5 +5,5 @@ Queue-Based Load Leveling places a queue between a task and the service it calls
 Visit the following resources to learn more:
 
 - [@article@Queue-Based Load Leveling pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/queue-based-load-leveling)
-- [@video@Queue: Load Leveling Pattern](https://www.youtube.com/watch?v=7HaVUzmIocc)
 - [@article@Queues as Buffers (Interactive Lesson)](https://learnsystem.design/learn/queues-and-streams/queues-as-buffers/)
+- [@video@Queue: Load Leveling Pattern](https://www.youtube.com/watch?v=7HaVUzmIocc)
