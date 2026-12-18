@@ -4,5 +4,5 @@ A database is a structured way to store, retrieve, and manage data for an applic
 
 Visit the following resources to learn more:
 
-- [@video@Scaling up to your first 10 million users](https://www.youtube.com/watch?v=kKjm4ehYiMs)
 - [@article@Comparing Database Types](https://www.prisma.io/dataguide/intro/comparing-database-types)
+- [@video@Scaling up to your first 10 million users](https://www.youtube.com/watch?v=kKjm4ehYiMs)

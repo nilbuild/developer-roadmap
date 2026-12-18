@@ -6,4 +6,5 @@ Visit the following resources to learn more:
 
 - [@article@System Design: Latency vs Throughput](https://cs.fyi/guide/latency-vs-throughput/)
 - [@article@Understanding Latency versus Throughput](https://community.cadence.com/cadence_blogs_8/b/fv/posts/understanding-latency-vs-throughput)
+- [@article@Percentiles and Why Averages Lie (Interactive)](https://learnsystem.design/learn/observability/percentiles/)
 - [@video@Latency and Throughput - MIT](https://www.youtube.com/watch?v=3HIV4MnLGCw)

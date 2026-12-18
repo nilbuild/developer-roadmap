@@ -8,3 +8,4 @@ Visit the following resources to learn more:
 - [@article@What is DNS?](https://www.cloudflare.com/learning/dns/what-is-dns/)
 - [@article@Latency Based](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/routing-policy-latency.html)
 - [@article@Weighted Round Robin](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/routing-policy-weighted.html)
+- [@article@DNS and Traffic Steering (Interactive Lesson)](https://learnsystem.design/learn/edge-and-networking/dns-and-traffic-steering/)
