@@ -4,7 +4,7 @@ Ruby is a dynamic, open-source programming language known for its simplicity and
 
 Visit the following resources to learn more:
 
-- [@book@The Ruby Programming Language](https://github.com/maniramakumar/the-best-ruby-books/blob/master/books/The%20Ruby%20Programming%20Language.pdf)
+- [@book@The Ruby Programming Language](https://www.oreilly.com/library/view/the-ruby-programming/9780596516178/)
 - [@official@Ruby](https://www.ruby-lang.org/en/)
 - [@official@Documentation](https://www.ruby-lang.org/en/documentation/)
 - [@official@Ruby in Twenty Minutes](https://www.ruby-lang.org/en/documentation/quickstart/)
