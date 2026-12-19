@@ -4,6 +4,6 @@ Routing is the process of defining how an application responds to client request
 
 Visit the following resources to learn more:
 
-- [@official@https://nextjs.org/docs/pages/building-your-application/routing](https://nextjs.org/docs/pages/building-your-application/routing)
+- [@official@Routing - Next.js Docs](https://nextjs.org/docs/pages/building-your-application/routing)
 - [@official@Defining Routes](https://nextjs.org/docs/14/app/building-your-application/routing/defining-routes)
 - [@video@Next.js 15 Routing Explained For Beginners](https://www.youtube.com/watch?v=qivq_vDYFGk)

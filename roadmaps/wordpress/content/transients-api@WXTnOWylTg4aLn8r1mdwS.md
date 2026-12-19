@@ -6,5 +6,5 @@ Visit the following resources to learn more:
 
 - [@official@An introduction to the Transients API](https://developer.wordpress.org/news/2024/06/an-introduction-to-the-transients-api/)
 - [@official@Transients](https://developer.wordpress.org/apis/transients/)
-- [@official@https://wordpress.com/blog/2022/11/04/complete-guide-to-wordpress-transients/](https://wordpress.com/blog/2022/11/04/complete-guide-to-wordpress-transients/)
+- [@official@Complete Guide to WordPress Transients](https://wordpress.com/blog/2022/11/04/complete-guide-to-wordpress-transients/)
 - [@article@A Guide to Transients in WordPress](https://wpengine.com/resources/guide-to-transients-in-wordpress/)

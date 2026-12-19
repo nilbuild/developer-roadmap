@@ -5,4 +5,4 @@ Elastic Net is a regularization technique that combines the penalties of both L1
 Visit the following resources to learn more:
 
 - [@article@ElasticNet| scikit-learn](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.ElasticNet.html)
-- [@video@https://www.youtube.com/watch?v=xl6KAAVytEk](https://www.youtube.com/watch?v=xl6KAAVytEk)
+- [@video@Elastic Net Regression in scikit-learn](https://www.youtube.com/watch?v=xl6KAAVytEk)

@@ -4,6 +4,6 @@ Slicers are visual controls placed directly on a report page that let viewers fi
 
 Visit the following resources to learn more:
 
-- [@official@https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-slicers?tabs=powerbi-desktop](https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-slicers?tabs=powerbi-desktop)
+- [@official@Slicers in Power BI](https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-slicers?tabs=powerbi-desktop)
 - [@article@Power BI Slicers vs. Filters: The Difference and When to Use Them](https://www.phdata.io/blog/slicers-vs-filters-power-bi/)
 - [@video@Power BI Slicers - A Step-by-Step Tutorial](https://www.youtube.com/watch?v=kQ-yUKE_KHE)
