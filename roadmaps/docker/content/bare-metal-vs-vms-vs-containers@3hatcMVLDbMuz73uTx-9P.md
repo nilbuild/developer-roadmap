@@ -7,3 +7,4 @@ Visit the following resources to learn more:
 - [@article@History of Virtualization](https://courses.devopsdirective.com/docker-beginner-to-pro/lessons/01-history-and-motivation/03-history-of-virtualization)
 - [@article@Bare Metal Machine](https://glossary.cncf.io/bare-metal-machine/)
 - [@article@What is a Virtual Machine?](https://azure.microsoft.com/en-au/resources/cloud-computing-dictionary/what-is-a-virtual-machine)
+- [@article@Containers vs Virtual Machines](https://itplaybook.org/courses/docker-deep-dive/chapter001/containers-vs-vms.html)
