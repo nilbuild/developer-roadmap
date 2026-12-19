@@ -6,4 +6,4 @@ Visit the following resources to learn more:
 
 - [@official@How to build single-page applications with Next.js](https://nextjs.org/docs/app/guides/single-page-applications)
 - [@official@Server-side Rendering (SSR)](https://nextjs.org/docs/pages/building-your-application/rendering/server-side-rendering)
-- [@article@https://dev.to/santhanam87/ssr-vs-spa-showdown-choosing-the-right-rendering-approach-for-your-web-app-4439](https://dev.to/santhanam87/ssr-vs-spa-showdown-choosing-the-right-rendering-approach-for-your-web-app-4439)
+- [@article@SSR vs SPA Showdown: Choosing the Right Rendering Approach](https://dev.to/santhanam87/ssr-vs-spa-showdown-choosing-the-right-rendering-approach-for-your-web-app-4439)

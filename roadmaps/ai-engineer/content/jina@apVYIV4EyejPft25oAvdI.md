@@ -5,4 +5,4 @@ Jina Embeddings are a family of high-performance, open-source, multilingual, and
 Visit the following resources to learn more:
 
 - [@official@Jina Embeddings](https://jina.ai/en-US/embeddings/)
-- [@official@https://jina.ai/news/jina-embeddings-v5-text-distilling-4b-quality-into-sub-1b-multilingual-embeddings/](https://jina.ai/news/jina-embeddings-v5-text-distilling-4b-quality-into-sub-1b-multilingual-embeddings/)
+- [@official@Jina Embeddings v5 Text](https://jina.ai/news/jina-embeddings-v5-text-distilling-4b-quality-into-sub-1b-multilingual-embeddings/)

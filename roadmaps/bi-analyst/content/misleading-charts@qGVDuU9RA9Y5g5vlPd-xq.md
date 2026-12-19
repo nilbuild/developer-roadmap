@@ -5,4 +5,4 @@ Misleading charts are visualizations that distort or misrepresent data, intentio
 Visit the following resources to learn more:
 
 - [@article@How To Spot Misleading Charts: Check the Axes](https://www.tableau.com/blog/how-spot-misleading-charts-check-axes)
-- [@article@https://www.statisticshowto.com/probability-and-statistics/descriptive-statistics/misleading-graphs/](https://www.statisticshowto.com/probability-and-statistics/descriptive-statistics/misleading-graphs/)
+- [@article@Misleading Graphs: Real Life Examples](https://www.statisticshowto.com/probability-and-statistics/descriptive-statistics/misleading-graphs/)

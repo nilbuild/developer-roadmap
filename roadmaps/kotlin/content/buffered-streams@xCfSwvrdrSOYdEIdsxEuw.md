@@ -4,6 +4,6 @@ Buffered streams in Kotlin enhance the efficiency of reading from and writing to
 
 Visit the following resources to learn more:
 
-- [@article@https://developer.android.com/reference/kotlin/java/io/BufferedInputStream](https://developer.android.com/reference/kotlin/java/io/BufferedInputStream)
+- [@article@BufferedInputStream - Android Developers](https://developer.android.com/reference/kotlin/java/io/BufferedInputStream)
 - [@article@BufferedOutputStream](https://developer.android.com/reference/kotlin/java/io/BufferedOutputStream)
 - [@video@Efficient IO With Buffered Reading & Writing In Kotlin - IO Essentials](https://www.youtube.com/watch?v=GFo5KPaY-zU)

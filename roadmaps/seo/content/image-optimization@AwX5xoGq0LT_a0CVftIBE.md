@@ -6,5 +6,5 @@ Visit the following resources to learn more:
 
 - [@article@Google image SEO best practices](https://developers.google.com/search/docs/appearance/google-images#discover-images)
 - [@article@Image SEO: Optimizing Images - Semrush](https://www.semrush.com/blog/image-seo/)
-- [@video@https://www.youtube.com/watch?v=QF8EZeRztNM](https://www.youtube.com/watch?v=QF8EZeRztNM)
+- [@video@9 Simple Image SEO Tips for More Organic Traffic](https://www.youtube.com/watch?v=QF8EZeRztNM)
 - [@video@Writing Image Alt Text - HubSpot Marketing](https://www.youtube.com/watch?v=-jn9aaNn8_I)

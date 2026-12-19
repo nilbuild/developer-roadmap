@@ -6,5 +6,5 @@ Visit the following resources to learn more:
 
 - [@official@Building Layouts](https://laravel.com/docs/blade#building-layouts)
 - [@article@Create Layouts Using Laravel Blade Templating Engine (Step-by-Step for Beginners)](https://www.cloudways.com/blog/create-laravel-blade-layout/)
-- [@video@https://www.youtube.com/watch?v=3UhgEsLxmG8](https://www.youtube.com/watch?v=mI7GW7xuO-I)
+- [@video@How to Create Layouts in Laravel](https://www.youtube.com/watch?v=mI7GW7xuO-I)
 - [@video@Blade templates & Layouts | Laravel 10 Tutorial #7](https://www.youtube.com/watch?v=3UhgEsLxmG8)

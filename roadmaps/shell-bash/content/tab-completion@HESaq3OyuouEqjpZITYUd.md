@@ -4,4 +4,4 @@ Tab completion is a feature in command-line interfaces that automatically comple
 
 Visit the following resources to learn more:
 
-- [@article@https://www.gnu.org/software/gnuastro/manual/html_node/Bash-TAB-completion-tutorial.html](https://www.gnu.org/software/gnuastro/manual/html_node/Bash-TAB-completion-tutorial.html)
+- [@article@Bash TAB Completion Tutorial](https://www.gnu.org/software/gnuastro/manual/html_node/Bash-TAB-completion-tutorial.html)

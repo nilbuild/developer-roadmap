@@ -4,6 +4,6 @@
 
 Visit the following resources to learn more:
 
-- [@article@https://ruby-doc.org/3.4.1/Enumerable.html#top](https://ruby-doc.org/3.4.1/Enumerable.html#top)
+- [@article@Enumerable - Ruby Documentation](https://ruby-doc.org/3.4.1/Enumerable.html#top)
 - [@article@Getting to know Ruby's Enumerable Module](https://www.rafaelmontas.com/getting-to-know-ruby-enumerable-module/)
 - [@article@The Simple Yet Powerful Ruby Enumerable Module](https://www.cloudbees.com/blog/the-enumerable-module)
