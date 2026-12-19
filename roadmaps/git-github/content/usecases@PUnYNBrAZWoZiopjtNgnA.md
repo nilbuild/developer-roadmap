@@ -5,4 +5,4 @@ Common use cases for GitHub Actions include running automated tests on every pul
 Visit the following resources to learn more:
 
 - [@official@GitHub Actions Documentation](https://docs.github.com/en/actions)
-- [@article@How GitHub Actions 10x my productivity](https://www.youtube.com/watch?v=yfBtjLxn_6k)
+- [@video@How GitHub Actions 10x my productivity](https://www.youtube.com/watch?v=yfBtjLxn_6k)

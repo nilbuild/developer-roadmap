@@ -4,4 +4,4 @@ Trends in time series analysis refer to the long-term movement or direction of d
 
 Visit the following resources to learn more:
 
-- [@article@Complete Time Series Analysis and Forecasting with Python](https://www.youtube.com/watch?v=eKiXtGzEjos)
+- [@video@Complete Time Series Analysis and Forecasting with Python](https://www.youtube.com/watch?v=eKiXtGzEjos)

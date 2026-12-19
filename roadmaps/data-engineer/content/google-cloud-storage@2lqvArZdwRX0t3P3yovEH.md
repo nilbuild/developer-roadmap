@@ -6,4 +6,4 @@ Visit the following resources to learn more:
 
 - [@article@Cloud Storage](https://cloud.google.com/storage)
 - [@article@Google Cloud Storage](https://en.wikipedia.org/wiki/Google_Cloud_Storage)
-- [@article@Cloud Storage in a minute](https://www.youtube.com/watch?v=wNOs3LlsH6k)
+- [@video@Cloud Storage in a minute](https://www.youtube.com/watch?v=wNOs3LlsH6k)

@@ -5,5 +5,5 @@ An IP address is a logical address used to identify a device across networks and
 Visit the following resources to learn more:
 
 - [@article@ARP – Associating IP with MAC addresses](https://www.homenethowto.com/switching/arp-mac-ip/)
-- [@article@Understanding MAC Addresses & ARP](https://www.youtube.com/watch?v=R41uQv_Ap0s)
-- [@article@How does ARP work with IP and MAC addresses](https://www.youtube.com/watch?v=TOYgyYpOK4I)
+- [@video@How does ARP work with IP and MAC addresses](https://www.youtube.com/watch?v=TOYgyYpOK4I)
+- [@video@Understanding MAC Addresses & ARP](https://www.youtube.com/watch?v=R41uQv_Ap0s)

@@ -11,4 +11,4 @@ Logical replication is an asynchronous feature that allows data modification to 
 Visit the following resources to learn more:
 
 - [@official@Logical Replication](https://www.postgresql.org/docs/current/logical-replication.html)
-- [@article@PostgreSQL Logical Replication Guide](https://www.youtube.com/watch?v=OvSzLjkMmQo)
+- [@video@PostgreSQL Logical Replication Guide](https://www.youtube.com/watch?v=OvSzLjkMmQo)

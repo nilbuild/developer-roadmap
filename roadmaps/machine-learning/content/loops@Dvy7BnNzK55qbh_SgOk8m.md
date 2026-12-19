@@ -5,4 +5,4 @@ Loops in Python are a way to repeat a block of code multiple times. They allow y
 Visit the following resources to learn more:
 
 - [@article@Loops](https://www.learnpython.org/en/Loops)
-- [@article@Python While Loops & For Loops | Python tutorial for Beginners](https://www.youtube.com/watch?v=23vCap6iYSs)
+- [@video@Python While Loops & For Loops | Python tutorial for Beginners](https://www.youtube.com/watch?v=23vCap6iYSs)

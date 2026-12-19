@@ -6,4 +6,4 @@ Visit the following resources to learn more:
 
 - [@official@GPDR](https://gdpr-info.eu/)
 - [@article@What is GDPR, the EU’s new data protection law?](https://gdpr.eu/what-is-gdpr/)
-- [@article@EU GDPR summary |What is the GDPR?](https://www.youtube.com/watch?v=I-VuonciKWk)
+- [@video@EU GDPR summary |What is the GDPR?](https://www.youtube.com/watch?v=I-VuonciKWk)

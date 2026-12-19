@@ -6,4 +6,4 @@ Visit the following resources to learn more:
 
 - [@official@DeleteView](https://docs.djangoproject.com/en/6.0/ref/class-based-views/generic-editing/#django.views.generic.edit.DeleteView)
 - [@article@Django DeleteView](https://www.pythontutorial.net/django-tutorial/django-deleteview/)
-- [@article@Try DJANGO Tutorial - 39 - Class Based Views - DeleteView](https://www.youtube.com/watch?v=a718ii0Lf6M)
+- [@video@Try DJANGO Tutorial - 39 - Class Based Views - DeleteView](https://www.youtube.com/watch?v=a718ii0Lf6M)

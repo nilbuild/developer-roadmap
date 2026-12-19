@@ -6,5 +6,5 @@ Visit the following resources to learn more:
 
 - [@article@What is FinOps?](https://www.ibm.com/think/topics/finops)
 - [@article@What is Cloud FinOps?](https://cloud.google.com/learn/what-is-finops?hl=en)
-- [@article@What is FinOps ? | FinOps explained in 10 mins](https://www.youtube.com/watch?v=UcnHCjp20YQ)
+- [@video@What is FinOps ? | FinOps explained in 10 mins](https://www.youtube.com/watch?v=UcnHCjp20YQ)
 - [@video@Adopting FinOps: Stories, Guidance, and Best Practices](https://www.youtube.com/playlist?list=PLUSCToibAswns2k7ZyDUfWBouQPPlJo-X)

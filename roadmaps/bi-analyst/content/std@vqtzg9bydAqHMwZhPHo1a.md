@@ -5,4 +5,4 @@ The sample standard deviation is a statistical measure used to quantify the vari
 Visit the following resources to learn more:
 
 - [@article@Standard Deviation Formula and Uses vs. Variance](https://www.investopedia.com/terms/s/standarddeviation.asp)
-- [@article@Standard Deviation](https://www.youtube.com/watch?v=esskJJF8pCc)
+- [@video@Standard Deviation](https://www.youtube.com/watch?v=esskJJF8pCc)

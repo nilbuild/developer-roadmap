@@ -5,4 +5,4 @@ R organizes values into a handful of basic types: numbers, text, and logical val
 Visit the following resources to learn more:
 
 - [@article@R Data Types](https://intro2r.com/data-types.html)
-- [@article@Data types in R programming](https://www.youtube.com/watch?v=VtUVQWl0aRA)
+- [@video@Data types in R programming](https://www.youtube.com/watch?v=VtUVQWl0aRA)

@@ -6,4 +6,4 @@ Visit the following resources to learn more:
 
 - [@official@Built-in commands](https://code.claude.com/docs/en/interactive-mode#built-in-commands)
 - [@article@How to Use Claude Code: A Guide to Slash Commands, Agents, Skills, and Plug-ins](https://www.producttalk.org/how-to-use-claude-code-features/)
-- [@article@Claude Code Tutorial #6 - Slash Commands](https://www.youtube.com/watch?v=52KBhQqqHuc)
+- [@video@Claude Code Tutorial #6 - Slash Commands](https://www.youtube.com/watch?v=52KBhQqqHuc)

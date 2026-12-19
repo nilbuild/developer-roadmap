@@ -7,4 +7,4 @@ Visit the following resources to learn more:
 - [@article@What is prompt chaining?](https://www.ibm.com/think/topics/prompt-chaining)
 - [@article@Prompt Chaining - DAIR.AI](https://www.promptingguide.ai/techniques/prompt_chaining)
 - [@article@Chain complex prompts for stronger performance - Anthropic](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/chain-prompts)
-- [@article@Prompt Engineering Course Part 3 - Prompt Chaining](https://www.youtube.com/watch?v=IGdiKtCzhRc)
+- [@video@Prompt Engineering Course Part 3 - Prompt Chaining](https://www.youtube.com/watch?v=IGdiKtCzhRc)

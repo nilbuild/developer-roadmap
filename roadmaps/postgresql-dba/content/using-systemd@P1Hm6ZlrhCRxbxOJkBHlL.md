@@ -6,4 +6,4 @@ Visit the following resources to learn more:
 
 - [@article@What is systemd?](https://www.digitalocean.com/community/tutorials/what-is-systemd)
 - [@article@Systemd postgresql start script](https://unix.stackexchange.com/questions/220362/systemd-postgresql-start-script)
-- [@article@systemd on Linux](https://www.youtube.com/watch?v=N1vgvhiyq0E)
+- [@video@systemd on Linux](https://www.youtube.com/watch?v=N1vgvhiyq0E)

@@ -6,5 +6,5 @@ Visit the following resources to learn more:
 
 - [@article@What is cloud load balancing? | LBaaS](https://www.cloudflare.com/learning/performance/cloud-load-balancing-lbaas/)
 - [@article@API gateway vs. Load balancer: Do you need one or both?](https://roadmap.sh/network-engineer/api-gateway-vs-load-balancer)
-- [@article@What is Cloud Load Balancing?](https://www.youtube.com/watch?v=h8EqM6Xt3MA)
+- [@video@What is Cloud Load Balancing?](https://www.youtube.com/watch?v=h8EqM6Xt3MA)
 - [@video@What is a Load Balancer?](https://www.youtube.com/watch?v=sCR3SAVdyCc&t=10s)

@@ -7,4 +7,4 @@ Visit the following resources to learn more:
 - [@article@Range query](https://www.elastic.co/docs/reference/query-languages/query-dsl/query-dsl-range-query)
 - [@article@Elasticsearch Range Query: Advanced Usage and Optimization Techniques](https://opster.com/guides/elasticsearch/search-apis/elasticsearch-range-query/)
 - [@article@Elasticsearch Range Query - Syntax, Example, and Tips](https://pulse.support/kb/elasticsearch-range-query)
-- [@article@How to use range query - Spring Data Elasticsearch - Part 5](https://www.youtube.com/watch?v=KmDvh9OLt-Y)
+- [@video@How to use range query - Spring Data Elasticsearch - Part 5](https://www.youtube.com/watch?v=KmDvh9OLt-Y)

@@ -5,4 +5,4 @@ Descriptive Analytics is one of the fundamental types of Data Analytics that pro
 Visit the following resources to learn more:
 
 - [@article@Descriptive Analytics: What They Are and Related Terms](https://www.investopedia.com/terms/d/descriptive-analytics.asp)
-- [@article@What are Descriptive Analytics?](https://www.youtube.com/watch?v=DlFqQy10aCs)
+- [@video@What are Descriptive Analytics?](https://www.youtube.com/watch?v=DlFqQy10aCs)
