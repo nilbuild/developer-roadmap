@@ -4,4 +4,4 @@ Goal oriented behavior in game development refers to the artificial intelligence
 
 Visit the following resources to learn more:
 
-- [@article@Goal Oriented Action Planning](https://duckduckgo.com/?q=Goal%20Oriented%20Behaviorin%20Game%20Dev+site:www.gamedeveloper.com)
+- [@article@Building the AI of F.E.A.R. with Goal Oriented Action Planning](https://www.gamedeveloper.com/design/building-the-ai-of-f-e-a-r-with-goal-oriented-action-planning)

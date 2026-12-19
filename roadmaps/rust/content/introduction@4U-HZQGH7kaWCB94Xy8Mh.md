@@ -6,5 +6,5 @@ Visit the following resources to learn more:
 
 - [@official@Rust Programming Language](https://www.rust-lang.org/)
 - [@official@Rust by Example](https://doc.rust-lang.org/stable/rust-by-example/index.html)
-- [@opensource@Rust Book](https://edu.anarcho-copy.org/Programming%20Languages/Rust/rust-programming-language-steve-klabnik.pdf)
+- [@official@The Rust Programming Language](https://doc.rust-lang.org/book/)
 - [@opensource@Rust Book Interactive](https://rust-book.cs.brown.edu/experiment-intro.html)
