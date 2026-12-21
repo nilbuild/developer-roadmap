@@ -5,4 +5,4 @@ LlamaIndex enables multi-modal apps by linking language models (LLMs) to diverse
 Visit the following resources to learn more:
 
 - [@official@LlamaIndex Multi-modal](https://developers.llamaindex.ai/python/framework/use_cases/multimodal/)
-- [@video@Multi-modal Retrieval Augmented Generation with LlamaIndex](https://www.youtube.com/watch?v=35RlrrgYDyU)
+- [@video@Multi-modal RAG with LlamaIndex](https://www.youtube.com/watch?v=35RlrrgYDyU)

@@ -5,4 +5,4 @@ Generation refers to the process where a generative language model, such as GPT,
 Visit the following resources to learn more:
 
 - [@article@What is RAG (Retrieval-Augmented Generation)?](https://aws.amazon.com/what-is/retrieval-augmented-generation/)
-- [@video@Retrieval Augmented Generation (RAG) Explained in 8 Minutes!](https://www.youtube.com/watch?v=HREbdmOSQ18)
+- [@video@Retrieval Augmented Generation (RAG) Explained](https://www.youtube.com/watch?v=HREbdmOSQ18)

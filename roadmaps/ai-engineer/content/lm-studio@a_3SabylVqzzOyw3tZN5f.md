@@ -5,4 +5,4 @@ LM Studio is a desktop application designed for discovering, downloading, and ru
 Visit the following resources to learn more:
 
 - [@official@LMStudio](https://lmstudio.ai/)
-- [@video@LM Studio Tutorial: Run Large Language Models (LLM) on Your Laptop](https://www.youtube.com/watch?v=ygUEbCpOOLg)
+- [@video@LM Studio Tutorial: Run LLMs on Your Laptop](https://www.youtube.com/watch?v=ygUEbCpOOLg)

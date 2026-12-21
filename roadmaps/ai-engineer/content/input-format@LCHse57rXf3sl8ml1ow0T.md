@@ -5,4 +5,4 @@ Input format in prompt engineering deals with how you structure and present your
 Visit the following resources to learn more:
 
 - [@article@Elements of a Prompt](https://www.promptingguide.ai/introduction/elements)
-- [@article@Does Prompt Formatting Have Any Impact on LLM Performance?](https://arxiv.org/html/2411.10541v1)
+- [@article@Does Prompt Formatting Impact LLM Performance?](https://arxiv.org/html/2411.10541v1)

@@ -4,5 +4,5 @@ Context isolation is about keeping different tasks or areas of knowledge separat
 
 Visit the following resources to learn more:
 
-- [@article@4 context engineering strategies every AI engineer needs to know](https://newsletter.owainlewis.com/p/4-context-engineering-strategies)
+- [@article@4 context engineering strategies for AI engineers](https://newsletter.owainlewis.com/p/4-context-engineering-strategies)
 - [@article@Context Engineering](https://www.langchain.com/blog/context-engineering-for-agents)

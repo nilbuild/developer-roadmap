@@ -4,6 +4,6 @@ Context sources are the places an AI system pulls information from to build what
 
 Visit the following resources to learn more:
 
-- [@article@The Context Layer for AI: What Enterprises Get Wrong](https://datahub.com/blog/context-layer-for-ai/)
-- [@article@Context Engineering for AI Agents: The Complete Guide](https://medium.com/@khanzzirfan/context-engineering-for-ai-agents-the-complete-guide-5047f84595c7)
-- [@video@Most devs don’t understand how context windows work](https://www.youtube.com/watch?v=-uW5-TaVXu4)
+- [@article@The Context Layer for AI - DataHub](https://datahub.com/blog/context-layer-for-ai/)
+- [@article@Context Engineering for AI Agents](https://medium.com/@khanzzirfan/context-engineering-for-ai-agents-the-complete-guide-5047f84595c7)
+- [@video@How context windows work](https://www.youtube.com/watch?v=-uW5-TaVXu4)

@@ -6,4 +6,4 @@ Visit the following resources to learn more:
 
 - [@official@DeepEval Docs](https://deepeval.com/docs/introduction)
 - [@opensource@deepeval](https://github.com/confident-ai/deepeval)
-- [@video@How to Setup DeepEval for Fast, Easy, and Powerful LLM Evaluations](https://www.youtube.com/watch?v=7YgpH5PauRM)
+- [@video@How to Setup DeepEval for LLM Evaluations](https://www.youtube.com/watch?v=7YgpH5PauRM)

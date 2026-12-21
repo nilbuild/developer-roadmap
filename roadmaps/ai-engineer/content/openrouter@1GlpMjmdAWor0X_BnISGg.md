@@ -5,5 +5,5 @@ OpenRouter acts as a unified API, providing access to various large language mod
 Visit the following resources to learn more:
 
 - [@official@OpenRouter](https://openrouter.ai/)
-- [@article@What is OpenRouter? A Guide with Practical Examples](https://www.codecademy.com/article/what-is-openrouter)
+- [@article@What is OpenRouter? - Codecademy](https://www.codecademy.com/article/what-is-openrouter)
 - [@video@What is Open Router ?](https://www.youtube.com/watch?v=pfT6l0yMsB0)

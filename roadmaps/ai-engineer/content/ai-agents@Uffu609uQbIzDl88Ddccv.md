@@ -6,4 +6,4 @@ Visit the following resources to learn more:
 
 - [@article@Building an AI Agent Tutorial - LangChain](https://python.langchain.com/docs/tutorials/agents/)
 - [@article@AI Agents and Their Types](https://www.digitalocean.com/resources/articles/types-of-ai-agents)
-- [@video@The Complete Guide to Building AI Agents for Beginners](https://youtu.be/MOyl58VF2ak?si=-QjRD_5y3iViprJX)
+- [@video@Building AI Agents for Beginners](https://youtu.be/MOyl58VF2ak?si=-QjRD_5y3iViprJX)

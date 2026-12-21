@@ -1,8 +1,8 @@
 # Text-to-Speech
 
-In the context of multimodal AI, text-to-speech (TTS) technology converts written text into natural-sounding spoken language, allowing AI systems to communicate verbally. When integrated with other modalities, such as visual or interactive elements, TTS can enhance user experiences in applications like virtual assistants, educational tools, and accessibility features. For example, a multimodal AI could read aloud text from an on-screen document while highlighting relevant sections, or narrate information about objects recognized in an image. By combining TTS with other forms of data processing, multimodal AI creates more engaging, accessible, and interactive systems for users.
+Text-to-speech (TTS) is a technology that converts written text into spoken audio. It uses trained models to produce natural-sounding voices. AI systems use it in virtual assistants, accessibility tools, and apps that read content aloud.
 
 Visit the following resources to learn more:
 
 - [@article@What is Text-to-Speech?](https://aws.amazon.com/polly/what-is-text-to-speech/)
-- [@article@From Text to Speech: A Deep Dive into TTS Technologies](https://medium.com/@zilliz_learn/from-text-to-speech-a-deep-dive-into-tts-technologies-18ea409f20e8)
+- [@article@From Text to Speech: A Deep Dive into TTS](https://medium.com/@zilliz_learn/from-text-to-speech-a-deep-dive-into-tts-technologies-18ea409f20e8)

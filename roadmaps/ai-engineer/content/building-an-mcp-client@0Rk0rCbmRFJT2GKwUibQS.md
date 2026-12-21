@@ -5,5 +5,5 @@ Building an MCP (Model Context Protocol) client involves creating software that 
 Visit the following resources to learn more:
 
 - [@official@Build an MCP client](https://modelcontextprotocol.io/docs/develop/build-client)
-- [@article@MCP Client - Step by Step Guide to Building from Scratch](https://composio.dev/blog/mcp-client-step-by-step-guide-to-building-from-scratch)
+- [@article@MCP Client - Step by Step Guide to Building](https://composio.dev/blog/mcp-client-step-by-step-guide-to-building-from-scratch)
 - [@video@Create an MCP Client in Python - FastAPI Tutorial](https://www.youtube.com/watch?v=mhdGVbJBswA)

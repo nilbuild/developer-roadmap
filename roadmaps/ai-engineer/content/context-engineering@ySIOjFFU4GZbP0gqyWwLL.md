@@ -7,4 +7,4 @@ Visit the following resources to learn more:
 - [@article@Effective context engineering for AI agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)
 - [@article@Context Engineering Guide](https://www.promptingguide.ai/guides/context-engineering-guide)
 - [@video@Context Engineering Clearly Explained](https://www.youtube.com/watch?v=jLuwLJBQkIs)
-- [@video@Context engineering explained: What every AI developer should know](https://www.youtube.com/watch?v=BBPQYtR7oUk)
+- [@video@Context engineering explained](https://www.youtube.com/watch?v=BBPQYtR7oUk)

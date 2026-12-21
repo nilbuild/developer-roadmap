@@ -4,5 +4,5 @@ Repetition penalties discourage LLMs from repeating words or phrases by reducing
 
 Visit the following resources to learn more:
 
-- [@article@Stop the LLM From Rambling: Using Penalties to Control Repetition](https://dev.to/superorange0707/stop-the-llm-from-rambling-using-penalties-to-control-repetition-5h8)
+- [@article@Using Penalties to Control Repetition](https://dev.to/superorange0707/stop-the-llm-from-rambling-using-penalties-to-control-repetition-5h8)
 - [@video@What are LLM Presence and Frequency Penalties?](https://www.youtube.com/watch?v=J66CRz6s734)

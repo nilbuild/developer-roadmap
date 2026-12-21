@@ -1,6 +1,6 @@
 # Embedding
 
-In Retrieval-Augmented Generation (RAG), embeddings are essential for linking information retrieval with natural language generation. Embeddings represent both the user query and documents as dense vectors in a shared space, enabling the system to retrieve relevant information based on similarity. This retrieved information is then fed into a generative model, such as GPT, to produce contextually informed and accurate responses. By using embeddings, RAG enhances the model's ability to generate content grounded in external knowledge, making it effective for tasks like question answering and summarization.
+An embedding is a list of numbers (a dense vector) that represents the meaning of data such as text or images. Similar items have vectors that are close together. Embeddings are used for semantic search, and in RAG they help find documents related to a user query.
 
 Visit the following resources to learn more:
 

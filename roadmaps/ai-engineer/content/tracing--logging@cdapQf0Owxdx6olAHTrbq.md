@@ -1,6 +1,6 @@
 # Tracing & Logging
 
-Tracing records the full lifecycle of a request through your AI system, from the initial user input through any intermediate LLM calls, tool uses, or retrieval steps, all the way to the final response. Logging captures individual events like errors, latency spikes, or unexpected outputs. Together, they let you reconstruct exactly what happened during any given interaction, which is essential for debugging agents and multi-step pipelines.
+Tracing records the path of a request through an AI system, including LLM calls, tool uses, and retrieval steps, until the final response. Logging stores single events such as errors, latency spikes, or unexpected outputs. Both are used to debug agents and multi-step pipelines.
 
 Visit the following resources to learn more:
 

@@ -6,5 +6,5 @@ Visit the following resources to learn more:
 
 - [@article@What is a Context Window in AI?](https://www.ibm.com/think/topics/context-window)
 - [@article@What Is an AI Context Window?](https://www.coursera.org/articles/context-window)
-- [@article@Cutting Through the Noise: Smarter Context Management for LLM-Powered Agents](https://blog.jetbrains.com/research/2025/12/efficient-context-management/)
+- [@article@Smarter Context Management for LLM-Powered Agents](https://blog.jetbrains.com/research/2025/12/efficient-context-management/)
 - [@video@What is a Context Window? Unlocking LLM Secrets](https://www.youtube.com/watch?v=-QVoIxEpFkM)

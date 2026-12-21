@@ -4,5 +4,5 @@ Context security covers the risks that come from feeding external or untrusted c
 
 Visit the following resources to learn more:
 
-- [@article@Context Engineering Is Security Engineering. RSA 2026 Made the Case.](https://zenity.io/blog/events/context-engineering-security-engineering)
-- [@article@When Data Becomes Instructions: AI Agents Need a Chain of Custody for Context](https://blog.checkpoint.com/ai-security/ai-agent-context-chain-of-custody/)
+- [@article@Context Engineering Is Security Engineering](https://zenity.io/blog/events/context-engineering-security-engineering)
+- [@article@When Data Becomes Instructions - Check Point](https://blog.checkpoint.com/ai-security/ai-agent-context-chain-of-custody/)

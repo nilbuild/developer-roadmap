@@ -1,6 +1,6 @@
 # Performing Similarity Search
 
-In a similarity search, the process begins by converting the user’s query (such as a piece of text or an image) into an embedding—a vector representation that captures the query’s semantic meaning. This embedding is generated using a pre-trained model, such as BERT for text or a neural network for images. Once the query is converted into a vector, it is compared to the embeddings stored in the vector database.
+Similarity search finds the items in a vector database that are closest in meaning to a query. The query, such as text or an image, is first converted into an embedding with a model. The system then compares this vector to the stored embeddings and returns the nearest matches.
 
 Visit the following resources to learn more:
 

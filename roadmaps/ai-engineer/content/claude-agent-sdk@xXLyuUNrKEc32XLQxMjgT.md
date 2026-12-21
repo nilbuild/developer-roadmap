@@ -6,5 +6,5 @@ Visit the following resources to learn more:
 
 - [@official@Agent SDK overview](https://code.claude.com/docs/en/agent-sdk/overview)
 - [@article@Getting Started with the Claude Agent SDK](https://www.kdnuggets.com/getting-started-with-the-claude-agent-sdk)
-- [@video@Building Custom AI Agents Just Got EASIER - Claude Agent SDK](https://www.youtube.com/watch?v=NsROagHaKxA)
-- [@video@Claude Agents SDK BEATS all Agent Framework! (Beginners Guide)](https://www.youtube.com/watch?v=i6N8oQQ0tUE)
+- [@video@Building Custom AI Agents - Claude Agent SDK](https://www.youtube.com/watch?v=NsROagHaKxA)
+- [@video@Claude Agents SDK Beginners Guide](https://www.youtube.com/watch?v=i6N8oQQ0tUE)

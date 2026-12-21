@@ -1,6 +1,6 @@
 # Transformers.js
 
-Transformers.js is a JavaScript library that enables transformer models, like those from Hugging Face, to run directly in the browser or Node.js, without needing cloud services. It supports tasks such as text generation, sentiment analysis, and translation within web apps or server-side scripts. Using WebAssembly (Wasm) and efficient JavaScript, Transformers.js offers powerful NLP capabilities with low latency, enhanced privacy, and offline functionality, making it ideal for real-time, interactive applications where local processing is essential for performance and security.
+Transformers.js is a JavaScript library that runs transformer models, such as those from Hugging Face, directly in the browser or Node.js. It uses WebAssembly and needs no cloud service. It supports tasks like text generation, sentiment analysis, and translation with low latency, local privacy, and offline use.
 
 Visit the following resources to learn more:
 

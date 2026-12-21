@@ -4,5 +4,5 @@ Evaluation metrics are the specific measurements used to score LLM outputs again
 
 Visit the following resources to learn more:
 
-- [@article@LLM evaluation metrics and methods, explained simply](https://www.evidentlyai.com/llm-guide/llm-evaluation-metrics)
-- [@article@A list of metrics for evaluating LLM-generated content](https://learn.microsoft.com/en-us/ai/playbook/technology-guidance/generative-ai/working-with-llms/evaluation/list-of-eval-metrics)
+- [@article@LLM evaluation metrics and methods, explained](https://www.evidentlyai.com/llm-guide/llm-evaluation-metrics)
+- [@article@Metrics for evaluating LLM-generated content](https://learn.microsoft.com/en-us/ai/playbook/technology-guidance/generative-ai/working-with-llms/evaluation/list-of-eval-metrics)

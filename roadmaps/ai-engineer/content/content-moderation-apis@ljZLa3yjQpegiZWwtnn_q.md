@@ -6,4 +6,4 @@ Visit the following resources to learn more:
 
 - [@official@Moderation API](https://developers.openai.com/api/docs/guides/moderation)
 - [@article@How to use the moderation API](https://developers.openai.com/cookbook/examples/how_to_use_moderation)
-- [@article@Content moderation: What it is, how it works, and the best APIs](https://www.assemblyai.com/blog/content-moderation-what-it-is-how-it-works-best-apis-2)
+- [@article@Content moderation: What it is and the best APIs](https://www.assemblyai.com/blog/content-moderation-what-it-is-how-it-works-best-apis-2)

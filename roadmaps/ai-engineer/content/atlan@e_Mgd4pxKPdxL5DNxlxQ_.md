@@ -5,4 +5,4 @@ Atlan is a data catalog and governance platform that helps organizations discove
 Visit the following resources to learn more:
 
 - [@official@Altan](https://atlan.com/)
-- [@video@What Does Atlan Do? The Context Layer for Enterprise AI](https://www.youtube.com/watch?v=GhtLIRsbUV8)
+- [@video@What Does Atlan Do?](https://www.youtube.com/watch?v=GhtLIRsbUV8)

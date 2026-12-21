@@ -5,4 +5,4 @@ Embedding models transform data, like text or images, into numerical representat
 Visit the following resources to learn more:
 
 - [@article@What are Embedding Models? An Overview](https://www.couchbase.com/blog/embedding-models/)
-- [@article@Best Open-Source Embedding Models Benchmarked and Ranked](https://supermemory.ai/blog/best-open-source-embedding-models-benchmarked-and-ranked/)
+- [@article@Best Open-Source Embedding Models Benchmarked](https://supermemory.ai/blog/best-open-source-embedding-models-benchmarked-and-ranked/)

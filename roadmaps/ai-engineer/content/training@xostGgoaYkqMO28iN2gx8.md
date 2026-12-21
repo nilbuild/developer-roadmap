@@ -5,5 +5,5 @@ Training refers to the process of teaching a machine learning model to recognize
 Visit the following resources to learn more:
 
 - [@article@What is Model Training?](https://oden.io/glossary/model-training/)
-- [@article@Machine learning model training: What it is and why it’s important](https://domino.ai/blog/what-is-machine-learning-model-training)
+- [@article@ML model training: What it is and why it matters](https://domino.ai/blog/what-is-machine-learning-model-training)
 - [@article@Training ML Models - Amazon](https://docs.aws.amazon.com/machine-learning/latest/dg/training-ml-models.html)
