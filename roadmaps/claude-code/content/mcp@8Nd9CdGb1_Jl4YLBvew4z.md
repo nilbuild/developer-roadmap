@@ -1,6 +1,6 @@
 # MCP
 
-The Model Context Protocol (MCP) is an open-source standard that enables a Claude Code to connect securely to a vast ecosystem of external tools, databases, and third-party services. By acting like a "universal connector" for AI, MCP allows you to extend the Claude Code's core capabilities beyond simple file editing, giving it the power to interact with APIs like GitHub to manage pull requests, query live databases such as PostgreSQL or Snowflake, and much more. A connected server can also offer events, such as a finished build, that Claude can subscribe to so it starts working when one arrives; this is in public beta, so subscribe only to servers you trust.
+The Model Context Protocol (MCP) is an open-source standard that enables a Claude Code to connect securely to a vast ecosystem of external tools, databases, and third-party services. By acting like a "universal connector" for AI, MCP allows you to extend the Claude Code's core capabilities beyond simple file editing, giving it the power to interact with APIs like GitHub to manage pull requests, query live databases such as PostgreSQL or Snowflake, and much more. A connected server can also offer events, such as a finished build, that Claude can subscribe to so it starts working when one arrives.
 
 Visit the following resources to learn more:
 
