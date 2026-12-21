@@ -4,6 +4,5 @@ Monocle is an optics library for Scala and Scala.js, strongly inspired by Haskel
 
 Visit the following resources to learn more:
 
-- [@article@Monocle | Lens](https://www.scala-exercises.org/monocle/lens)
 - [@article@Introduction to Optics in Scala Using Monocle](https://www.baeldung.com/scala/monocle-optics)
 - [@article@Optics: a hands-on introduction in Scala](https://jonaschapuis.com/2018/07/optics-a-hands-on-introduction-in-scala/)

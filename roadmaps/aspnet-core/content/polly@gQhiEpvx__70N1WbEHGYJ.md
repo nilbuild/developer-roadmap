@@ -5,4 +5,3 @@ Polly is a .NET resilience and transient-fault-handling library that allows deve
 Visit the following resources to learn more:
 
 - [@article@Using Polly for .NET Resilience](https://www.telerik.com/blogs/using-polly-for-net-resilience-and-transient-fault-handling-with-net-core)
-- [@article@Build Resilient Microservices Using Polly In ASP.NET](https://procodeguide.com/programming/polly-in-aspnet-core/)
