@@ -6,5 +6,6 @@ Visit the following resources to learn more:
 
 - [@article@Agent Identity Overview - Google Cloud](https://docs.cloud.google.com/iam/docs/agent-identity-overview)
 - [@article@Agent Identity Governance Framework - CSA](https://labs.cloudsecurityalliance.org/agentic/agentic-identity-governance-framework-v1/)
+- [@article@How to secure AI agent access to your Tailscale network](https://tailscale.com/blog/ai-agents-tailscale-identity-tags-policy)
 - [@video@Identity and Access Management for Agents](https://www.youtube.com/watch?v=DQX81oJfsTE)
 - [@video@Agent Identity as the Backbone for Secure AI](https://www.youtube.com/watch?v=7l-uAjO8hNE)
