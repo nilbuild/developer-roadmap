@@ -5,3 +5,6 @@ Nano Banana is the name for Gemini's native image generation. Through the Gemini
 Visit the following resources to learn more:
 
 - [@official@Nano Banana image generation - Gemini API](https://aistudio.google.com/docs/image-generation)
+- [@official@Nano Banana - Google DeepMind](https://deepmind.google/models/nano-banana/)
+- [@official@Nano Banana 3: AI image generator and photo editor - Gemini](https://gemini.google/overview/image-generation/)
+- [@video@How to Use Nano Banana 3](https://www.youtube.com/watch?v=RUnmuAvYsqM)
