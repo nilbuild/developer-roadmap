@@ -4,5 +4,5 @@ LlamaIndex, formerly known as GPT Index, is a tool designed to facilitate the in
 
 Visit the following resources to learn more:
 
-- [@official@Llama Index](https://docs.llamaindex.ai/en/stable/)
+- [@official@Llama Index](https://developers.llamaindex.ai/python/framework/)
 - [@video@Introduction to LlamaIndex with Python (2025)](https://www.youtube.com/watch?v=cCyYGYyCka4)

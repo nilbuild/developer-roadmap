@@ -4,5 +4,5 @@ The DALL-E API is a tool provided by OpenAI that allows developers to integrate 
 
 Visit the following resources to learn more:
 
-- [@official@OpenAI Image Generation](https://platform.openai.com/docs/guides/images)
+- [@official@OpenAI Image Generation](https://developers.openai.com/api/docs/guides/image-generation)
 - [@video@DALL E API - Introduction (Generative AI Pictures from OpenAI)](https://www.youtube.com/watch?v=Zr6vAWwjHN0)
