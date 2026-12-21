@@ -5,3 +5,4 @@ Similarity search finds the items in a vector database that are closest in meani
 Visit the following resources to learn more:
 
 - [@article@What is Similarity Search & How Does it work?](https://www.truefoundry.com/blog/similarity-search)
+- [@article@Understanding Embeddings and Vector Search](https://www.pinecone.io/learn/vector-embeddings/)

@@ -4,4 +4,6 @@ Constraining system prompts involves explicitly defining boundaries and limitati
 
 Visit the following resources to learn more:
 
+- [@official@Structured Outputs - Anthropic](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
 - [@article@Introduction: The Power of Clear Instructions](https://codesignal.com/learn/courses/prompting-foundations/lessons/defining-constraints-and-requirements-for-effective-prompts)
+- [@article@Generating Structured Outputs from LLMs - Towards Data Science](https://towardsdatascience.com/generating-structured-outputs-from-llms/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration)

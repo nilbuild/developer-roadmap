@@ -6,3 +6,5 @@ Visit the following resources to learn more:
 
 - [@article@What are Embedding Models? An Overview](https://www.couchbase.com/blog/embedding-models/)
 - [@article@Best Open-Source Embedding Models Benchmarked](https://supermemory.ai/blog/best-open-source-embedding-models-benchmarked-and-ranked/)
+- [@article@What are Embeddings in Machine Learning? - Cloudflare](https://www.cloudflare.com/en-gb/learning/ai/what-are-embeddings/)
+- [@article@What is Embedding? - IBM](https://www.ibm.com/topics/embedding)

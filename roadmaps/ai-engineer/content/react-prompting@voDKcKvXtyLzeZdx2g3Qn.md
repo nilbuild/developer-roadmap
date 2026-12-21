@@ -4,5 +4,7 @@ ReAct prompting is a technique that combines reasoning and action by guiding lan
 
 Visit the following resources to learn more:
 
+- [@official@ReAct: Synergizing Reasoning and Acting in Language Models](https://react-lm.github.io/)
 - [@article@ReAct Prompting](https://www.promptingguide.ai/techniques/react)
 - [@article@ReAct Prompting - width.ai](https://www.width.ai/post/react-prompting)
+- [@article@ReAct Systems: Enhancing LLMs with Reasoning and Action - LearnPrompting](https://learnprompting.org/docs/agents/react)

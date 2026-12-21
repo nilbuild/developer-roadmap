@@ -6,3 +6,5 @@ Visit the following resources to learn more:
 
 - [@official@A practical guide to building agents - OpenAI](https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf)
 - [@official@Create custom subagents - Claude](https://code.claude.com/docs/en/sub-agents)
+- [@video@Building an AI Agent From Scratch](https://www.youtube.com/watch?v=bTMPwUgLZf0)
+- [@video@Build AI Agents From Scratch with JavaScript](https://www.youtube.com/watch?v=mIIqpQvEkH8)

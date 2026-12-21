@@ -4,5 +4,5 @@ LangSmith is an observability and evaluation platform built by the LangChain tea
 
 Visit the following resources to learn more:
 
-- [@official@LagLangSmith docsnS](https://docs.langchain.com/langsmith/home)
+- [@official@LangSmith Docs](https://docs.langchain.com/langsmith/home)
 - [@video@Why Evals Matter | LangSmith Evaluations](https://www.youtube.com/watch?v=vygFgCNR7WA&list=PLfaIDFEXuae0um8Fj0V4dHG37fGFU8Q5S)

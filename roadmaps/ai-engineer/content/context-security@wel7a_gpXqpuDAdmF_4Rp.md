@@ -4,5 +4,6 @@ Context security covers the risks that come from feeding external or untrusted c
 
 Visit the following resources to learn more:
 
+- [@official@Securing Context Engineering](https://www.pillar.security/blog/securing-context-engineering)
 - [@article@Context Engineering Is Security Engineering](https://zenity.io/blog/events/context-engineering-security-engineering)
 - [@article@When Data Becomes Instructions - Check Point](https://blog.checkpoint.com/ai-security/ai-agent-context-chain-of-custody/)

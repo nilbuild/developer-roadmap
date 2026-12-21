@@ -5,4 +5,6 @@ LLM evaluations are structured tests that measure how well a model or AI system 
 Visit the following resources to learn more:
 
 - [@article@LLM evaluation: a beginner's guide](https://www.evidentlyai.com/llm-guide/llm-evaluation)
+- [@article@Define success criteria and build evaluations - Anthropic](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests)
+- [@article@Demystifying evals for AI agents - Anthropic](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents)
 - [@video@Welcome to the LLM evaluation course](https://www.youtube.com/watch?v=rHs0sP7b5fM&list=PL9omX6impEuMgDFCK_NleIB0sMzKs2boI)

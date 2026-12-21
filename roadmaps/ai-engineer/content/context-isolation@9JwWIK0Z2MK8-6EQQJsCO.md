@@ -6,3 +6,5 @@ Visit the following resources to learn more:
 
 - [@article@4 context engineering strategies for AI engineers](https://newsletter.owainlewis.com/p/4-context-engineering-strategies)
 - [@article@Context Engineering](https://www.langchain.com/blog/context-engineering-for-agents)
+- [@article@What Is Context Isolation?](https://tacnode.io/glossary/context-isolation)
+- [@video@Building Reliable AI Agents with Sub-Agent Context Isolation in Claude Code](https://www.youtube.com/watch?v=_uDsRFM8s2M)

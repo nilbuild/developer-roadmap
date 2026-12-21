@@ -6,3 +6,4 @@ Visit the following resources to learn more:
 
 - [@article@How to Implement Graph RAG Using Knowledge Graphs and Vector Databases](https://towardsdatascience.com/how-to-implement-graph-rag-using-knowledge-graphs-and-vector-databases-60bb69a22759)
 - [@article@RAG with Vector Databases - ObjectBox](https://objectbox.io/retrieval-augmented-generation-rag-with-vector-databases-expanding-ai-capabilities/)
+- [@video@What is a Vector Database?](https://www.youtube.com/watch?v=gl1r1XV0SLw&t=120s)

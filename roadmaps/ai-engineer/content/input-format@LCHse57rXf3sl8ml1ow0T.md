@@ -6,3 +6,5 @@ Visit the following resources to learn more:
 
 - [@article@Elements of a Prompt](https://www.promptingguide.ai/introduction/elements)
 - [@article@Does Prompt Formatting Impact LLM Performance?](https://arxiv.org/html/2411.10541v1)
+- [@article@Use XML tags to structure your prompts - Anthropic](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/use-xml-tags)
+- [@article@Delimiters and Separators in Prompts (Why They Matter)](https://prompt-architects.com/blog/397-delimiters-and-separators-in-prompts-why-they-matter)

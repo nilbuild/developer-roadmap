@@ -5,3 +5,5 @@ Production monitoring is the continuous observation of your AI system once it is
 Visit the following resources to learn more:
 
 - [@article@LLM Observability: Monitoring LLMs in Production](https://www.swept.ai/post/llm-observability-complete-guide)
+- [@article@What is LLM observability?](https://www.ibm.com/think/topics/llm-observability)
+- [@article@What Is AI Observability? A Guide for Developers](https://roadmap.sh/ai-engineer/ai-observability)

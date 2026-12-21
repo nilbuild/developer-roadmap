@@ -4,5 +4,7 @@ ReAct (Reason and Act) prompting enables LLMs to solve complex tasks by combinin
 
 Visit the following resources to learn more:
 
+- [@official@ReAct: Synergizing Reasoning and Acting in Language Models](https://react-lm.github.io/)
 - [@article@ReAct Prompting](https://www.promptingguide.ai/techniques/react)
+- [@article@ReAct Systems: Enhancing LLMs with Reasoning and Action - LearnPrompting](https://learnprompting.org/docs/agents/react)
 - [@video@4 Methods of Prompt Engineering](https://youtu.be/vD0E3EUb8-8?si=Y6MCLPzjmhMB4jSu&t=203)
