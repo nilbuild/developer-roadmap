@@ -5,5 +5,5 @@ The Google Gemini API provides developers with programmatic access to Google's G
 Visit the following resources to learn more:
 
 - [@official@Gemini API](https://aistudio.google.com/docs)
-- [@article@Everything you need to know about the Gemini API as a developer in less than 5 minutes](https://medium.com/around-the-prompt/everything-you-need-to-know-about-the-gemini-api-as-a-developer-in-less-than-5-minutes-5e75343ccff9)
+- [@article@The Gemini API as a developer in under 5 minutes](https://medium.com/around-the-prompt/everything-you-need-to-know-about-the-gemini-api-as-a-developer-in-less-than-5-minutes-5e75343ccff9)
 - [@video@Introduction to Gemini APIs and AI Studio](https://www.youtube.com/watch?v=4oyqd7CB09c)

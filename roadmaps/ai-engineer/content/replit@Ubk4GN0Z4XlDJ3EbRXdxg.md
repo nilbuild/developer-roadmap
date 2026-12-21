@@ -5,5 +5,5 @@ Replit is an online integrated development environment (IDE) that allows users t
 Visit the following resources to learn more:
 
 - [@official@Replit](https://replit.com/)
-- [@article@What is Replit? An honest look at the AI app builder in 2025](https://www.eesel.ai/blog/replit)
+- [@article@What is Replit? A look at the AI app builder](https://www.eesel.ai/blog/replit)
 - [@video@Getting Started with Replit](https://www.youtube.com/watch?v=St95nPOwsa8&list=PLto9KpJAqHMTzEMDAFT4r5LlI4NByngyT)

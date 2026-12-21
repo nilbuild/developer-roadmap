@@ -5,4 +5,4 @@ Adversarial testing involves intentionally exposing machine learning models to d
 Visit the following resources to learn more:
 
 - [@article@Adversarial Testing for Generative AI](https://developers.google.com/machine-learning/resources/adv-testing)
-- [@article@Adversarial Testing: Definition, Examples and Resources](https://www.leapwork.com/blog/adversarial-testing)
+- [@article@Adversarial Testing](https://www.leapwork.com/blog/adversarial-testing)

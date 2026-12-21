@@ -4,5 +4,5 @@ Deterministic evals use fixed, rule-based checks to score model outputs. Example
 
 Visit the following resources to learn more:
 
-- [@article@How I Built Deterministic LLM Evaluation Metrics for DeepEval](https://www.confident-ai.com/blog/how-i-built-deterministic-llm-evaluation-metrics-for-deepeval)
+- [@article@Deterministic LLM Evaluation Metrics for DeepEval](https://www.confident-ai.com/blog/how-i-built-deterministic-llm-evaluation-metrics-for-deepeval)
 - [@article@Demystifying evals for AI agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents)

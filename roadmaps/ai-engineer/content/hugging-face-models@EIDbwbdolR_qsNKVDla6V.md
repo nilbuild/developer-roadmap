@@ -5,4 +5,4 @@ Hugging Face models are a collection of pre-trained machine learning models avai
 Visit the following resources to learn more:
 
 - [@official@Hugging Face Models](https://huggingface.co/models)
-- [@video@How to Use Pretrained Models from Hugging Face in a Few Lines of Code](https://www.youtube.com/watch?v=ntz160EnWIc)
+- [@video@Use Pretrained Models from Hugging Face in Code](https://www.youtube.com/watch?v=ntz160EnWIc)

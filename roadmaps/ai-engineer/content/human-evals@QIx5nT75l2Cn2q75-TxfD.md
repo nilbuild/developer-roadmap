@@ -4,5 +4,5 @@ Human evals involve people directly reviewing and scoring model outputs against 
 
 Visit the following resources to learn more:
 
-- [@article@LLM-as-a-judge vs. human evaluation: Why together is better](https://www.superannotate.com/blog/llm-as-a-judge-vs-human-evaluation)
+- [@article@LLM-as-a-judge vs. human evaluation](https://www.superannotate.com/blog/llm-as-a-judge-vs-human-evaluation)
 - [@article@How to run human-in-the-loop evals for LLM apps](https://www.braintrust.dev/articles/human-in-the-loop-evals-for-llm-apps)

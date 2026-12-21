@@ -4,4 +4,4 @@ System prompting involves crafting instructions that define the AI model's role,
 
 Visit the following resources to learn more:
 
-- [@article@Beyond Basics: Contextual & Role Prompting That Actually Works](https://medium.com/@the_manoj_desai/beyond-basics-contextual-role-prompting-that-actually-works-bd75a0c5086b)
+- [@article@Contextual & Role Prompting That Actually Works](https://medium.com/@the_manoj_desai/beyond-basics-contextual-role-prompting-that-actually-works-bd75a0c5086b)

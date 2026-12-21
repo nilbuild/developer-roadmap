@@ -4,5 +4,5 @@ Cost and latency monitoring tracks token usage, the resulting financial cost, an
 
 Visit the following resources to learn more:
 
-- [@article@The LLM Inference Trilemma: Throughput, Latency, Cost](https://www.digitalocean.com/blog/llm-inference-tradeoffs)
-- [@article@LLM Cost Optimization: 5 Levers That Cut API Spend 70-85%](https://www.morphllm.com/llm-cost-optimization)
+- [@article@The LLM Inference Trilemma - DigitalOcean](https://www.digitalocean.com/blog/llm-inference-tradeoffs)
+- [@article@LLM Cost Optimization: 5 Levers to Cut API Spend](https://www.morphllm.com/llm-cost-optimization)

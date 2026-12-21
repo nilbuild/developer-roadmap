@@ -5,4 +5,4 @@ Prompt caching is a technique that stores the results of previous LLM prompts, a
 Visit the following resources to learn more:
 
 - [@article@What is Prompt Caching?](https://www.ibm.com/think/topics/prompt-caching)
-- [@video@What is Prompt Caching? Optimize LLM Latency with AI Transformers](https://www.youtube.com/watch?v=u57EnkQaUTY)
+- [@video@What is Prompt Caching? Optimize LLM Latency](https://www.youtube.com/watch?v=u57EnkQaUTY)

@@ -4,7 +4,7 @@ Long-context processing deals with feeding an AI model large amounts of text, su
 
 Visit the following resources to learn more:
 
-- [@article@Beyond the Window: The Complete Guide to Long Context Language Models (And Why They’re Changing AI)](https://towardsdev.com/beyond-the-window-the-complete-guide-to-long-context-language-models-and-why-theyre-changing-ai-ee28f6c2b428)
-- [@article@The Prompt: What is long context — and why does it matter for your AI?](https://cloud.google.com/transform/the-prompt-what-are-long-context-windows-and-why-do-they-matter)
+- [@article@Beyond the Window: Long Context Language Models](https://towardsdev.com/beyond-the-window-the-complete-guide-to-long-context-language-models-and-why-theyre-changing-ai-ee28f6c2b428)
+- [@article@What is long context and why does it matter?](https://cloud.google.com/transform/the-prompt-what-are-long-context-windows-and-why-do-they-matter)
 - [@article@Long-Context LLM Infrastructure: Building Systems for Million-Token Windows](https://introl.com/blog/long-context-llm-infrastructure-million-token-windows-guide)
 - [@video@Deep Dive into Long Context](https://www.youtube.com/watch?v=NHMJ9mqKeMQ)

@@ -5,4 +5,4 @@ Cohere offers powerful text embeddings, which are numerical representations of t
 Visit the following resources to learn more:
 
 - [@official@Introduction to Embeddings at Cohere](https://docs.cohere.com/docs/embeddings)
-- [@official@What are embedding models? Benefits and best practices](https://cohere.com/blog/embedding-models)
+- [@official@What are embedding models? - Cohere](https://cohere.com/blog/embedding-models)

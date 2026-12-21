@@ -6,4 +6,4 @@ Visit the following resources to learn more:
 
 - [@article@Understanding LangChain's RecursiveCharacterTextSplitter](https://dev.to/eteimz/understanding-langchains-recursivecharactertextsplitter-2846)
 - [@article@Chunking Strategies for LLM Applications](https://www.pinecone.io/learn/chunking-strategies/)
-- [@article@A Guide to Chunking Strategies for Retrieval Augmented Generation](https://zilliz.com/learn/guide-to-chunking-strategies-for-rag)
+- [@article@A Guide to Chunking Strategies for RAG - Zilliz](https://zilliz.com/learn/guide-to-chunking-strategies-for-rag)

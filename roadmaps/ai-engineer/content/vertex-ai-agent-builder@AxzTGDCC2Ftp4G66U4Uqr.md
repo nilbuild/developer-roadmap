@@ -5,5 +5,5 @@ Vertex AI is Google Cloud's fully-managed, unified development platform for buil
 Visit the following resources to learn more:
 
 - [@official@Vertex AI](https://cloud.google.com/generative-ai-studio?hl=en)
-- [@article@Vertex AI Tutorial: A Comprehensive Guide For Beginners](https://www.datacamp.com/tutorial/vertex-ai-tutorial)
+- [@article@Vertex AI Tutorial for Beginners - DataCamp](https://www.datacamp.com/tutorial/vertex-ai-tutorial)
 - [@video@Introduction to Vertex AI Studio](https://www.youtube.com/watch?v=KWarqNq195M)

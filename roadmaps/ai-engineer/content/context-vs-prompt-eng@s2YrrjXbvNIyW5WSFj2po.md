@@ -6,4 +6,4 @@ Visit the following resources to learn more:
 
 - [@article@Building a context warehouse](https://www.getmodus.com/blog/?utm_source=roadmapsh&utm_medium=referral&utm_campaign=ai-engineer-roadmap&utm_content=context-vs-prompt)
 - [@article@Context Engineering vs. Prompt Engineering](https://datahub.com/blog/context-engineering-vs-prompt-engineering/)
-- [@video@Context Engineering vs. Prompt Engineering: Smarter AI with RAG & Agents](https://www.youtube.com/watch?v=vD0E3EUb8-8)
+- [@video@Context Engineering vs. Prompt Engineering](https://www.youtube.com/watch?v=vD0E3EUb8-8)

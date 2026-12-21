@@ -4,7 +4,7 @@ Claude Code refers to the code-generation capabilities of Anthropic's Claude AI 
 
 Visit the following resources to learn more:
 
-- [@roadmap@Visit the Dedicated Claude Code Roadmap](https://roadmap.sh/claude-code)
-- [@course@Claude Code in Action](https://anthropic.skilljar.com/claude-code-in-action)
 - [@article@Claude Cowork vs. Code vs. Chat: When to use each](https://roadmap.sh/claude-code/vs-cowork-vs-chat)
-- [@article@Vibe coding tutorial: Build your first app with Claude Code](https://roadmap.sh/vibe-coding/tutorial)
+- [@article@Vibe coding tutorial](https://roadmap.sh/vibe-coding/tutorial)
+- [@course@Claude Code in Action](https://anthropic.skilljar.com/claude-code-in-action)
+- [@roadmap@Visit the Dedicated Claude Code Roadmap](https://roadmap.sh/claude-code)

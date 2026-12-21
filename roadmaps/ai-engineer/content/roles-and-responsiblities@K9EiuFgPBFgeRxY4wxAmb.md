@@ -4,5 +4,4 @@ AI Engineers are responsible for designing, developing, and deploying AI systems
 
 Visit the following resources to learn more:
 
-- [@article@AI Engineer Job Description](https://resources.workable.com/ai-engineer-job-description)
-- [@article@How To Become an AI Engineer (Plus Job Duties and Skills)](https://www.indeed.com/career-advice/finding-a-job/ai-engineer)
+- [@article@How To Become an AI Engineer - Indeed](https://www.indeed.com/career-advice/finding-a-job/ai-engineer)

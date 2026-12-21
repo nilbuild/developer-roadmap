@@ -4,4 +4,4 @@ Robust prompt engineering involves carefully crafting inputs to guide AI models 
 
 Visit the following resources to learn more:
 
-- [@article@Effective Prompt Engineering: A Comprehensive Guide](https://medium.com/@nmurugs/effective-prompt-engineering-a-comprehensive-guide-803160c571ed)
+- [@article@Effective Prompt Engineering - Medium](https://medium.com/@nmurugs/effective-prompt-engineering-a-comprehensive-guide-803160c571ed)

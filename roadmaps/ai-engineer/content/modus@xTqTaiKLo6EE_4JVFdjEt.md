@@ -1,6 +1,6 @@
 # modus
 
-modus is a Context Warehouse, an infrastructure layer that sits between a company's internal data stack and its AI agents. Instead of asking teams to hand-model semantics, it mines context from how the organization already uses its data (query logs, dbt models, dashboards, pipelines, code, docs) and keeps that understanding current as the business changes. At query time it composes only the context relevant to the task, so agents work on signal instead of noise. It runs independently of any specific data warehouse, model, or app platform, and serves context to existing agents over MCP. The typical use is internal, giving any team in the company reliable AI answers about its own business data.
+modus is a Context Warehouse, an infrastructure layer between a company's internal data stack and its AI agents. It mines context from existing data usage, such as query logs, dbt models and dashboards, and keeps it current. It serves only the relevant context to agents over MCP, so teams get reliable answers about their own data.
 
 Visit the following resources to learn more:
 

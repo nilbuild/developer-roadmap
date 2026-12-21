@@ -5,5 +5,5 @@ Function calling allows Large Language Models (LLMs) to interact with external t
 Visit the following resources to learn more:
 
 - [@article@A Comprehensive Guide to Function Calling in LLMs](https://thenewstack.io/a-comprehensive-guide-to-function-calling-in-llms/)
-- [@article@Function Calling with LLMs | Prompt Engineering Guide](https://www.promptingguide.ai/applications/function_calling)
+- [@article@Function Calling with LLMs](https://www.promptingguide.ai/applications/function_calling)
 - [@video@LLM Function Calling - AI Tools Deep Dive](https://www.youtube.com/watch?v=gMeTK6zzaO4)

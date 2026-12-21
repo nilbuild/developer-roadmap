@@ -4,6 +4,6 @@ AI Engineering is the process of designing and implementing AI systems using pre
 
 Visit the following resources to learn more:
 
-- [@book@AI Engineering by Chip Huyen](https://www.oreilly.com/library/view/ai-engineering/9781098166298/)
 - [@article@What Is an AI Engineer? (And How to Become One)](https://www.coursera.org/articles/ai-engineer)
-- [@video@AI Engineering Full Course - Build and Deploy a Real AI App](https://www.youtube.com/watch?v=XzjSx7u9mGw)
+- [@video@AI Engineering Full Course](https://www.youtube.com/watch?v=XzjSx7u9mGw)
+- [@book@AI Engineering by Chip Huyen](https://www.oreilly.com/library/view/ai-engineering/9781098166298/)

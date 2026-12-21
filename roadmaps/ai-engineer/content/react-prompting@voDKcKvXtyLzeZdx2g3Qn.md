@@ -5,4 +5,4 @@ ReAct prompting is a technique that combines reasoning and action by guiding lan
 Visit the following resources to learn more:
 
 - [@article@ReAct Prompting](https://www.promptingguide.ai/techniques/react)
-- [@article@ReAct Prompting: How We Prompt for High-Quality Results from LLMs](https://www.width.ai/post/react-prompting)
+- [@article@ReAct Prompting - width.ai](https://www.width.ai/post/react-prompting)

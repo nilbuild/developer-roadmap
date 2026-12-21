@@ -4,5 +4,5 @@ System prompting sets the overall context, purpose, and operational guidelines f
 
 Visit the following resources to learn more:
 
-- [@article@User prompts vs. system prompts: What’s the difference?](https://www.regie.ai/blog/user-prompts-vs-system-prompts)
+- [@article@User prompts vs. system prompts - Regie.ai](https://www.regie.ai/blog/user-prompts-vs-system-prompts)
 - [@video@System Prompt Fundamentals](https://www.youtube.com/watch?v=RMR0Y8esSmE)
