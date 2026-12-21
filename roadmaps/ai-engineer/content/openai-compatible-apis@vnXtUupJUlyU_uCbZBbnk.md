@@ -4,4 +4,4 @@ OpenAI-compatible APIs are interfaces that mimic the structure and functionality
 
 Visit the following resources to learn more:
 
-- [@article@OpenAI compatibility - Gemini](https://ai.google.dev/gemini-api/docs/openai)
+- [@article@OpenAI compatibility - Gemini](https://aistudio.google.com/docs/openai)

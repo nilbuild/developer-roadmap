@@ -4,4 +4,4 @@ Multimodal AI enhances image understanding by integrating visual data with other
 
 Visit the following resources to learn more:
 
-- [@article@Low or High Fidelity Image Understanding - OpenAI](https://platform.openai.com/docs/guides/images)
+- [@article@Low or High Fidelity Image Understanding - OpenAI](https://developers.openai.com/api/docs/guides/images-vision)

@@ -4,5 +4,5 @@ The OpenAI Embeddings API provides a straightforward way to transform text into 
 
 Visit the following resources to learn more:
 
-- [@official@OpenAI Embeddings API](https://platform.openai.com/docs/api-reference/embeddings/create)
+- [@official@OpenAI Embeddings API](https://developers.openai.com/api/reference/resources/embeddings/methods/create)
 - [@video@Master OpenAI Embedding API](https://www.youtube.com/watch?v=9oCS-VQupoc)

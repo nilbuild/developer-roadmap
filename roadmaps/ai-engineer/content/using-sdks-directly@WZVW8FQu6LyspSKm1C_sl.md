@@ -5,5 +5,5 @@ While tools like Langchain and LlamaIndex make it easy to implement RAG, you don
 Visit the following resources to learn more:
 
 - [@official@Langchain Text Splitter Package](https://www.npmjs.com/package/@langchain/textsplitters)
-- [@official@OpenAI Embedding API](https://platform.openai.com/docs/guides/embeddings)
+- [@official@OpenAI Embedding API](https://developers.openai.com/api/docs/guides/embeddings)
 - [@official@Supabase AI & Vector Documentation](https://supabase.com/docs/guides/ai)

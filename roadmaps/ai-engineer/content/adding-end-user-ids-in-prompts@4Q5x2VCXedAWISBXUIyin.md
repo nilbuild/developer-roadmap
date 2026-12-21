@@ -1,3 +1,7 @@
 # Adding end-user IDs in prompts
 
-Sending end-user IDs in your requests can be a useful tool to help OpenAI monitor and detect abuse. This allows OpenAI to provide your team with more actionable feedback in the event that we detect any policy violations in your application.
+Sending a stable end-user ID with your requests, which OpenAI calls a safety identifier and passes in the `safety_identifier` parameter, helps OpenAI detect abuse. If a request is flagged, the identifier lets your team trace it to a single user, and OpenAI can limit action to that user instead of your whole application.
+
+Visit the following resources to learn more:
+
+- [@official@Safety best practices - OpenAI](https://developers.openai.com/api/docs/guides/safety-best-practices)

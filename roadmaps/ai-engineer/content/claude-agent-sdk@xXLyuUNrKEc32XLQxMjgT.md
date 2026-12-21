@@ -4,7 +4,7 @@ The Claude Agent SDK provides tools and libraries to build autonomous AI agents 
 
 Visit the following resources to learn more:
 
-- [@official@Agent SDK overview](https://platform.claude.com/docs/en/agent-sdk/overview)
+- [@official@Agent SDK overview](https://code.claude.com/docs/en/agent-sdk/overview)
 - [@article@Getting Started with the Claude Agent SDK](https://www.kdnuggets.com/getting-started-with-the-claude-agent-sdk)
 - [@video@Building Custom AI Agents Just Got EASIER - Claude Agent SDK](https://www.youtube.com/watch?v=NsROagHaKxA)
 - [@video@Claude Agents SDK BEATS all Agent Framework! (Beginners Guide)](https://www.youtube.com/watch?v=i6N8oQQ0tUE)
