@@ -6,5 +6,5 @@ Visit the following resources to learn more:
 
 - [@roadmap@Visit the Dedicated Rust Roadmap](https://roadmap.sh/rust)
 - [@official@Rust by Example](https://doc.rust-lang.org/stable/rust-by-example/index.html)
-- [@opensource@Rust Book](https://edu.anarcho-copy.org/Programming%20Languages/Rust/rust-programming-language-steve-klabnik.pdf)
+- [@official@The Rust Programming Language](https://doc.rust-lang.org/book/)
 - [@video@Rust Crash Course Tutorial for Beginners](https://www.youtube.com/playlist?list=PLPoSdR46FgI412aItyJhj2bF66cudB6Qs)
