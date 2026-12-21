@@ -5,4 +5,4 @@ Brainstorming is a group activity where participants generate as many ideas as p
 Visit the following resources to learn more:
 
 - [@article@The 6 Key Components of an Effective Product Brainstorming Session](https://www.disher.com/blog/brainstorming-session-components/)
-- [@article@How I Run Brainstorming Sessions (UX Framework)](https://www.youtube.com/watch?v=9mOIgNml-eg&t=211s)
+- [@video@How I Run Brainstorming Sessions (UX Framework)](https://www.youtube.com/watch?v=9mOIgNml-eg&t=211s)

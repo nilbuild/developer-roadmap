@@ -5,4 +5,4 @@ Actor-Critic methods in reinforcement learning are a type of algorithm that comb
 Visit the following resources to learn more:
 
 - [@article@Actor-critic algorithm](https://en.wikipedia.org/wiki/Actor-critic_algorithm)
-- [@article@Everything You Need To Master Actor Critic Methods | Tensorflow 2 Tutorial](https://www.youtube.com/watch?v=LawaN3BdI00)
+- [@video@Everything You Need To Master Actor Critic Methods | Tensorflow 2 Tutorial](https://www.youtube.com/watch?v=LawaN3BdI00)

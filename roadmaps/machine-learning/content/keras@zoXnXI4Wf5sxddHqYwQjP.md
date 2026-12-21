@@ -7,4 +7,4 @@ Visit the following resources to learn more:
 - [@course@Getting Familiar with Keras](https://towardsdatascience.com/getting-familiar-with-keras-dd17a110652d/)
 - [@official@Keras](https://keras.io/)
 - [@opensource@Keras](https://github.com/keras-team/keras)
-- [@article@Keras Crash Course | Deep Learning, Image Modelling, RNNs and More](https://www.youtube.com/watch?v=a8op1jBG7oM)
+- [@video@Keras Crash Course | Deep Learning, Image Modelling, RNNs and More](https://www.youtube.com/watch?v=a8op1jBG7oM)

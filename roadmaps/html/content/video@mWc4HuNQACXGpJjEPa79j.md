@@ -5,4 +5,4 @@ The `<video>` element in HTML is used to embed video content directly into a web
 Visit the following resources to learn more:
 
 - [@course@HTML & CSS - How to Embed a YouTube Video in Your Website](https://www.youtube.com/watch?v=ly36kn0ug4k)
-- [@article@Learn HTML video in 4 minutes!](https://www.youtube.com/watch?v=BAx2GaMW2qA)
+- [@video@Learn HTML video in 4 minutes!](https://www.youtube.com/watch?v=BAx2GaMW2qA)

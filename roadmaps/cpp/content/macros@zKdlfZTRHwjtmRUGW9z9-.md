@@ -4,5 +4,5 @@ Macros in C++ are preprocessing directives that instruct the preprocessor to per
 
 Visit the following resources to learn more:
 
-- [@article@Macros in C++](https://www.youtube.com/watch?v=j3mYki1SrKE)
+- [@video@Macros in C++](https://www.youtube.com/watch?v=j3mYki1SrKE)
 - [@video@C++ Macros](https://www.codecademy.com/resources/docs/cpp/macros)

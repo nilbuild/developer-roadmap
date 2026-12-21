@@ -6,4 +6,4 @@ Visit the following resources to learn more:
 
 - [@article@Output Validation](https://prefactor.tech/glossary/output-validation)
 - [@article@LLM output validation: 5 patterns that actually work in production](https://dev.to/ayinedjimi-consultants/llm-output-validation-5-patterns-that-actually-work-in-production-1edi)
-- [@article@LLM Ops Architecture: Implementing Output Validation and Structured AI Responses](https://www.youtube.com/watch?v=smzw0JCWxlE)
+- [@video@LLM Ops Architecture: Implementing Output Validation and Structured AI Responses](https://www.youtube.com/watch?v=smzw0JCWxlE)

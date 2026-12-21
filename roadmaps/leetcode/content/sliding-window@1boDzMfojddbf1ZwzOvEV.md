@@ -5,4 +5,4 @@ The sliding window pattern is used when you need to find an optimal subarray or 
 Visit the following resources to learn more:
 
 - [@article@Sliding Window Technique: A Comprehensive Guide](https://leetcode.com/discuss/post/3722472/sliding-window-technique-a-comprehensive-ix2k/)
-- [@article@Sliding Window in 7 minutes | LeetCode Pattern](https://www.youtube.com/watch?v=y2d0VHdvfdc)
+- [@video@Sliding Window in 7 minutes | LeetCode Pattern](https://www.youtube.com/watch?v=y2d0VHdvfdc)

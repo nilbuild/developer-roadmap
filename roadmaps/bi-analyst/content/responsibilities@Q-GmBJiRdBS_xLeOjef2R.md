@@ -12,4 +12,4 @@ Here are 5 main responsibilities of a BI Analyst:
 
 Visit the following resources to learn more:
 
-- [@article@So What Do You Actually Do As A BI Analyst?](https://www.youtube.com/watch?v=TaRuzC8RSZU)
+- [@video@So What Do You Actually Do As A BI Analyst?](https://www.youtube.com/watch?v=TaRuzC8RSZU)

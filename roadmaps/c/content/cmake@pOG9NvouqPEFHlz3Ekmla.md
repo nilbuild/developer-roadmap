@@ -5,4 +5,4 @@ CMake is a cross-platform build system generator that reads a project descriptio
 Visit the following resources to learn more:
 
 - [@official@CMake Tutorial](https://cmake.org/cmake/help/latest/guide/tutorial/index.html)
-- [@article@CMake Tutorial for Absolute Beginners](https://www.youtube.com/watch?v=NGPo7mz1oa4)
+- [@video@CMake Tutorial for Absolute Beginners](https://www.youtube.com/watch?v=NGPo7mz1oa4)

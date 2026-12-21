@@ -6,4 +6,4 @@ Visit the following resources to learn more:
 
 - [@official@Google's Gemini Docs](https://workspace.google.com/solutions/ai/)
 - [@article@What is Google Gemini?](https://zapier.com/blog/google-gemini/)
-- [@article@How To Master Google Gemini in 2026 (Free Course)](https://www.youtube.com/watch?v=-_FizlRlfYs)
+- [@video@How To Master Google Gemini in 2026 (Free Course)](https://www.youtube.com/watch?v=-_FizlRlfYs)

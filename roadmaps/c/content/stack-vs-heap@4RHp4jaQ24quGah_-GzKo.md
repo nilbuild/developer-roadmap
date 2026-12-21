@@ -5,5 +5,5 @@ The stack is a region of memory that automatically manages local variables and f
 Visit the following resources to learn more:
 
 - [@article@Stack and Heap](https://medium.com/@beingnile/stack-and-heap-25ada76c1b61)
-- [@article@What are Stack and Heap Memory?](https://www.youtube.com/watch?v=ep2xOW52mDY)
+- [@video@What are Stack and Heap Memory?](https://www.youtube.com/watch?v=ep2xOW52mDY)
 - [@video@How to Implement a Stack in C With Code Examples](https://www.digitalocean.com/community/tutorials/stack-in-c)

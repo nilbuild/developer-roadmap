@@ -4,4 +4,4 @@ In Kotlin, you can create new files using the `File` class from the `java.io` pa
 
 Visit the following resources to learn more:
 
-- [@article@Working With Files In Kotlin - IO Essentials](https://www.youtube.com/watch?v=MSeI7XVzrvo)
+- [@video@Working With Files In Kotlin - IO Essentials](https://www.youtube.com/watch?v=MSeI7XVzrvo)

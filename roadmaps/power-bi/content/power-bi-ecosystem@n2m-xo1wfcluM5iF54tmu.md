@@ -5,4 +5,4 @@ The Power BI ecosystem is made up of three main components: Desktop for building
 Visit the following resources to learn more:
 
 - [@official@What is Power BI?](https://learn.microsoft.com/en-us/power-bi/fundamentals/power-bi-overview)
-- [@article@Introduction to Power BI ecosystem](https://www.youtube.com/watch?v=onL5sgfL24k)
+- [@video@Introduction to Power BI ecosystem](https://www.youtube.com/watch?v=onL5sgfL24k)

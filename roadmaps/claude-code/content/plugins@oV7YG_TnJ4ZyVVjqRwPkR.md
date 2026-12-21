@@ -7,5 +7,5 @@ Visit the following resources to learn more:
 - [@official@Discover and install prebuilt plugins through marketplaces - Claude Code Docs](https://code.claude.com/docs/en/discover-plugins)
 - [@official@Plugins](https://claude.com/plugins)
 - [@opensource@plugins](https://github.com/anthropics/claude-code/tree/main/plugins)
-- [@article@Claude Code Now Has SUPERPOWERS! (plugin)](https://www.youtube.com/watch?v=vfVQP2AbUHo)
-- [@article@Claude Code Plugins Just Changed My Workflow Forever](https://www.youtube.com/watch?v=-KusSduAP1A)
+- [@video@Claude Code Plugins Just Changed My Workflow Forever](https://www.youtube.com/watch?v=-KusSduAP1A)
+- [@video@Claude Code Now Has SUPERPOWERS! (plugin)](https://www.youtube.com/watch?v=vfVQP2AbUHo)

@@ -4,5 +4,5 @@ Type conversion is deliberately changing a value from one type to another, such 
 
 Visit the following resources to learn more:
 
-- [@article@Data Type Conversion in R](https://www.youtube.com/watch?v=_rPde-SPDVE)
 - [@article@Data Types in R Programming and Data type conversion](https://medium.com/swlh/data-types-in-r-programming-and-data-type-conversion-1bb613213708)
+- [@video@Data Type Conversion in R](https://www.youtube.com/watch?v=_rPde-SPDVE)

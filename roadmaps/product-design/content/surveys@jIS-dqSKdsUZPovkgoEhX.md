@@ -6,4 +6,4 @@ Visit the following resources to learn more:
 
 - [@article@How to use product development surveys for customer satisfaction](https://www.surveymonkey.com/learn/product-development/)
 - [@article@How to Run Surveys at Every Stage of the Design Cycle](https://www.nngroup.com/articles/surveys-design-cycle/)
-- [@article@Designing a Survey](https://www.youtube.com/watch?v=mdVWbuffdNY)
+- [@video@Designing a Survey](https://www.youtube.com/watch?v=mdVWbuffdNY)

@@ -5,4 +5,4 @@ Setting up Bash involves configuring your shell environment to suit your prefere
 Visit the following resources to learn more:
 
 - [@article@Setting up the Bash Environment](https://letsdefend.io/blog/how-to-install-bash-on-windows)
-- [@article@How to configure or customize Bash: My first steps for my setup](https://www.youtube.com/watch?v=wy1q5egFW6I)
+- [@video@How to configure or customize Bash: My first steps for my setup](https://www.youtube.com/watch?v=wy1q5egFW6I)
