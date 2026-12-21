@@ -4,5 +4,5 @@ Sourcing a shell script executes the commands within the script in the _current_
 
 Visit the following resources to learn more:
 
-- [@article@https://dillionmegida.com/p/sourcing-vs-executing-script-directly/](https://dillionmegida.com/p/sourcing-vs-executing-script-directly/)
+- [@article@Sourcing vs Executing a Script Directly](https://dillionmegida.com/p/sourcing-vs-executing-script-directly/)
 - [@video@Source Shell Script vs Executing Shell Script - The Real Difference](https://www.youtube.com/watch?v=ZIqRmp-XBRY)

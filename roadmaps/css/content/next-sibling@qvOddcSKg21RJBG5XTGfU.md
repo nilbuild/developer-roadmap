@@ -5,4 +5,4 @@ The next-sibling combinator in CSS (represented by the `+` symbol) selects an el
 Visit the following resources to learn more:
 
 - [@article@Next-sibling combinator](https://developer.mozilla.org/en-US/docs/Web/CSS/Next-sibling_combinator)
-- [@article@https://css-tricks.com/child-and-sibling-selectors/](https://css-tricks.com/child-and-sibling-selectors/)
+- [@article@Child and Sibling Selectors - CSS-Tricks](https://css-tricks.com/child-and-sibling-selectors/)

@@ -4,4 +4,4 @@ Interactive plots let viewers hover over points for details, zoom into a region,
 
 Visit the following resources to learn more:
 
-- [@article@https://medium.com/codetodeploy/data-visualization-with-r-creating-interactive-dashboards-1a7f0634346d](https://medium.com/codetodeploy/data-visualization-with-r-creating-interactive-dashboards-1a7f0634346d)
+- [@article@Data Visualization with R: Creating Interactive Dashboards](https://medium.com/codetodeploy/data-visualization-with-r-creating-interactive-dashboards-1a7f0634346d)

@@ -5,6 +5,6 @@ OpenCode is an open-source AI coding agent that runs in the terminal. It works w
 Visit the following resources to learn more:
 
 - [@official@OpenCode Docs](https://opencode.ai/v2/docs/)
-- [@article@https://opencode.school/](https://opencode.school/)
+- [@article@OpenCode School](https://opencode.school/)
 - [@article@Claude Code vs OpenCode: Which Coding Agent Fits You?](https://roadmap.sh/claude-code/vs-opencode)
 - [@video@OpenCode Tutorial for Beginners: Learn 90% Of OpenCode in Under 25 Minutes](https://www.youtube.com/watch?v=QzqaZshQcJI&t=91s)

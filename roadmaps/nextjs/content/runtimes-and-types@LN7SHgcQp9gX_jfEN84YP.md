@@ -7,4 +7,4 @@ In the context of Next.js, runtime refers to the set of libraries, APIs, and gen
 
 Visit the following resources to learn more:
 
-- [@official@https://nextjs.org/docs/app/api-reference/edge](https://nextjs.org/docs/app/api-reference/edge)
+- [@official@Edge Runtime - Next.js Docs](https://nextjs.org/docs/app/api-reference/edge)

@@ -4,4 +4,4 @@ Scala 3 introduces a new feature called "capabilities" as an alternative way to 
 
 Visit the following resources to learn more:
 
-- [@article@https://nrinaudo.github.io/articles/capabilities.html](https://nrinaudo.github.io/articles/capabilities.html)
+- [@article@Capabilities in Scala 3](https://nrinaudo.github.io/articles/capabilities.html)

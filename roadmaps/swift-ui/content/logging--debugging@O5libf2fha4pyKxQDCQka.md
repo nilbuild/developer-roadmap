@@ -4,6 +4,6 @@ Logging and debugging are essential practices in software development for identi
 
 Visit the following resources to learn more:
 
-- [@official@https://developer.apple.com/documentation/os/logging](https://developer.apple.com/documentation/os/logging)
+- [@official@Logging - Apple Developer Documentation](https://developer.apple.com/documentation/os/logging)
 - [@official@Diagnosing and resolving bugs in your running app](https://developer.apple.com/documentation/xcode/diagnosing-and-resolving-bugs-in-your-running-app)
 - [@video@Xcode 16 Debugging Tutorial for Beginners (2025)](https://www.youtube.com/watch?v=ZJmUeOT6c-Y)
