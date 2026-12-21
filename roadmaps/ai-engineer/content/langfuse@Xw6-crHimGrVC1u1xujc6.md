@@ -5,4 +5,5 @@ LangFuse is an open-source LLM observability platform that provides tracing, pro
 Visit the following resources to learn more:
 
 - [@official@Langfuse Overview](https://langfuse.com/docs)
+- [@opensource@langfuse/langfuse](https://github.com/langfuse/langfuse)
 - [@video@Get Started with Langfuse](https://www.youtube.com/watch?v=epnPfe5am3I&list=PL4v4zZF1rGG5slCdloT33O7Qe_Zq1zHfo)

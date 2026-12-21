@@ -4,4 +4,7 @@ The Transport Layer in the Model Context Protocol (MCP) is responsible for relia
 
 Visit the following resources to learn more:
 
-- [@official@Layer](https://modelcontextprotocol.io/docs/learn/architecture#layers)
+- [@official@MCP Architecture Overview: Layers](https://modelcontextprotocol.io/docs/learn/architecture#layers)
+- [@official@MCP Transports - Specification](https://modelcontextprotocol.io/specification/2026-07-28/basic/transports)
+- [@official@Exploring the Future of MCP Transports](https://blog.modelcontextprotocol.io/posts/2025-12-19-mcp-transport-future/)
+- [@article@Building MCP Servers: Understanding Transport Layers](https://dev.to/bansikah/building-mcp-servers-understanding-transport-layers-and-core-components-3o1o)

@@ -5,4 +5,5 @@ Embeddings are used for semantic search by converting text, such as queries and 
 Visit the following resources to learn more:
 
 - [@article@What is Semantic Search?](https://www.elastic.co/what-is/semantic-search)
+- [@article@Understanding Embeddings and Vector Search](https://www.pinecone.io/learn/vector-embeddings/)
 - [@video@What is Semantic Search? - Cohere](https://www.youtube.com/watch?v=fFt4kR4ntAA)

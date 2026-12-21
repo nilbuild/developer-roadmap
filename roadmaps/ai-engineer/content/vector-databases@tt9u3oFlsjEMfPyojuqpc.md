@@ -6,3 +6,4 @@ Visit the following resources to learn more:
 
 - [@article@Vector Databases](https://developers.cloudflare.com/vectorize/reference/what-is-a-vector-database/)
 - [@article@What are Vector Databases?](https://www.mongodb.com/resources/basics/databases/vector-databases)
+- [@video@What is a Vector Database?](https://www.youtube.com/watch?v=gl1r1XV0SLw&t=120s)

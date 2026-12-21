@@ -4,4 +4,6 @@ Top-P sampling, also known as nucleus sampling, is a technique used in language 
 
 Visit the following resources to learn more:
 
+- [@article@Top P - LLM Parameter Guide - Vellum](https://www.vellum.ai/llm-parameters/top-p)
+- [@article@How do Top-k and Top-p Sampling work? - Outcome School](https://outcomeschool.com/blog/how-do-top-k-and-top-p-sampling-work)
 - [@video@What are the LLM’s Top-P + Top-K ?](https://www.youtube.com/watch?v=aDmp2Uim0zQ)

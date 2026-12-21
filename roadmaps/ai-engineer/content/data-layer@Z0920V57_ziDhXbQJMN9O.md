@@ -4,4 +4,5 @@ The Data Layer within the Model Context Protocol (MCP) is responsible for managi
 
 Visit the following resources to learn more:
 
-- [@official@Layer](https://modelcontextprotocol.io/docs/learn/architecture#layers)
+- [@official@MCP Architecture Overview: Layers](https://modelcontextprotocol.io/docs/learn/architecture#layers)
+- [@official@MCP Server Primitives - Specification](https://modelcontextprotocol.io/specification/2026-07-28/server)

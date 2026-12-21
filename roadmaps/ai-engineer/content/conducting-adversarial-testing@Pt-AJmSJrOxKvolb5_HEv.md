@@ -6,3 +6,5 @@ Visit the following resources to learn more:
 
 - [@article@Adversarial Testing for Generative AI](https://developers.google.com/machine-learning/resources/adv-testing)
 - [@article@Adversarial Testing](https://www.leapwork.com/blog/adversarial-testing)
+- [@article@Mitigate jailbreaks and prompt injections - Anthropic](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/mitigate-jailbreaks)
+- [@roadmap@Visit the Dedicated AI Red Teaming Roadmap](https://roadmap.sh/ai-red-teaming)

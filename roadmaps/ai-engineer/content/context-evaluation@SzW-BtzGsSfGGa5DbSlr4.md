@@ -5,4 +5,6 @@ Context evaluation measures whether the information delivered to a model actuall
 Visit the following resources to learn more:
 
 - [@article@AI Agent Evaluation](https://machinelearningmastery.com/effective-context-engineering-for-ai-agents-a-developers-guide/)
+- [@article@AI Agent Context Evaluation: How to Test a Context Change](https://alignbase.com/blogs/ai-agent-context-evaluation/)
+- [@article@4 RAG Metrics to Improve Retrieval and Generation](https://www.splunk.com/en_us/blog/artificial-intelligence/rag-metrics.html)
 - [@video@The agent evaluation revolution](https://www.youtube.com/watch?v=WZZLtwnZ4w0)
