@@ -1,6 +1,6 @@
 # Sonnet
 
-Claude Sonnet balances speed and intelligence for everyday coding, such as bug fixes, targeted code generation and data analysis. The current version is Sonnet 5.6, which you select with /model sonnet. It has a 1M token context window, and lowering the effort level reduces cost.
+Claude Sonnet balances speed and intelligence for everyday coding, such as bug fixes, targeted code generation and data analysis. The current version is Sonnet 5.6, which you select with /model sonnet. It has a 1M token context window, and lowering the effort level reduces cost. Its key strengths are dependability on high-volume work and clear, easy to read answers.
 
 Visit the following resources to learn more:
 
