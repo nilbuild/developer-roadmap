@@ -1,6 +1,6 @@
 # Fable
 
-Claude Fable is the most capable model family, built for the hardest and longest-running tasks, such as deep research and root-cause investigations. The current version is Fable 5.2, which you select with /model fable. It has a 1M token context window, and its usage can bill to usage credits. Its key strengths are demanding reasoning and staying on track through long autonomous sessions.
+Claude Fable 5.2 is the most capable model in Claude Code. It excels at demanding reasoning and stays on track through long autonomous sessions. Use it for your hardest problems, such as deep research and root-cause investigations. It has a 1M token context window, and you select it with /model fable.
 
 Visit the following resources to learn more:
 

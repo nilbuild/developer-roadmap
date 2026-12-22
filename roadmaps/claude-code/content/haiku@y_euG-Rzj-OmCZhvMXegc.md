@@ -1,6 +1,6 @@
 # Haiku
 
-Claude Haiku is the fastest and cheapest model, built for high-volume tasks such as classification, extraction and subagent work. The current version is Haiku 5.5, which you select with /model haiku. It has a 1M token context window and costs less for prompts under 100,000 tokens. Its key strengths are speed and low cost, with effort levels that let you add reasoning when a task needs it.
+Claude Haiku 5.5 is the fastest and cheapest model in Claude Code. It responds quickly at low cost, and you can raise the effort level when a task needs more reasoning. Use it for classification, extraction and subagent work. It has a 1M token context window, and you select it with /model haiku.
 
 Visit the following resources to learn more:
 

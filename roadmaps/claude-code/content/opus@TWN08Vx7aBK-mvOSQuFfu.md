@@ -1,6 +1,6 @@
 # Opus
 
-Claude Opus is built for long-running agentic coding and complex work, such as large refactors and systems engineering. The current version is Opus 5.6, which you select with /model opus. It has a 1M token context window and strong visual skills for front-end work, charts and documents. Its key strengths are reading sources deeply and checking its own work, which pays off on tasks with many steps.
+Claude Opus 5.6 is the model for complex coding work. It excels at reading sources closely, checking its own work and handling visual tasks. Use it for large refactors, systems engineering and agent sessions that run for hours. It has a 1M token context window, and you select it with /model opus.
 
 Visit the following resources to learn more:
 
