@@ -1,6 +1,6 @@
 # AIOHTTP
 
-aiohttp is a Python 3.5+ library that provides a simple and powerful asynchronous HTTP client and server implementation.
+aiohttp is a Python library that provides a simple and powerful asynchronous HTTP client and server implementation.
 
 Visit the following resources to learn more:
 
