@@ -1,6 +1,6 @@
 # Exception Handling
 
-In JavaScript, all exceptions are simply objects. While the majority of exceptions are implementations of the global Error class, any old object can be thrown. With this in mind, there are two ways to throw an exception: directly via an Error object, and through a custom object. (excerpt from Rollbar)
+In JavaScript, any value can be thrown as an exception, even a string or a number. Most exceptions are instances of the global `Error` class or one of its subclasses, such as `TypeError`, because these come with a message and a stack trace. To throw an exception of your own, create an `Error` object directly or define a class that extends `Error`.
 
 Visit the following resources to learn more:
 
