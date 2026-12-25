@@ -5,4 +5,4 @@ The three-tier architecture organizes a network into three distinct layers: the 
 Visit the following resources to learn more:
 
 - [@article@A Guide to Simple Two-Tier, Three-Tier, and Spine-Leaf Designs](https://learningnetwork.cisco.com/s/question/0D56e0000EBtd2dCQB/a-guide-to-simple-twotier-threetier-and-spineleaf-designs)
-- [@video@ES  Skip navigation network design two tier     Create   Avatar image Network Topology Architectures (2-tier and 3-tier)](https://www.youtube.com/watch?v=XHlr791Lid0)
+- [@video@Network Topology Architectures (2-tier and 3-tier)](https://www.youtube.com/watch?v=XHlr791Lid0)

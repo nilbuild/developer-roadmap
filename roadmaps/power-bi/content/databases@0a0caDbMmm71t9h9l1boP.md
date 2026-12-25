@@ -6,4 +6,4 @@ Visit the following resources to learn more:
 
 - [@official@Refresh data from an on-premises SQL Server database](https://learn.microsoft.com/en-us/power-bi/connect-data/service-gateway-sql-tutorial)
 - [@article@Connecting Power BI to SQL Databases: A Practical Guide for Data Analysts](https://dev.to/lawrence_murithi/connecting-power-bi-to-sql-databases-a-practical-guide-for-data-analysts-5745)
-- [@video@ES  Skip navigation databases powerbi     Create   Avatar image Microsoft Power BI | How to get data from SQL server?](https://www.youtube.com/watch?v=K690u_FkL4A)
+- [@video@Microsoft Power BI | How to get data from SQL server?](https://www.youtube.com/watch?v=K690u_FkL4A)

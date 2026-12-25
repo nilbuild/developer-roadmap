@@ -6,4 +6,4 @@ Visit the following resources to learn more:
 
 - [@official@Get started with hierarchies in Power BI scorecards](https://learn.microsoft.com/en-us/power-bi/create-reports/service-goals-get-started-hierarchies)
 - [@article@Creating hierarchies in Power BI](https://help.zebrabi.com/kb/power-bi/hierarchies/)
-- [@video@ES  Skip navigation Search    Create   Avatar image Easily Create Hierarchies in Power BI Desktop](https://www.youtube.com/watch?v=1Y0T_KkeWyQ)
+- [@video@Easily Create Hierarchies in Power BI Desktop](https://www.youtube.com/watch?v=1Y0T_KkeWyQ)

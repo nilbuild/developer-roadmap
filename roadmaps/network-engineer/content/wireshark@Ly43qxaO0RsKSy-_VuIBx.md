@@ -6,4 +6,4 @@ Visit the following resources to learn more:
 
 - [@official@Wireshark](https://www.wireshark.org/)
 - [@opensource@wireshark](https://github.com/wireshark/wireshark)
-- [@video@ES  Skip navigation Search    Create   Avatar image Wireshark Full Course 🦈| Wireshark Tutorial Beginner to Advance](https://www.youtube.com/watch?v=n4muxtqLhN4)
+- [@video@Wireshark Full Course 🦈| Wireshark Tutorial Beginner to Advance](https://www.youtube.com/watch?v=n4muxtqLhN4)
