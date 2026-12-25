@@ -1,6 +1,6 @@
 # Static Site Generators
 
-GitHub offers a set of static site generators (SSGs) that allow users to create and deploy websites directly from their GitHub repositories. These SSGs include `Jekyll`, `Hugo`, and `Middleman`, among others. They provide a simple way to build websites without the need for manual configuration or maintenance.
+Static site generators (SSGs) turn templates and content, such as Markdown files, into a complete website, which can be deployed from a GitHub repository with GitHub Pages. `Jekyll` has built-in support in GitHub Pages. Other generators, such as `Hugo` and `Middleman`, can build and publish the site with a GitHub Actions workflow.
 
 Visit the following resources to learn more:
 

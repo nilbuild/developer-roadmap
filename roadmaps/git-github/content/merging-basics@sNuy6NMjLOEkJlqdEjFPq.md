@@ -1,6 +1,6 @@
 # Merging Basics
 
-A merge in Git is the process of combining changes from one branch into another. When you want to integrate updates from one branch (the source) into another branch (the target), you need to perform a merge. This involves resolving conflicts between the two branches, if any exist. The goal of merging is to create a new commit that represents the combined changes from both branches, resulting in a single, cohesive history for your project.
+A merge in Git is the process of combining changes from one branch into another. When you want to integrate updates from one branch (the source) into another branch (the target), you need to perform a merge. This involves resolving conflicts between the two branches, if any exist. If both branches have new commits, Git creates a merge commit that represents the combined changes. If only the source branch has new commits, Git simply moves the target branch forward to the latest one, which is called a fast-forward merge and creates no new commit.
 
 Visit the following resources to learn more:
 
