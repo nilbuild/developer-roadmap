@@ -1,6 +1,6 @@
 # Iterators
 
-An iterator is an object that contains a countable number of values. An iterator is an object that can be iterated upon, meaning that you can traverse through all the values. Technically, in Python, an iterator is an object which implements the iterator protocol, which consist of the methods **iter**() and **next**() .
+An iterator is an object that produces its values one at a time. It can be iterated upon, meaning that you can traverse through the values, and it can even be endless, like `itertools.count()`. Technically, in Python, an iterator is an object which implements the iterator protocol, which consists of the methods `__iter__()` and `__next__()`.
 
 Visit the following resources to learn more:
 
