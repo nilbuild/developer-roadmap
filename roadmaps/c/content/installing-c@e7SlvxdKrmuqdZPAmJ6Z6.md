@@ -5,4 +5,4 @@ Installing C means installing a compiler such as GCC or Clang, since C itself is
 Visit the following resources to learn more:
 
 - [@article@C - Environment Setup](https://www.tutorialspoint.com/cprogramming/c_environment_setup.htm)
-- [@video@ES  Skip navigation installing c     Create   Avatar image How to Set up Visual Studio Code for C and C++ Programming](https://www.youtube.com/watch?v=1PBD5qFWdq8)
+- [@video@How to Set up Visual Studio Code for C and C++ Programming](https://www.youtube.com/watch?v=1PBD5qFWdq8)

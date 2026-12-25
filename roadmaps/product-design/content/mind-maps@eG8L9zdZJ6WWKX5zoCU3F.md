@@ -5,4 +5,4 @@ A mind map is a diagram that visually branches out from a central topic into rel
 Visit the following resources to learn more:
 
 - [@article@Gray Matter: What Is a Mind Map in the Design Process?](https://www.toptal.com/designers/product-design/what-is-a-mind-map)
-- [@video@ES  Skip navigation mind maps product design     Create   Avatar image Design Any Product with this Mind Map](https://www.youtube.com/watch?v=VnIGd7R5zIU)
+- [@video@Design Any Product with this Mind Map](https://www.youtube.com/watch?v=VnIGd7R5zIU)

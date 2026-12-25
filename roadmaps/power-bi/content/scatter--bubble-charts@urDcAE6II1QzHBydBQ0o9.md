@@ -7,4 +7,4 @@ Visit the following resources to learn more:
 - [@official@Scatter charts, bubble charts, and dot plot charts in Power BI](https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-scatter)
 - [@article@Building better scatterplots in Power BI reports](https://tabulareditor.com/blog/building-better-scatterplots-in-power-bi-reports)
 - [@video@Bubble/Scatterplot Custom Visual](https://www.youtube.com/watch?v=AkF-UgkrmyY)
-- [@video@ES  Skip navigation scatter plot powerbi     Create   Avatar image Scatter Plot in Power BI](https://www.youtube.com/watch?v=6l0JexRBI1c)
+- [@video@Scatter Plot in Power BI](https://www.youtube.com/watch?v=6l0JexRBI1c)

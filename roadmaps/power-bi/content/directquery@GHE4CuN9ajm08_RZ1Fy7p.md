@@ -6,4 +6,4 @@ Visit the following resources to learn more:
 
 - [@official@Use DirectQuery in Power BI Desktop](https://learn.microsoft.com/en-us/power-bi/connect-data/desktop-use-directquery)
 - [@official@DirectQuery in Power BI](https://learn.microsoft.com/en-us/power-bi/connect-data/desktop-directquery-about)
-- [@video@ES  Skip navigation Search    Create   Avatar image Power BI Direct Query (Explained Visually)](https://www.youtube.com/watch?v=QR03oeguXF8)
+- [@video@Power BI Direct Query (Explained Visually)](https://www.youtube.com/watch?v=QR03oeguXF8)

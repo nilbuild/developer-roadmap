@@ -5,5 +5,5 @@ Visual Studio Code is a free, extensible code editor from Microsoft that support
 Visit the following resources to learn more:
 
 - [@official@C/C++ for Visual Studio Code](https://code.visualstudio.com/docs/languages/cpp)
-- [@video@ES  Skip navigation vscode for c     Create   Avatar image How to Set up Visual Studio Code for C and C++ Programming](https://www.youtube.com/watch?v=1PBD5qFWdq8)
+- [@video@How to Set up Visual Studio Code for C and C++ Programming](https://www.youtube.com/watch?v=1PBD5qFWdq8)
 - [@video@Start C programming in 15 minutes! ⚙️](https://www.youtube.com/watch?v=2ciUcosJFBc)

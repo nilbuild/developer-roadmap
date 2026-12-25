@@ -6,4 +6,4 @@ Visit the following resources to learn more:
 
 - [@official@Use Power Query to transform data](https://learn.microsoft.com/en-us/power-query/power-query-ui)
 - [@article@Common Power Query transformations](https://exceloffthegrid.com/power-query-basic-transformations/)
-- [@video@ES  Skip navigation data transforamtion power query     Create   Avatar image Power Query for Beginners](https://www.youtube.com/watch?v=QXzopqpHlSs)
+- [@video@Power Query for Beginners](https://www.youtube.com/watch?v=QXzopqpHlSs)
