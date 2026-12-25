@@ -5,4 +5,4 @@ GPUI is a high-performance, native GUI framework written in Rust, designed to en
 Visit the following resources to learn more:
 
 - [@official@GPUI](https://www.gpui.rs/)
-- [@official@gpui](https://github.com/zed-industries/zed/tree/main/crates/gpui)
+- [@official@gpui](https://github.com/zed-industries/gpui)
