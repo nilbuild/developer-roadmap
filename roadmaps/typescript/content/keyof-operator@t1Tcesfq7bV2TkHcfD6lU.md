@@ -1,6 +1,8 @@
 # keyof Operator
 
-The `keyof` operator in TypeScript creates a union of all the keys (property names) of a given object type. It essentially extracts the names of the properties as string literal types. This allows you to work with the properties of an object type in a type-safe way, especially when dealing with generic functions or situations where you need to ensure that you're only accessing valid properties.
+The `keyof` operator produces the type of an object's keys. These can be strings, numbers, or symbols. For example, `keyof { name: string; 0: number }` is `"name" | 0`.
+
+A string index signature such as `{ [key: string]: boolean }` gives `keyof` the type `string | number` because JavaScript treats `obj[0]` and `obj["0"]` as the same property.
 
 Visit the following resources to learn more:
 
