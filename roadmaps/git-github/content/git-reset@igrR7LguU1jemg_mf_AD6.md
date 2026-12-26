@@ -1,6 +1,6 @@
 # git reset
 
-Git reset is a command that allows you to "undo" or reset your current branch to a previous state by moving its HEAD pointer, effectively discarding changes made since then. When using git reset, it's essential to specify one of the three modes: soft, hard, or mixed. The mode you choose will determine how Git interacts with files in your working directory and staging area.
+With a commit as its argument, `git reset` moves the current branch to that commit. The default mode is `--mixed`, which also resets the staging area and keeps your working files intact. Use `--soft` to keep changes staged. Be careful with `--hard`, which can discard local changes. To unstage a single file without moving the branch or changing the file, run `git reset -- notes.txt`.
 
 Visit the following resources to learn more:
 
