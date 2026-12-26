@@ -1,6 +1,6 @@
 # Asynchrony
 
-Asynchronous programming, supported by asyncio, allows code to be executed without blocking, using async and await. This is especially useful for I/O tasks such as networking or file manipulation, allowing thousands of connections to be handled without blocking the main thread.
+With `asyncio`, the event loop can run another task when a coroutine suspends at an `await`. Calling a blocking function inside `async def` still blocks the event loop. For example, if `path` is a `pathlib.Path`, use `text = await asyncio.to_thread(path.read_text, encoding="utf-8")` to read a file in a worker thread while the loop handles other tasks.
 
 Visit the following resources to learn more:
 
