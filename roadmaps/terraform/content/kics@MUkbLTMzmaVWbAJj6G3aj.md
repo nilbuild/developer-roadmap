@@ -6,4 +6,3 @@ Visit the following resources to learn more:
 
 - [@official@KICS Website](https://kics.io/index.html)
 - [@opensource@checkmarx/kics](https://github.com/Checkmarx/kics)
-- [@video@Autoremediate your Infrastructure-as-Code](https://www.youtube.com/watch?v=jVpQPTyg3hs)

@@ -5,4 +5,3 @@ The `route` command is a network utility used to view and manipulate the IP rout
 Visit the following resources to learn more:
 
 - [@article@route command](https://www.man7.org/linux/man-pages/man8/route.8.html)
-- [@video@route command explained](https://www.youtube.com/watch?v=uOqBollh_x4)
