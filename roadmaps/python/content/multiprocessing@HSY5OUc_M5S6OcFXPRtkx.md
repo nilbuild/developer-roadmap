@@ -1,6 +1,6 @@
 # Multiprocessing
 
-Multiprocessing utilizes multiple processes, each with its own GIL. This allows full utilization of multiple processor cores, which is effective for computationally intensive tasks. Python's multiprocessing module supports creating processes and exchanging data between them.
+The `multiprocessing` module runs work in separate processes, each with its own Python interpreter. This lets CPU-intensive tasks run on multiple cores even when the GIL is enabled. Processes can exchange results through queues or pipes. Starting processes and transferring data take time, so dividing a small job into many tasks can cost more than it saves.
 
 Visit the following resources to learn more:
 
