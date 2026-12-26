@@ -1,6 +1,8 @@
 # Never Type
 
-The `never` type in TypeScript represents the type of values that will never occur. This means a function that always throws an error or runs forever (infinite loop) implicitly returns `never`. It is also useful for exhaustive checking in discriminated unions, ensuring that all possible cases are handled. Essentially, you cannot assign any type to a variable of type `never` (except `never` itself), making it the bottom type in TypeScript's type system.
+A function with return type `never` cannot finish normally. It might throw an error or run forever. TypeScript infers `never` for an arrow function like `const fail = () => { throw new Error(); }`, but a function declaration with the same body can infer `void`. Write `function fail(): never { throw new Error(); }` to make the contract explicit.
+
+You can also use `never` to check that a switch handles every member of a discriminated union. Assign the remaining value to a variable of type `never` in the default branch. If you add a new member and forget its case, the assignment fails to compile.
 
 Visit the following resources to learn more:
 
