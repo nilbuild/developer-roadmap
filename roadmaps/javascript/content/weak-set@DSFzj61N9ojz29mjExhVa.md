@@ -1,6 +1,6 @@
 # Weak Set
  
-A `WeakSet` is a collection of objects held with weak references. Unlike a regular Set, it only accepts objects (not primitives), and entries are automatically removed when the object is garbage collected. WeakSet is used when tracking object references without preventing them from being garbage collected.
+A `WeakSet` tracks objects and non-registered symbols without keeping them alive. Each value can appear only once. For example, while traversing a graph, you can call `seen.add(node)` to mark an object as visited and `seen.has(node)` to check it later. A symbol created with `Symbol()` is also valid, but a registered symbol from `Symbol.for()` is not.
 
 Visit the following resources to learn more:
 

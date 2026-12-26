@@ -1,6 +1,6 @@
 # Keyed Collections
  
-Keyed collections are data structures that store values indexed by keys. In JavaScript, `Map` and `WeakMap` are keyed collections that allow any value, including objects and functions, to be used as a key. Unlike plain objects, Maps maintain insertion order and provide methods like `get()`, `set()`, and `has()`.
+A `Map` associates keys with values and lets you iterate over its entries in insertion order. Any JavaScript value can be a key. A `WeakMap` accepts only objects and non-registered symbols as keys. For example, a user object works as a key in either collection. Its string ID works only in a `Map`. Both collections provide `get()`, `set()`, and `has()`.
 
 Visit the following resources to learn more:
 

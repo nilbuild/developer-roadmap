@@ -1,6 +1,6 @@
 # Data Structures
 
-A Data structure is a format to organize, manage and store data in a way that allows efficient access and modification. JavaScript has primitive (built-in) and non-primitive (not built-in) data structures. Primitive data structures come by default with the programming language and you can implement them out of the box (like arrays and objects). Non-primitive data structures don't come by default and you have to code them up if you want to use them.
+A data structure organizes values for a particular task. JavaScript provides arrays for ordered sequences, maps for key-value pairs, and sets for unique values. These built-in collections are objects. They can hold primitive values such as strings and numbers. You can also build other structures from them. For example, use an array as a stack by adding items with `push()` and removing the most recent item with `pop()`.
 
 Visit the following resources to learn more:
 
