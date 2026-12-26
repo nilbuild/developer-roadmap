@@ -6,4 +6,3 @@ Visit the following resources to learn more:
 
 - [@roadmap@Visit the Dedicated Cloudflare Roadmap](https://roadmap.sh/cloudflare)
 - [@official@Cloudflare](https://cloudflare.com/)
-- [@video@Introduction to Cloudflare](https://www.youtube.com/watch?v=24cml1rKGBs)
