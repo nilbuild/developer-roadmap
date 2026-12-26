@@ -1,6 +1,6 @@
 # Git Stash Basics
 
-Git stash temporarily saves uncommitted changes so the working directory can be cleaned without committing incomplete work. The command `git stash` saves the current changes and reverts the working directory to match the last commit, while `git stash pop` restores them later. This is useful when a developer needs to quickly switch branches or pull updates without losing in-progress work.
+Use `git stash push` to set aside staged and unstaged changes to tracked files while you switch tasks. By default, untracked files stay in your working directory. Use `git stash push -u` to include them. When you return, `git stash pop` reapplies the changes and removes the stash entry if it succeeds. If there is a conflict, the entry stays in the stash.
 
 Visit the following resources to learn more:
 
