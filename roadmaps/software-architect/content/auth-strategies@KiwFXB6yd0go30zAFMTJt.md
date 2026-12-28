@@ -8,6 +8,4 @@ Visit the following resources to learn more:
 - [@article@Authentication vs Authorization](https://www.cerbos.dev/blog/authentication-vs-authorization)
 - [@video@SAML Overview](https://www.youtube.com/watch?v=i8wFExDSZv0)
 - [@video@A Developers Guide to SAML](https://www.youtube.com/watch?v=l-6QSEqDJPo)
-- [@video@SAML 2.0: Technical Overview](https://www.youtube.com/watch?v=SvppXbpv-5k)
 - [@video@An Illustrated Guide to OAuth and OpenID Connect](https://www.youtube.com/watch?v=t18YB3xDfXI)
-- [@video@OAuth 2.0 & OpenID Connect (OIDC): Technical Overview](https://www.youtube.com/watch?v=rTzlF-U9Y6Y)

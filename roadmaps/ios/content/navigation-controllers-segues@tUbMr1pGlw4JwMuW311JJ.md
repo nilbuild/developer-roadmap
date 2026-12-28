@@ -5,4 +5,3 @@ UINavigationController manages a stack of view controllers with a navigation bar
 Visit the following resources to learn more:
 
 - [@official@UINavigationController](https://developer.apple.com/documentation/uikit/uinavigationcontroller)
-- [@video@How to Nav Bar Programmatically](https://www.youtube.com/watch?v=wcN3-E1_ZxU)

@@ -7,4 +7,3 @@ Visit the following resources to learn more:
 - [@article@Until loop](https://www.theodinproject.com/lessons/ruby-loops#until-loop)
 - [@article@5.3 Until Loops](https://www.oreilly.com/library/view/computer-science-programming/9781449356835/fivedot3_until_loops.html)
 - [@article@Ruby - Loops](https://www.tutorialspoint.com/ruby/ruby_loops.htm)
-- [@video@Ruby Programming Tutorial | Until Loops](https://www.youtube.com/watch?v=Y32UnAPHJm4)

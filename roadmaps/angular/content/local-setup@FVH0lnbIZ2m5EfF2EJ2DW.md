@@ -6,5 +6,4 @@ Visit the following resources to learn more:
 
 - [@official@Local set-up](https://angular.dev/tools/cli/setup-local)
 - [@official@Version Compatibility Guide](https://angular.dev/reference/versions)
-- [@video@How To Install Angular CLI In Windows 10 | In Under 2 Minutes!](https://www.youtube.com/watch?v=vjgACKkPENg)
 - [@video@How to Install Multiple Versions of Angular in Your Development Environment](https://www.youtube.com/watch?v=LYNG3kcKRQ8)

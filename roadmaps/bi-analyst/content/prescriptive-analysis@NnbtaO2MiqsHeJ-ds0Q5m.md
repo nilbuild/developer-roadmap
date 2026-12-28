@@ -5,4 +5,3 @@ Prescriptive analytics, a crucial type of data analytics, is essential for makin
 Visit the following resources to learn more:
 
 - [@article@What is Prescriptive Analysis?](https://www.investopedia.com/terms/p/prescriptive-analytics.asp)
-- [@video@Examples of Prescriptive Analysis](https://www.youtube.com/watch?v=NOo8Nc9zG20)

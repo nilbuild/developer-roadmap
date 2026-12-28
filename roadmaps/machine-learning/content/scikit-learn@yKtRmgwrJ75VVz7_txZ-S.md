@@ -5,4 +5,3 @@ Scikit-learn is a popular Python library mainly used for traditional machine lea
 Visit the following resources to learn more:
 
 - [@article@Neural network models | scikit-learn](https://scikit-learn.org/stable/modules/neural_networks_supervised.html)
-- [@video@How to train and test a neural network using scikit-learn and Keras in Jupyter Notebook.](https://www.youtube.com/watch?v=_JG71FIP1rk)

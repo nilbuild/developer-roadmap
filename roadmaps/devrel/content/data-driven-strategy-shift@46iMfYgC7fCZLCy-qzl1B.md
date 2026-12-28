@@ -5,4 +5,3 @@ A data-driven strategy shift means changing the content approach based on what p
 Visit the following resources to learn more:
 
 - [@article@What Does a Data-Driven Digital Marketing Strategy Look Like](https://medium.com/@vantageplusmarketing/implementing-data-driven-strategies-in-seo-and-content-marketing-6104a91afba0)
-- [@video@Analytics vs Reporting: How to make Data-driven Business Decisions](https://www.youtube.com/watch?v=kyNa3SdKU84)

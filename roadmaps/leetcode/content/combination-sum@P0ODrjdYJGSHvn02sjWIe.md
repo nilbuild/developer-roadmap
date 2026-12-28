@@ -5,5 +5,4 @@ Given an array of distinct integers and a target, return all unique combinations
 Visit the following resources to learn more:
 
 - [@article@Combination Sum](https://leetcode.com/problems/combination-sum/)
-- [@video@LEETCODE 39 COMBINATION SUM](https://www.youtube.com/watch?v=uaqDhPGR4ow)
 - [@video@Combination Sum - Leetcode 39 - Recursive Backtracking](https://www.youtube.com/watch?v=utBw5FbYswk)

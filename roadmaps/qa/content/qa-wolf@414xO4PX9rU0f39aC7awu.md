@@ -7,4 +7,3 @@ Visit the following resources to learn more:
 - [@official@QA Wolf](https://www.qawolf.com/)
 - [@official@QA Wolf Docs](https://app.qawolf.com/docs/why-qa-wolf)
 - [@article@Getting started with QA Wolf](https://app.qawolf.com/docs/create-a-test)
-- [@video@QA Wolf Tutorial](https://www.youtube.com/watch?v=BRxVu0De-4k&list=PL33T95M59Kkg1zKCU5NHc2g2XYXOs3-DU)

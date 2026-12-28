@@ -7,4 +7,3 @@ Visit the following resources to learn more:
 - [@official@Create an index](https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-create)
 - [@article@Elasticsearch Index – How to create, list, query and delete indices](https://opster.com/guides/elasticsearch/glossary/elasticsearch-index/)
 - [@video@10 Elastic Search Tutorial - How to Create Elastic Index and Settings](https://www.youtube.com/watch?v=74lS14dqyBs)
-- [@video@09 Elastic Search Tutorial - How to create Index Document in Elastic Search](https://www.youtube.com/watch?v=YWDm6uNtk0U)
