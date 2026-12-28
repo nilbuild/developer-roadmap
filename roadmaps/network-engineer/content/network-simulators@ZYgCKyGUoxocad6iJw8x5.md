@@ -5,3 +5,4 @@ Network simulators are software applications that allow engineers to create, con
 Visit the following resources to learn more:
 
 - [@article@Top 10 Most Popular Network Simulation Tools](https://www.pynetlabs.com/top-most-popular-network-simulation-tools/)
+- [@article@Interactive Network Simulator in the Browser: PacketSpan](https://packetspan.com/sandbox)
