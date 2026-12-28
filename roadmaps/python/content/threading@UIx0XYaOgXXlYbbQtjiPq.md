@@ -1,6 +1,6 @@
 # Threading
 
-[Multithreading](https://roadmap.sh/python/multithreading) allows multiple threads within a single process. However, because of GIL, threads cannot run in parallel on different cores, which makes multithreading suitable for I/O tasks (e.g., network requests) but not for computational tasks.
+[Multithreading](https://roadmap.sh/python/multithreading) lets threads in one process share memory. While one thread waits for a network response, another can handle other work. In CPython with the GIL enabled, CPU-intensive loops written in Python compete for the lock. Native code that releases the GIL can run in parallel, and a free-threaded build with the GIL disabled can also execute Python code in parallel.
 
 Visit the following resources to learn more:
 
