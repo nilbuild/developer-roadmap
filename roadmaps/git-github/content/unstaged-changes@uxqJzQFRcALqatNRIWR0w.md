@@ -1,6 +1,6 @@
 # Unstaged Changes
 
-For changes that are not yet staged with `git add`, such as untracked new files or modified existing ones , use `git diff`. This command compares your working directory (your current changes) against the staging area (changes already staged with `git add`). It’s a useful tool for reviewing local modifications before deciding whether to stage them for future commits.
+For changes to tracked files that are not yet staged with `git add`, use `git diff`. This command compares your working directory (your current changes) against the staging area (changes already staged with `git add`). It’s a useful tool for reviewing local modifications before deciding whether to stage them for future commits. New files that Git doesn't track yet don't appear in this output, but `git status` lists them.
 
 Visit the following resources to learn more:
 

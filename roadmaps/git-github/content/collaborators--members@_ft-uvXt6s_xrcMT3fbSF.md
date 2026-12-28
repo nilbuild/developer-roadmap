@@ -1,6 +1,6 @@
 # Collaborators / Members
 
-In GitHub, collaborators and members refer to individuals who contribute to or have access to your repository. Collaborators are users who have been granted permission to contribute code, make changes, and push updates to your repository, whereas members are the owners of a repository, including organization owners who have full control over their team's repositories. Members can be either individual collaborators or part of an organization team, with varying levels of access and permissions based on their role within the team.
+In GitHub, collaborators and members refer to individuals who contribute to or have access to your repository. Collaborators are users who have been granted access to a specific repository, for example to contribute code and push updates, whereas members belong to an organization. What members can do depends on their role, their teams, and the base permissions of the organization, while organization owners have full control over all of its repositories. People who are not members but have access to one or more of the organization's repositories are called outside collaborators.
 
 Visit the following resources to learn more:
 
