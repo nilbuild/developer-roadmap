@@ -6,5 +6,5 @@ Visit the following resources to learn more:
 
 - [@official@Tanstack Start Docs](https://tanstack.com/start/latest/docs/framework/react/overview)
 - [@official@Getting Started](https://tanstack.com/start/latest/docs/framework/react/getting-started)
-- [@article@An introduction to the TanStack Start framework](https://blog.logrocket.com/tanstack-start-overview/)
+- [@article@What is TanStack Start 1.0? A full-stack React guide](https://blog.logrocket.com/tanstack-start-react-guide/)
 - [@video@TanStack Start Full Course 2025](https://www.youtube.com/watch?v=s4I4JtOZNgg)
