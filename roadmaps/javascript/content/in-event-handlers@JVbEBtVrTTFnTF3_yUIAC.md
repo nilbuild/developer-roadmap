@@ -1,3 +1,3 @@
 # in event handlers
  
-In an event handler attached to a DOM element, `this` refers to the element that received the event. For example, in a click handler, `this` is the button or element that was clicked. Arrow functions do not have their own `this`, so they inherit it from the surrounding scope instead.
+In an event handler attached to a DOM element, `this` refers to the element the handler is attached to, the same as `event.currentTarget`. For example, in a click handler on a button, `this` is the button, even if the user clicked an icon inside it (`event.target` is the icon). Arrow functions do not have their own `this`, so they inherit it from the surrounding scope instead.

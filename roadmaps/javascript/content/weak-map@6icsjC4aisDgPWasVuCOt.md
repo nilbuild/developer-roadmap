@@ -1,6 +1,6 @@
 # Weak Map
  
-A `WeakMap` is a collection of key-value pairs where the keys must be objects and are held weakly. If the key object is garbage collected, the entry is automatically removed from the WeakMap. It is used for storing private data associated with objects without preventing garbage collection.
+A `WeakMap` is a collection of key-value pairs where the keys must be objects or, since ES2023, symbols that were not created with `Symbol.for()`. The keys are held weakly: if a key is garbage collected, the entry is automatically removed from the WeakMap. It is used for storing private data associated with objects without preventing garbage collection.
 
 Visit the following resources to learn more:
 
