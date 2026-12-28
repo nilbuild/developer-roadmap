@@ -8,3 +8,4 @@ Visit the following resources to learn more:
 - [@article@Consensus Mechanisms](https://ethereum.org/en/developers/docs/consensus-mechanisms/)
 - [@article@What Is a Consensus Mechanism?](https://www.coindesk.com/learn/what-is-a-consensus-mechanism/)
 - [@article@Consensus Algorithm](https://www.cyfrin.io/glossary/consensus-algorithm)
+- [@article@Open Representative Voting (ORV): Nano's Delegated-Weight Consensus](https://docs.nano.org/protocol-design/orv-consensus/)
