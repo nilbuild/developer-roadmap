@@ -1,6 +1,6 @@
 # git commit --amend
 
-`git commit --amend` is a command used to modify the most recent commit in your repository's history by updating its message, adding or removing files, or changing the commit's metadata. This allows you to correct mistakes or improve the commit's description after it has been made. When using --amend, Git will replace the existing commit with a new one that includes any changes made since the last commit, effectively "amending" the previous commit.
+Use `git commit --amend` to replace the latest commit with a new one. By default, Git takes the file contents from the staging area. For example, if you forgot to include a file, run `git add notes.txt` followed by `git commit --amend --no-edit` to keep the commit message. Any other staged changes go into the replacement commit too. Coordinate with collaborators before amending a commit they may have pulled.
 
 Visit the following resources to learn more:
 
