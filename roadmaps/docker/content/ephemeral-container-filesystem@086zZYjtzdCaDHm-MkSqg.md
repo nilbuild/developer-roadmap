@@ -1,6 +1,6 @@
 # Ephemeral FS
 
-By default, the storage within a Docker container is ephemeral, meaning that any data changes or modifications made inside a container will only persist until the container is stopped and removed. Once the container is stopped and removed, all the associated data will be lost. This is because Docker containers are designed to be stateless by nature. This temporary or short-lived storage is called the "ephemeral container file system". It is an essential feature of Docker, as it enables fast and consistent deployment of applications across different environments without worrying about the state of a container.
+When you create a container, Docker adds a writable layer on top of the image. Changes to files outside mounted storage go into this layer. Stopping the container keeps the layer, so starting the same container restores access to those files. Removing the container discards the layer. A new container created from the same image starts with a fresh writable layer.
 
 Visit the following resources to learn more:
 

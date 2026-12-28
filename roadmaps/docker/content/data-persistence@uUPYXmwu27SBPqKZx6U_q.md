@@ -1,6 +1,6 @@
 # Data Persistence in Docker
 
-Docker enables you to run containers that are isolated pieces of code, including applications and their dependencies, separated from the host operating system. Containers are ephemeral by default, which means any data stored in the container will be lost once it is terminated. To overcome this problem and retain data across container lifecycle, Docker provides various data persistence methods.
+Files written to a container's writable layer survive a stop and restart of that container. Removing the container deletes its writable layer. To keep data across replacements, mount storage at the path where your application writes its files. Choose a named volume for Docker-managed data or a bind mount to share files from a specific host path.
 
 Visit the following resources to learn more:
 
