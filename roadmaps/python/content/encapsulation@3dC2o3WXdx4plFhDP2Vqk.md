@@ -1,6 +1,6 @@
 # Encapsulation
 
-Encapsulation is a way to bundle data (attributes) and the methods that operate on that data into a single unit, known as a class. It restricts direct access to some of the object's components and prevents the accidental modification of data. This is achieved by declaring some attributes or methods as private, meaning they can only be accessed from within the class itself.
+Encapsulation is a way to bundle data (attributes) and the methods that operate on that data into a single unit, known as a class. It helps prevent the accidental modification of data. Python has no truly private attributes: a leading underscore (`_name`) marks an attribute or method as internal by convention, and two leading underscores (`__name`) make Python rename it to `_ClassName__name`, which avoids name clashes in subclasses but doesn't block access from outside the class.
 
 Visit the following resources to learn more:
 

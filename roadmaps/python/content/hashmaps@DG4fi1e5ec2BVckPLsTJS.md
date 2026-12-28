@@ -1,6 +1,6 @@
 # HashMaps
 
-HashMap, HashTable, Map, Dictionary, or Associative are all the names of the same data structure. It is a data structure that implements a set abstract data type, a structure that can map keys to values.
+A hash map, also called a hash table, stores key-value pairs and uses a hash of the key to find its value quickly. It implements the abstract data type known as a map, dictionary, or associative array. In Python, the built-in `dict` is a hash map.
 
 Visit the following resources to learn more:
 

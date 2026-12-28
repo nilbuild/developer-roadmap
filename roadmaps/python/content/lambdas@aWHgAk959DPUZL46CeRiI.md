@@ -1,6 +1,6 @@
 # Lambdas
 
-Python Lambda Functions are anonymous function means that the function is without a name. As we already know that the def keyword is used to define a normal function in Python. Similarly, the lambda keyword is used to define an anonymous function in Python.
+A lambda function is an anonymous function, which means that it has no name. The `def` keyword defines a normal function in Python, and the `lambda` keyword defines an anonymous one. Its body is a single expression, and the function returns the value of that expression.
 
 Visit the following resources to learn more:
 
