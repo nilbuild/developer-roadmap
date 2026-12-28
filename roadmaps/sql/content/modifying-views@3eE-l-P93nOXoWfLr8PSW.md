@@ -1,6 +1,6 @@
 # Modifying Views
 
-Modifying views in SQL allows you to alter the structure or definition of an existing view without having to drop and recreate it. This can involve changing the columns included in the view, updating the underlying tables or conditions used in the view's query, or renaming the view. Using `ALTER VIEW` simplifies maintenance and allows for adjustments to views as database requirements evolve.
+Modifying views in SQL allows you to alter the structure or definition of an existing view without having to drop and recreate it. This can involve changing the columns included in the view, updating the underlying tables or conditions used in the view's query, or renaming the view. Using `ALTER VIEW` simplifies maintenance and allows for adjustments to views as database requirements evolve. In PostgreSQL, `ALTER VIEW` only changes properties such as the name or owner, and `CREATE OR REPLACE VIEW` changes the query itself.
 
 Visit the following resources to learn more:
 
