@@ -1,6 +1,6 @@
 # Model Context Protocol (MCP)
 
-Model Context Protocol (MCP) provides a standardized way for AI agents to manage and share contextual information. It defines a structure for representing the agent's current understanding of the environment, user, and goals, enabling more effective communication and collaboration between different components of an AI system or across multiple agents. This protocol facilitates the seamless transfer of relevant data, ensuring that each agent has the necessary information to make informed decisions and perform its tasks efficiently.
+The Model Context Protocol (MCP) is an open standard for connecting AI applications to tools and data. An application such as a coding assistant acts as the host and uses a separate MCP client for each server it connects to. For example, an issue tracker could offer a tool to search issues, a resource containing project guidelines, and a reusable prompt for triaging bugs.
 
 Visit the following resources to learn more:
 

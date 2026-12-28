@@ -1,6 +1,6 @@
 # Building an MCP Client
 
-Building an MCP (Model Context Protocol) client involves creating software that can interact with AI models using a standardized protocol. This client acts as an intermediary, formatting requests for the model, sending them, and then processing the model's responses into a usable format for other applications or systems. Essentially, it's the piece of software that allows you to communicate with and leverage the capabilities of an AI model in a structured and consistent way.
+Use an MCP SDK to connect your application to a server and discover its tools. For example, a coding assistant can use `tools/list` to find an issue lookup tool, then send the tool name and an issue number with `tools/call`. To summarize the issue, the assistant can send the returned text to a language model in a separate API request.
 
 Visit the following resources to learn more:
 
