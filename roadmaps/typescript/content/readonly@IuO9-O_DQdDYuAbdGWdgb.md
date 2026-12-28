@@ -1,3 +1,7 @@
 # Readonly
 
-The `Readonly` utility type in TypeScript constructs a new type where all properties of the original type are set as read-only. This means that once a property is initialized, its value cannot be changed later. This is useful for creating immutable objects and ensuring that data is not accidentally modified.
+The `Readonly<T>` utility type prevents assignments to the properties of `T` through that type. The check is shallow. Given `const data: Readonly<{ tags: string[] }> = { tags: [] }`, TypeScript rejects `data.tags = []` but allows `data.tags.push("new")`. Use `readonly string[]` for the array itself to prevent that mutation too.
+
+Visit the following resources to learn more:
+
+- [@official@Readonly Properties](https://www.typescriptlang.org/docs/handbook/2/objects.html#readonly-properties)

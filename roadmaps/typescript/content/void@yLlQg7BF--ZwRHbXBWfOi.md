@@ -1,6 +1,8 @@
 # Void Type
 
-The `void` type in TypeScript represents the absence of a value. It is commonly used as the return type of functions that do not return any value, essentially indicating that the function performs an action but doesn't produce a result. A function declared with a `void` return type is not expected to return any data back to the caller.
+A function explicitly declared with a `void` return type can finish without returning a value. Returning a number from its body is a type error.
+
+A callback typed as `() => void` lets the caller ignore the result. For example, `const log: () => void = () => 42` is valid, but TypeScript gives the expression `log()` the type `void`, so the caller cannot use it as a number.
 
 Visit the following resources to learn more:
 
