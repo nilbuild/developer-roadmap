@@ -1,6 +1,6 @@
 # Buffer Overflow
 
-A buffer overflow occurs when a program writes more data into a fixed-size buffer, like an array, than it can hold, overwriting adjacent memory. This can corrupt other variables, crash the program, or in more severe cases be exploited to execute malicious code, making it a well-known security vulnerability. Using safer alternatives to functions like `strcpy`, such as `strncpy` or `snprintf` with explicit size limits, helps prevent it.
+A buffer overflow occurs when a program writes more data into a fixed-size buffer, like an array, than it can hold, overwriting adjacent memory. This can corrupt other variables, crash the program, or in more severe cases be exploited to execute malicious code, making it a well-known security vulnerability. Using safer alternatives to functions like `strcpy`, such as `snprintf` with an explicit size limit, helps prevent it. `strncpy` also takes a limit, but it leaves the result without a null terminator when the source string is too long, so the terminator has to be added separately.
 
 Visit the following resources to learn more:
 
