@@ -5,6 +5,8 @@ Transformation operators are functions that take the data emitted by an observab
 Visit the following resources to learn more:
 
 - [@official@The RxJS Library](https://v17.angular.io/guide/rx-library)
-- [@official@Merge](https://www.learnrxjs.io/learn-rxjs/operators/combination/merge)
-- [@official@Concat](https://www.learnrxjs.io/learn-rxjs/operators/combination/concat)
-- [@official@Zip](https://www.learnrxjs.io/learn-rxjs/operators/combination/zip)
+- [@official@Higher-order Observables](https://rxjs.dev/guide/higher-order-observables)
+- [@article@map](https://www.learnrxjs.io/learn-rxjs/operators/transformation/map)
+- [@article@mergeMap](https://www.learnrxjs.io/learn-rxjs/operators/transformation/mergemap)
+- [@article@switchMap](https://www.learnrxjs.io/learn-rxjs/operators/transformation/switchmap)
+- [@article@switchMap vs exhaustMap vs mergeMap vs concatMap: Pick by UI Case](https://frontendatlas.com/angular/trivia/rxjs-switchmap-mergemap-exhaustmap-concatmap-angular-when-to-use)
