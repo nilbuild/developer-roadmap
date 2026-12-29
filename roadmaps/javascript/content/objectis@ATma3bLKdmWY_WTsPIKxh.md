@@ -1,6 +1,6 @@
 # Object.is
  
-`Object.is()` is a method for comparing two values with stricter behavior than `===`. It handles two edge cases differently: `Object.is(NaN, NaN)` returns `true` (while `NaN === NaN` is `false`), and `Object.is(+0, -0)` returns `false` (while `+0 === -0` is `true`). It is useful when exact value identity is needed.
+`Object.is()` and `===` differ only for `NaN` and signed zero. `Object.is(NaN, NaN)` returns `true`, but `NaN === NaN` returns `false`. `Object.is(+0, -0)` returns `false`, but `+0 === -0` returns `true`. Both compare objects by reference, so `Object.is({}, {})` returns `false`.
 
 Visit the following resources to learn more:
 
