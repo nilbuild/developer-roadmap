@@ -4,4 +4,7 @@ Client features let an MCP server ask the host for something. Sampling lets the 
 
 Visit the following resources to learn more:
 
+- [@official@MCP specification: Sampling](https://modelcontextprotocol.io/specification/2025-06-18/client/sampling)
+- [@official@MCP specification: Elicitation](https://modelcontextprotocol.io/specification/2025-06-18/client/elicitation)
+- [@official@MCP specification: Roots](https://modelcontextprotocol.io/specification/2025-06-18/client/roots)
 - [@official@Understanding MCP clients](https://modelcontextprotocol.io/docs/learn/client-concepts#understanding-mcp-clients)
