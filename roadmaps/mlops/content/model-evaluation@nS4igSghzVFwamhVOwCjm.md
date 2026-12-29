@@ -4,6 +4,8 @@ Model evaluation is the process of assessing the performance of a machine learni
 
 Visit the following resources to learn more:
 
+- [@official@Metrics and scoring: quantifying the quality of predictions - scikit-learn](https://scikit-learn.org/stable/modules/model_evaluation.html)
+- [@official@Classification: Accuracy, recall, precision, and related metrics - Google Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall)
 - [@article@What is Model Evaluation](https://domino.ai/data-science-dictionary/model-evaluation)
 - [@article@Model Evaluation Metrics](https://www.markovml.com/blog/model-evaluation-metrics)
 - [@article@How to Evaluate the Performance of Your ML/ AI Models](https://towardsdatascience.com/how-to-evaluate-the-performance-of-your-ml-ai-models-ba1debc6f2fa/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration)

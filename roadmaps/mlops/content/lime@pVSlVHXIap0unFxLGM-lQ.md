@@ -5,5 +5,7 @@ LIME (Local Interpretable Model-agnostic Explanations) is a technique used to un
 Visit the following resources to learn more:
 
 - [@official@lime](https://github.com/marcotcr/lime)
+- [@official@lime documentation](https://lime-ml.readthedocs.io/en/latest/)
 - [@article@Explainable AI - Understanding and Trusting Machine Learning Models](https://www.datacamp.com/tutorial/explainable-ai-understanding-and-trusting-machine-learning-models)
+- [@article@"Why Should I Trust You?": Explaining the Predictions of Any Classifier](https://arxiv.org/abs/1602.04938)
 - [@video@Understanding LIME | Explainable AI](https://www.youtube.com/watch?v=CYl172IwqKs)

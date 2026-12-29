@@ -4,5 +4,7 @@ Data lineage is the record of where data comes from, how it moves, and how it ge
 
 Visit the following resources to learn more:
 
+- [@official@About OpenLineage](https://openlineage.io/docs/)
+- [@official@About DataHub Lineage](https://docs.datahub.com/docs/features/feature-guides/lineage)
 - [@article@What is Data Lineage?](https://www.ibm.com/topics/data-lineage)
 - [@article@What is a Feature Store](https://www.snowflake.com/guides/what-feature-store-machine-learning/)
