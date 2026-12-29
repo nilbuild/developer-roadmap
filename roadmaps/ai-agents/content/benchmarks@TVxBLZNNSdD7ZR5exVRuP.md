@@ -4,6 +4,7 @@ Benchmarks are public, standard test suites used to compare models and harnesses
 
 Visit the following resources to learn more:
 
+- [@official@SWE-bench](https://www.swebench.com/)
 - [@article@Agent Benchmarking: A Deep Dive](https://www.arunbaby.com/ai-agents/0059-agent-benchmarking-deep-dive/)
 - [@article@Understanding Agent Benchmarks and SWE-Bench Performance](https://azmx.ai/blog/understanding-agent-benchmarks-swe-bench-performance)
 - [@article@SWE-bench - Arize](https://arize.com/glossary/swe-bench/)
