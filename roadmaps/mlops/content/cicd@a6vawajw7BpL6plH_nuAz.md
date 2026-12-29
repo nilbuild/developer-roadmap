@@ -6,4 +6,5 @@ Visit the following resources to learn more:
 
 - [@article@What is CI/CD? - GitLab](https://about.gitlab.com/topics/ci-cd/)
 - [@article@What is CI/CD? - Redhat](https://www.redhat.com/en/topics/devops/what-is-ci-cd)
+- [@article@Continuous Delivery for Machine Learning - Martin Fowler](https://martinfowler.com/articles/cd4ml.html)
 - [@video@CI/CD In 5 Minutes](https://www.youtube.com/watch?v=42UP1fxi2SY)
