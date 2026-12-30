@@ -5,7 +5,7 @@
 - Is it DRY?
 - Is the code sufficiently "readable" (method lengths, etc.)?
 
-Learn more from the following resources:
+Visit the following resources to learn more:
 
 - [@article@The Standard of Code Review - Google](https://google.github.io/eng-practices/review/reviewer/standard.html)
 - [@article@Creating a Coding Style Guide for Your Team - Graphite](https://graphite.com/guides/creating-coding-style-guide)
