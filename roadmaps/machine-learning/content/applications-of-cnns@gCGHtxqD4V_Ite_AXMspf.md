@@ -5,3 +5,4 @@ CNNs have revolutionized the field of computer vision, leading to significant ad
 Visit the following resources to learn more:
 
 - [@article@Top 10 Real-World Applications of Convolutional Neural Networks](https://thedatascientist.com/top-10-real-world-applications-of-convolutional-neural-networks-in-2025/)
+- [@course@Community Computer Vision Course | Hugging Face](https://huggingface.co/learn/computer-vision-course/unit0/welcome/welcome)
