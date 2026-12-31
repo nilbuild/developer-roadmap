@@ -7,3 +7,4 @@ Visit the following resources to learn more:
 - [@official@Task and Model](https://huggingface.co/learn/computer-vision-course/en/unit4/multimodal-models/tasks-models-part1)
 - [@official@Task Summary](https://huggingface.co/docs/transformers/v4.14.1/en/task_summary)
 - [@official@Task Manager](https://huggingface.co/docs/optimum/en/exporters/task_manager)
+- [@course@Transformers, What Can They Do? | Hugging Face LLM Course](https://huggingface.co/learn/llm-course/chapter1/3)
