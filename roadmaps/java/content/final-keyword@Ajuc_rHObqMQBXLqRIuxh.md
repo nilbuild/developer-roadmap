@@ -1,6 +1,6 @@
 # Final Keyword
 
-The `final` keyword in Java is a non-access modifier used to apply restrictions on a variable, method, or class. When applied to a variable, it makes the variable's value constant after initialization. When applied to a method, it prevents the method from being overridden in a subclass. When applied to a class, it prevents the class from being subclassed (inherited).
+A `final` variable can be assigned only once. After declaring `final List<String> names = new ArrayList<>()`, you can still call `names.add("Ada")`. The reference stays the same as the list grows. A `final` method cannot be overridden, and a `final` class cannot be extended.
 
 Visit the following resources to learn more:
 

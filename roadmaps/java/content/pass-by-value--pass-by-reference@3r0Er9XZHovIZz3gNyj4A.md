@@ -1,6 +1,6 @@
 # Pass by Value / Pass by Reference
 
-Pass by value and pass by reference are two different ways of passing arguments to a function or method. In pass by value, a copy of the variable's value is passed to the function, so any changes made to the parameter inside the function do not affect the original variable. In pass by reference, a direct reference to the variable is passed, meaning that changes made to the parameter inside the function will directly affect the original variable.
+Java passes every argument by value. For an `int`, the method gets a copy of the number. For an object, it gets a copy of the reference. If a parameter named `names` refers to a mutable list, `names.add("Ada")` changes the list the caller sees. Assigning `names = new ArrayList<>()` only changes the method's local parameter. With pass by reference, that assignment would also change the caller's variable.
 
 Visit the following resources to learn more:
 
