@@ -1,6 +1,6 @@
 # Record
 
-A record is a special type of class in Java that is designed to hold immutable data. It automatically generates methods like `equals()`, `hashCode()`, and `toString()` based on the components declared in its header, reducing boilerplate code. Records are useful for creating data transfer objects (DTOs) or simple data aggregates where the primary purpose is to store and access data.
+A record groups related values into a class. Java generates an accessor for each component, along with `equals()`, `hashCode()`, and `toString()` by default. Records are shallowly immutable. In `record Team(List<String> names) {}`, the field holding the list is final, but anyone with a reference to the same mutable list can still change its contents.
 
 Visit the following resources to learn more:
 
