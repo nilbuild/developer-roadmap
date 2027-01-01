@@ -5,6 +5,6 @@ MCP Apps is an extension to the Model Context Protocol that lets a server return
 Visit the following resources to learn more:
 
 - [@official@MCP Apps overview](https://modelcontextprotocol.io/extensions/apps/overview)
-- [@official@Build an MPC Apps](ttps://modelcontextprotocol.io/extensions/apps/build)
+- [@official@Build an MCP App](https://modelcontextprotocol.io/extensions/apps/build)
 - [@article@What Are MCP Apps?](https://manufact.com/blog/what-is-an-mcp-app)
 - [@video@What are MCP Apps?](https://www.youtube.com/watch?v=QcojQ3Fwqsw)
