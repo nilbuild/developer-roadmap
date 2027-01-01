@@ -201,16 +201,11 @@ try {
                 type: linkType as AllowedOfficialRoadmapTopicResourceType,
               };
             })
-            .sort((a, b) => {
-              const order = [
-                'official',
-                'opensource',
-                'article',
-                'video',
-                'feed',
-              ];
-              return order.indexOf(a.type) - order.indexOf(b.type);
-            })
+            .sort(
+              (a, b) =>
+                allowedOfficialRoadmapTopicResourceType.indexOf(a.type) -
+                allowedOfficialRoadmapTopicResourceType.indexOf(b.type),
+            )
         : [];
 
     const title = rootHtml.querySelector('h1');
