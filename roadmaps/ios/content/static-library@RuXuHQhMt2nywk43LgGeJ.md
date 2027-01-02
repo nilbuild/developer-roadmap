@@ -4,5 +4,5 @@ A static library is a compiled archive of object code that is copied directly in
 
 Visit the following resources to learn more:
 
-- [@article@Static Library in iOS](https://swiftpublished.com/article/static-library-in-ios-part1)
+- [@official@Embedding Frameworks In An App (Static and Dynamic Libraries)](https://developer.apple.com/library/archive/technotes/tn2435/_index.html)
 - [@video@How to Create an XCFramework - Frameworks and Static Libraries](https://www.youtube.com/watch?v=40EmwraG4-k)
